@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-11-29T03:44:15+00:00`
+Generated: `2026-11-29T13:15:37+00:00`
 
 ## Executive Summary
 
@@ -303,4 +303,4 @@ Top critical items:
 | Nov 26 | [CVE-2026-116032](https://www.cve.org/CVERecord?id=CVE-2026-116032) | 🆕 New |
 | Nov 26 | [CVE-2026-116043](https://www.cve.org/CVERecord?id=CVE-2026-116043) | 🆕 New |
 | Nov 26 | [CVE-2026-116772](https://www.cve.org/CVERecord?id=CVE-2026-116772) | 🆕 New |
-| ... | | _and 223 more_ |
+| ... | | _and 205 more_ |
