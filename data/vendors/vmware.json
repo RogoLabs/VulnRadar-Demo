@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T00:14:51+00:00",
+  "generated_at": "2026-12-04T01:57:59+00:00",
   "vendor": "vmware",
-  "count": 83,
+  "count": 103,
   "items": [
     {
       "cve_id": "CVE-2022-22962",
@@ -568,7 +568,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.00837,
+      "probability_score": 0.0083,
       "nvd": {
         "cvss_v3_score": 7.7,
         "cvss_v3_severity": "HIGH",
@@ -2682,7 +2682,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.00827,
+      "probability_score": 0.00834,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -2737,7 +2737,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.0071,
+      "probability_score": 0.00716,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -5088,6 +5088,798 @@
       }
     },
     {
+      "cve_id": "CVE-2026-41866",
+      "description": "Symlink entries in a ZIP archive were created by archive.unzip without validating that their targets stayed inside the extraction directory. An eauth user with permission to call archive.unzip or archive.extracted and who can supply a crafted ZIP file can create arbitrary symlinks on a minion, which can lead to file reads or writes outside the extraction directory.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00606
+    },
+    {
+      "cve_id": "CVE-2026-41867",
+      "description": "clean_path() normalized paths before resolving symlinks, which let a symlink survive and bypass the directory boundary check. virtualenv.get_distribution_path() guarded its distribution parameter with a keyword blocklist that could be bypassed. An authenticated eauth user with permission to call virtualenv functions can inject and execute arbitrary Python code as the salt-minion process user.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00538
+    },
+    {
+      "cve_id": "CVE-2026-47796",
+      "description": "network.get_route, network.get_bufsize, and network.mod_bufsize built shell commands by interpolating user-supplied arguments (ip, iface). An authenticated user with Salt master access or eauth permission for network.* functions can run arbitrary shell commands with the privileges of the salt-minion process.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00651
+    },
+    {
+      "cve_id": "CVE-2026-47797",
+      "description": "rpm_lowpkg.diff interpolated the package_path and path parameters directly into a shell command without sanitization. An authenticated user with Salt master access or eauth permission for rpm_lowpkg.diff can run arbitrary shell commands with the privileges of the salt-minion process.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00651
+    },
+    {
+      "cve_id": "CVE-2026-47798",
+      "description": "The eauth token directory was created world-listable (mode 0755). Each token file is named with the bearer token value, so the directory listing exposes valid tokens. Any local user on the Salt master can enumerate valid eauth tokens and use them to authenticate to the Salt API with the permissions of the token's original owner.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00164
+    },
+    {
+      "cve_id": "CVE-2026-47799",
+      "description": "salt.utils.path.join normalized path components but did not verify that the joined path stayed within the intended root, so relative traversal sequences could escape the cache root. A compromised or malicious Salt master can supply a crafted destination in a file-serving response that causes a minion to write attacker-controlled content to arbitrary paths with the privileges of the salt-minion process.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00701
+    },
+    {
+      "cve_id": "CVE-2026-47804",
+      "description": "peer_run validated only the minion identity and function name. It did not restrict the arguments passed to the runner, and function names were matched by prefix. A minion authorized for one runner function can call other functions in the same runner with arbitrary arguments, which can lead to remote code execution on the master.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00622
+    },
+    {
+      "cve_id": "CVE-2026-47805",
+      "description": "The cache runner functions (store, fetch, list, flush) accepted caller-supplied bank and cachedir parameters with no path validation. An authenticated eauth user with any cache.* permission can read or forge eauth token data and delete arbitrary directories as the master process.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00606
+    },
+    {
+      "cve_id": "CVE-2026-47806",
+      "description": "The runner_check and wheel_check call sites in the master passed only keyword arguments to the ACL check, so positional-argument constraints in external_auth were never evaluated. An authenticated eauth user subject to argument-level runner or wheel ACLs can bypass those restrictions.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00438
+    },
+    {
+      "cve_id": "CVE-2026-47808",
+      "description": "wheel.key.gen_keys accepted a caller-supplied keydir with no validation that the resulting path stayed within the master's pki_dir. An authenticated eauth user with permission to call wheel.key.gen_keys can write RSA key files to arbitrary locations writable by the master process.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549
+    },
+    {
+      "cve_id": "CVE-2026-47810",
+      "description": "The CherryPy REST API reflected the request Origin header in Access-Control-Allow-Origin while also allowing credentials, and the CORS preflight handler set a session token on unauthenticated OPTIONS requests. Any website can make credentialed cross-origin requests using an authenticated administrator's browser session, and the preflight handler can bypass the authentication check.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00493
+    },
+    {
+      "cve_id": "CVE-2026-47811",
+      "description": "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00538
+    },
+    {
+      "cve_id": "CVE-2026-47815",
+      "description": "When SSDP master discovery is enabled, a minion accepted the first responder on the local network as its master without a mandatory fingerprint check. An attacker on the same network can pose as the master and gain command execution on the minion without any Salt credentials.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00382
+    },
+    {
+      "cve_id": "CVE-2026-47817",
+      "description": "queue.insert_runner did not record who queued a job, and queue.process_runner ran queued jobs without checking the original requester's permissions. An eauth user with only queue.insert_runner permission can queue any runner function, which then runs with the master's full privileges.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00408
+    },
+    {
+      "cve_id": "CVE-2026-47820",
+      "description": "The Salt TCP transport created a msgpack unpacker with no size limits before any authentication took place. An unauthenticated attacker can open many concurrent connections and exhaust the master's memory, causing a denial of service.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00544
+    },
+    {
+      "cve_id": "CVE-2026-47824",
+      "description": "The auth.del_token runner joined the token directory with a caller-supplied token value without validating that the result stayed inside the token directory. An eauth user with permission to call auth.del_token can delete any file accessible to the Salt master process, including PKI keys and system configuration files.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549
+    },
+    {
+      "cve_id": "CVE-2026-47854",
+      "description": "ssh.set_auth_key followed symlinks when writing a user's authorized_keys file and then changed ownership of the target. An unprivileged local user on a managed minion can plant a symlink so that the root-running minion creates a file at an arbitrary location owned by that user, leading to local privilege escalation.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00224
+    },
+    {
+      "cve_id": "CVE-2026-47855",
+      "description": "On Windows the minion uses TCP loopback for its local event bus, and any local process could connect and inject events without authentication. The minion acted on manage_schedule events without verifying where they came from. A low-privileged local user on Windows can add and run scheduled jobs under the minion's service account, which is typically SYSTEM, leading to local privilege escalation.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00197
+    },
+    {
       "cve_id": "CVE-2026-47865",
       "description": "VMware Avi Load Balancer contains an authentication bypass vulnerability. A malicious user with network access may be able to access the Avi Control plane by bypassing the authentication mechanism.\n\nAffected versions:\n31.1.1 through 31.2.2 (fixed in 31.2.2-2p3)\n30.1.1 through 30.2.6 (fixed in 30.2.7)\n22.1.1 through 22.1.7 (fixed in 30.2.7)",
       "cvss_score": 9.8,
@@ -5864,6 +6656,50 @@
       }
     },
     {
+      "cve_id": "CVE-2026-59325",
+      "description": "pkg.installed and pkg.install skipped GPG signature verification for packages installed with the sources parameter on RPM-based systems (yum, dnf, dnf5, and zypper), even with the default skip_verify: False. A package installed by file path through sources was never checked for a valid signature, so an unsigned or tampered RPM could be installed even though signature verification was expected.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00315
+    },
+    {
       "cve_id": "CVE-2026-59346",
       "description": "VMware Workstation and Fusion contain an integer-overflow vulnerability. A malicious actor with local administrative privileges on a virtual machine with VMXNET3 virtual network adapter may exploit this issue to execute code on the host.\n\nAffected versions:\n- VMware Workstation: 25H2, 26H1 (fixed in 26H1u1)\n- VMware Fusion: 25H2, 26H1 (fixed in 26H1u1)",
       "cvss_score": 9.3,
@@ -5994,6 +6830,50 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-59384",
+      "description": "During parallel state execution, the state compiler pickled the __context__ dictionary without validation. Objects with malicious __reduce__ or __getstate__ methods could execute code when pickled. An authenticated attacker who can inject objects into __context__ through state files or custom modules can execute arbitrary code on a Salt master or minion.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "vmware",
+          "product": "salt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3006.0",
+              "lessThan": "3006.31",
+              "versionType": "lts"
+            },
+            {
+              "status": "affected",
+              "version": "3007.0",
+              "lessThan": "3007.18",
+              "versionType": "sts"
+            },
+            {
+              "status": "affected",
+              "version": "3008.0",
+              "lessThan": "3008.6",
+              "versionType": "lts"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:salt",
+        "vendor:vmware"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00231
     }
   ]
 }
