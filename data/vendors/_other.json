@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T13:47:33+00:00",
+  "generated_at": "2026-12-04T21:59:17+00:00",
   "vendor": "_other",
-  "count": 979,
+  "count": 981,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -37138,7 +37138,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -61949,6 +61949,174 @@
         ],
         "cpe_count": 12,
         "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+      "affected": [
+        {
+          "vendor": "ping identity",
+          "product": "pingidm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.0.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.5.0",
+              "lessThanOrEqual": "7.5.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.4.0",
+              "lessThanOrEqual": "7.4.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.3.0",
+              "lessThanOrEqual": "7.3.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00697,
+      "kev": {
+        "cveID": "CVE-2026-80325",
+        "vendorProject": "Ping Identity",
+        "product": "PingIDM",
+        "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-732"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-80326",
+      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+      "affected": [
+        {
+          "vendor": "ping identity",
+          "product": "pingidm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.0.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.5.0",
+              "lessThanOrEqual": "7.5.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.4.0",
+              "lessThanOrEqual": "7.4.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.3.0",
+              "lessThanOrEqual": "7.3.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0",
+              "lessThanOrEqual": "7.1.6",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThanOrEqual": "7.0.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00605,
+      "kev": {
+        "cveID": "CVE-2026-80326",
+        "vendorProject": "Ping Identity",
+        "product": "PingIDM",
+        "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-281"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {

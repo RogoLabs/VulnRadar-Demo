@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:47:33+00:00",
+  "generated_at": "2026-12-04T21:59:17+00:00",
   "vendor": "microsoft",
   "count": 7351,
   "items": [
@@ -739018,15 +739018,26 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:azure api management (apim)",
         "vendor:microsoft"
       ],
-      "active_threat": false,
-      "probability_score": 0.01499
+      "active_threat": true,
+      "probability_score": 0.01499,
+      "kev": {
+        "cveID": "CVE-2026-139934",
+        "vendorProject": "Microsoft",
+        "product": "Azure API Management (APIM)",
+        "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
     },
     {
       "cve_id": "CVE-2026-20803",
