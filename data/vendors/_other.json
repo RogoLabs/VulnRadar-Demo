@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T03:12:21+00:00",
+  "generated_at": "2026-12-06T11:51:19+00:00",
   "vendor": "_other",
-  "count": 998,
+  "count": 1003,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -28120,6 +28120,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-120361",
+      "description": "FindBin::Bin versions from 4.0.1 before 5.4.0 for Perl execute code from the script's directory name via a string eval.\n\nThe module defines Bin by interpolating the script's directory, or the current directory for perl -e, into a single-quoted literal inside a string eval, without escaping. A single quote in any directory name ends the literal and the rest of the name is compiled as Perl code. FindBin::Bin is installed only on Perl 5.40 and later, and FindBin::libs loads it.\n\nAn attacker who can name a directory can run code as any user who runs a script inside it.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "5.4.0",
+              "status": "affected",
+              "version": "4.0.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.01005,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-95"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-120362",
       "description": "Email::Address::XS versions before 1.06 for Perl allow injection of extra addresses when formatting a display name that contains \"=?\".\n\nThe formatter treats any display name or group name containing \"=?\" as an RFC 2047 encoded word and writes it without quoting or escaping. A name such as \"=? <admin@example.com>, x\" is emitted as address-list syntax.\n\nAn attacker who controls a display name passed to format_email_addresses or format can add recipients to the formatted address list.",
       "cvss_score": 9.8,
@@ -29101,6 +29141,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-124298",
+      "description": "Net::Server versions through 2.018 for Perl keep root's group privileges after the privilege drop when user is set without group.\n\nWhen group is not set, post_bind defaults it to the current group list. In a server started as root that list is root's own, so the gid change is skipped and only the uid changes. The real, effective and saved gid stay 0, and the supplementary groups of the starting process are kept. The documentation says group defaults to nobody.\n\nCode running in the server after the drop, such as a compromised request handler, keeps access to files open to group 0 and to root's supplementary groups.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThanOrEqual": "2.018",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00664,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-271"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-124299",
       "description": "Net::Server versions through 2.018 for Perl allow file access outside the chroot jail via relative paths when post_bind calls chroot without chdir.\n\nThe working directory stays wherever the server was started, outside the new root. Relative paths, and paths climbing from it with .., resolve against the real filesystem.\n\nA request handler that opens a request-influenced relative path can read or write files outside the jail with the run-as user's permissions, which the chroot option exists to prevent.",
       "cvss_score": 9.1,
@@ -29984,6 +30064,86 @@
       }
     },
     {
+      "cve_id": "CVE-2026-129978",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss public suffixes in hosts that contain uppercase letters.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffix_exists is an exact hash lookup, and neither the host nor the stored rules are folded to lowercase. With the rules \"uk\" and \"co.uk\" loaded, \"example.CO.UK\" has no public suffix and the public suffix of \"sub.example.CO.uk\" is \"uk\".\n\nAn attacker who controls the case of a host name, such as a cookie domain, can have a public suffix like \"CO.UK\" pass a check that rejects \"co.uk\".",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.99_01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00615,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-178"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-129979",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss internationalized public suffixes in hosts given in punycode form.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nThe Public Suffix List gives internationalized rules in Unicode form, and the module does no IDNA conversion before its exact-match lookup. For the listed suffix that is \"xn--55qx5d.cn\" in punycode, suffix_exists is false for that spelling and split_host reports the suffix of \"a.xn--55qx5d.cn\" as \"cn\".\n\nAn attacker can have an internationalized public suffix in punycode form, the form used in DNS and HTTP, pass a check that rejects public suffixes, for example as a cookie domain.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.99_01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00564,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-172"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-130488",
       "description": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cross-site state-changing requests.",
       "cvss_score": 8.8,
@@ -30323,6 +30483,46 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-606"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137097",
+      "description": "Net::WoRMS versions before 1.901 for Perl allow SQL injection via SOAP response fields in the SQL output of printRecord.\n\nNet::WoRMS is a tool for querying the World Register of Marine Species (WoRMS).\n\nThe SQL output format writes each record from the WoRMS SOAP service as an INSERT statement. String values escape ' as \\', which standard SQL does not treat as an escape, and backslashes are left as they are. The AphiaID and valid_AphiaID values are written unquoted with no numeric check. The default endpoint uses plain HTTP.\n\nAn attacker who controls the SOAP response, including anyone on the network path to the default endpoint, can run arbitrary SQL when the generated script is loaded into a database.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.901",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00844,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
         ],
         "cpe_count": 0,
         "reference_count": 3
@@ -62708,15 +62908,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-732"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 5,
+        "reference_count": 3
       }
     },
     {
@@ -62801,15 +63001,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-281"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 8,
+        "reference_count": 3
       }
     },
     {
