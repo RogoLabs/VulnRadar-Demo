@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-07T02:29:39+00:00`
+Generated: `2026-12-07T13:05:14+00:00`
 
 ## Executive Summary
 
@@ -253,7 +253,6 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
-| Nov 30 | [CVE-2026-132784](https://www.cve.org/CVERecord?id=CVE-2026-132784) | 🆕 New |
 | Dec 06 | [CVE-2026-143409](https://www.cve.org/CVERecord?id=CVE-2026-143409) | 🆕 New |
 | Dec 06 | [CVE-2026-143414](https://www.cve.org/CVERecord?id=CVE-2026-143414) | 🆕 New |
 | Dec 06 | [CVE-2026-143417](https://www.cve.org/CVERecord?id=CVE-2026-143417) | 🆕 New |
@@ -303,4 +302,5 @@ Top critical items:
 | Dec 05 | [CVE-2026-124306](https://www.cve.org/CVERecord?id=CVE-2026-124306) | 🆕 New |
 | Dec 05 | [CVE-2026-130488](https://www.cve.org/CVERecord?id=CVE-2026-130488) | 🆕 New |
 | Dec 05 | [CVE-2026-135843](https://www.cve.org/CVERecord?id=CVE-2026-135843) | 🆕 New |
-| ... | | _and 447 more_ |
+| Dec 05 | [CVE-2026-138257](https://www.cve.org/CVERecord?id=CVE-2026-138257) | 🆕 New |
+| ... | | _and 446 more_ |
