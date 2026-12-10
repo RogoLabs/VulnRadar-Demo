@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-10T04:07:41+00:00`
+Generated: `2026-12-10T19:33:23+00:00`
 
 ## Executive Summary
 
@@ -30,19 +30,19 @@ Top critical items:
 | [CVE-2023-34048](https://www.cve.org/CVERecord?id=CVE-2023-34048) | 0.992 | 9.8 | 2024-02-12 | vCenter Server contains an out-of-bounds write vulnerability in the implementation of the DCERPC protocol. A malicious … |
 | [CVE-2024-27348](https://www.cve.org/CVERecord?id=CVE-2024-27348) | 0.992 | 9.8 | 2024-10-09 | RCE-Remote Command Execution vulnerability in Apache HugeGraph-Server.This issue affects Apache HugeGraph-Server: from … |
 | [CVE-2026-50522](https://www.cve.org/CVERecord?id=CVE-2026-50522) | 0.992 | 9.8 | 2026-07-25 | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a… |
+| [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | 0.991 | 9.8 | 2026-12-12 | Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute … |
 | [CVE-2026-1340](https://www.cve.org/CVERecord?id=CVE-2026-1340) | 0.991 | 9.8 | 2026-04-11 | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2026-1281](https://www.cve.org/CVERecord?id=CVE-2026-1281) | 0.987 | 9.8 | 2026-02-01 | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2024-29824](https://www.cve.org/CVERecord?id=CVE-2024-29824) | 0.999 | 9.6 | 2024-10-23 | An unspecified SQL Injection vulnerability in Core server of Ivanti EPM 2022 SU5 and prior allows an unauthenticated at… |
 | [CVE-2025-25257](https://www.cve.org/CVERecord?id=CVE-2025-25257) | 0.999 | 9.6 | 2025-08-08 | An improper neutralization of special elements used in an SQL command ('SQL Injection') vulnerability [CWE-89] vulnerab… |
-| [CVE-2023-23397](https://www.cve.org/CVERecord?id=CVE-2023-23397) | 0.972 | 9.8 | 2023-04-04 | Microsoft Outlook Elevation of Privilege Vulnerability |
 
 ## Summary
 
-- Total items: **26811**
+- Total items: **26813**
 - Watchlist hits: **26298**
-- CISA KEVs: **901**
-- Exploit Intel (PoC): **1000**
-- Exploit Intel + Watchlist (CRITICAL): **490**
+- CISA KEVs: **904**
+- Exploit Intel (PoC): **1002**
+- Exploit Intel + Watchlist (CRITICAL): **491**
 
 ## Top Findings (max 200)
 
@@ -68,6 +68,7 @@ Top critical items:
 | [CVE-2023-34048](https://www.cve.org/CVERecord?id=CVE-2023-34048) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-02-12 | 0.992 | 9.8 | ✅ | vCenter Server contains an out-of-bounds write vulnerability in the implementation of the DCERPC protocol. A malicious actor with network access to vCenter Ser… |
 | [CVE-2024-27348](https://www.cve.org/CVERecord?id=CVE-2024-27348) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-09 | 0.992 | 9.8 | ✅ | RCE-Remote Command Execution vulnerability in Apache HugeGraph-Server.This issue affects Apache HugeGraph-Server: from 1.0.0 before 1.3.0 in Java8 & Java11  Us… |
 | [CVE-2026-50522](https://www.cve.org/CVERecord?id=CVE-2026-50522) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-25 | 0.992 | 9.8 | ✅ | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. |
+| [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-12 | 0.991 | 9.8 | ✅ | Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. |
 | [CVE-2026-1340](https://www.cve.org/CVERecord?id=CVE-2026-1340) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-04-11 | 0.991 | 9.8 | ✅ | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2026-1281](https://www.cve.org/CVERecord?id=CVE-2026-1281) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-02-01 | 0.987 | 9.8 | ✅ | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2024-29824](https://www.cve.org/CVERecord?id=CVE-2024-29824) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-23 | 0.999 | 9.6 | ✅ | An unspecified SQL Injection vulnerability in Core server of Ivanti EPM 2022 SU5 and prior allows an unauthenticated attacker within the same network to execut… |
@@ -104,7 +105,7 @@ Top critical items:
 | [CVE-2026-59310](https://www.cve.org/CVERecord?id=CVE-2026-59310) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-21 | 0.885 | 9.8 | ✅ | VMware vCenter contains a directory traversal vulnerability in the Syslog server. A malicious actor with network access to vCenter may exploit this issue to ex… |
 | [CVE-2025-64446](https://www.cve.org/CVERecord?id=CVE-2025-64446) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-11-21 | 0.920 | 9.4 | ✅ | A relative path traversal vulnerability in Fortinet FortiWeb 8.0.0 through 8.0.1, FortiWeb 7.6.0 through 7.6.4, FortiWeb 7.4.0 through 7.4.9, FortiWeb 7.2.0 th… |
 | [CVE-2026-35616](https://www.cve.org/CVERecord?id=CVE-2026-35616) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-04-09 | 0.941 | 9.1 | ✅ | A improper access control vulnerability in Fortinet FortiClientEMS 7.4.5 through 7.4.6 may allow an unauthenticated attacker to execute unauthorized code or co… |
-| [CVE-2026-39808](https://www.cve.org/CVERecord?id=CVE-2026-39808) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-19 | 0.936 | 9.1 | ✅ | A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiSandbox 4.4.0 through 4.4.8 may all… |
+| [CVE-2026-39808](https://www.cve.org/CVERecord?id=CVE-2026-39808) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-19 | 0.937 | 9.1 | ✅ | A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiSandbox 4.4.0 through 4.4.8 may all… |
 | [CVE-2024-21893](https://www.cve.org/CVERecord?id=CVE-2024-21893) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-02-02 | 1.000 | 8.2 | ✅ | A server-side request forgery vulnerability in the SAML component of Ivanti Connect Secure (9.x, 22.x) and Ivanti Policy Secure (9.x, 22.x) and Ivanti Neurons … |
 | [CVE-2023-46805](https://www.cve.org/CVERecord?id=CVE-2023-46805) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-01-22 | 1.000 | 8.2 | ✅ | An authentication bypass vulnerability in the web component of Ivanti ICS 9.x, 22.x and Ivanti Policy Secure allows a remote attacker to access restricted reso… |
 | [CVE-2024-21762](https://www.cve.org/CVERecord?id=CVE-2024-21762) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-02-16 | 0.857 | 9.6 | ✅ | A out-of-bounds write vulnerability in Fortinet FortiOS 7.4.0 through 7.4.2, FortiOS 7.2.0 through 7.2.6, FortiOS 7.0.0 through 7.0.13, FortiOS 6.4.0 through 6… |
@@ -120,7 +121,7 @@ Top critical items:
 | [CVE-2026-31431](https://www.cve.org/CVERecord?id=CVE-2026-31431) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-05-15 | 1.000 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  crypto: algif_aead - Revert to operating out-of-place  This mostly reverts commit 72548b09… |
 | [CVE-2022-30190](https://www.cve.org/CVERecord?id=CVE-2022-30190) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-07-05 | 0.985 | 7.8 | ✅ | A remote code execution vulnerability exists when MSDT is called using the URL protocol from a calling application such as Word. An attacker who successfully e… |
 | [CVE-2026-20963](https://www.cve.org/CVERecord?id=CVE-2026-20963) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-03-21 | 0.784 | 9.8 | ✅ | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. |
-| [CVE-2026-33824](https://www.cve.org/CVERecord?id=CVE-2026-33824) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-21 | 0.780 | 9.8 | ✅ | Double free in Windows IKE Extension allows an unauthorized attacker to execute code over a network. |
+| [CVE-2026-33824](https://www.cve.org/CVERecord?id=CVE-2026-33824) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-21 | 0.782 | 9.8 | ✅ | Double free in Windows IKE Extension allows an unauthorized attacker to execute code over a network. |
 | [CVE-2026-76460](https://www.cve.org/CVERecord?id=CVE-2026-76460) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-09-19 | 0.760 | 10.0 | ✅ | A vulnerability in an API of Cisco Identity Services Engine (ISE) could allow an unauthenticated, remote attacker to bypass authentication.  This vulnerabili… |
 | [CVE-2024-45195](https://www.cve.org/CVERecord?id=CVE-2024-45195) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-02-25 | 1.000 | 7.5 | ✅ | Direct Request ('Forced Browsing') vulnerability in Apache OFBiz.  This issue affects Apache OFBiz: before 18.12.16.  Users are recommended to upgrade to versi… |
 | [CVE-2026-20230](https://www.cve.org/CVERecord?id=CVE-2026-20230) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-06-28 | 0.885 | 8.6 | ✅ | A vulnerability in Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) could… |
@@ -161,8 +162,8 @@ Top critical items:
 | [CVE-2026-21509](https://www.cve.org/CVERecord?id=CVE-2026-21509) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-02-16 | 0.708 | 7.8 | ✅ | Reliance on untrusted inputs in a security decision in Microsoft Office allows an unauthorized attacker to bypass a security feature locally. |
 | [CVE-2026-85046](https://www.cve.org/CVERecord?id=CVE-2026-85046) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-09-18 | 0.600 | 8.8 | ✅ | Type confusion in V8 in Google Chrome prior to 152.0.7977.82 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C… |
 | [CVE-2026-2441](https://www.cve.org/CVERecord?id=CVE-2026-2441) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-03-10 | 0.592 | 8.8 | ✅ | Use after free in CSS in Google Chrome prior to 145.0.7632.75 allowed a remote attacker to execute arbitrary code inside a sandbox via a crafted HTML page. (Ch… |
+| [CVE-2026-32201](https://www.cve.org/CVERecord?id=CVE-2026-32201) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-04-28 | 0.815 | 6.5 | ✅ | Improper input validation in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network. |
 | [CVE-2026-104286](https://www.cve.org/CVERecord?id=CVE-2026-104286) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-10-04 | 0.484 | 9.8 | ✅ | An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 thro… |
-| [CVE-2026-32201](https://www.cve.org/CVERecord?id=CVE-2026-32201) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-04-28 | 0.812 | 6.5 | ✅ | Improper input validation in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network. |
 | [CVE-2023-21529](https://www.cve.org/CVERecord?id=CVE-2023-21529) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-04-27 | 0.581 | 8.8 | ✅ | Microsoft Exchange Server Remote Code Execution Vulnerability |
 | [CVE-2024-43572](https://www.cve.org/CVERecord?id=CVE-2024-43572) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-29 | 0.669 | 7.8 | ✅ | Microsoft Management Console Remote Code Execution Vulnerability |
 | [CVE-2023-41763](https://www.cve.org/CVERecord?id=CVE-2023-41763) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-10-31 | 0.903 | 5.3 | ✅ | Skype for Business Elevation of Privilege Vulnerability |
@@ -182,7 +183,7 @@ Top critical items:
 | [CVE-2025-14174](https://www.cve.org/CVERecord?id=CVE-2025-14174) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-01-02 | 0.433 | 8.8 | ✅ | Out of bounds memory access in ANGLE in Google Chrome on Mac prior to 143.0.7499.110 allowed a remote attacker to perform out of bounds memory access via a cra… |
 | [CVE-2025-20393](https://www.cve.org/CVERecord?id=CVE-2025-20393) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-12-24 | 0.304 | 10.0 | ✅ | A vulnerability in the Spam Quarantine feature of Cisco AsyncOS Software for Cisco Secure Email Gateway and Cisco Secure Email and Web Manager could allow an u… |
 | [CVE-2024-9380](https://www.cve.org/CVERecord?id=CVE-2024-9380) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-30 | 0.583 | 7.2 | ✅ | An OS command injection vulnerability in the admin web console of Ivanti CSA before version 5.0.2 allows a remote authenticated attacker with admin privileges … |
-| [CVE-2026-56164](https://www.cve.org/CVERecord?id=CVE-2026-56164) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-17 | 0.770 | 5.3 | ✅ | Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network. |
+| [CVE-2026-56164](https://www.cve.org/CVERecord?id=CVE-2026-56164) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-17 | 0.773 | 5.3 | ✅ | Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network. |
 | [CVE-2025-58034](https://www.cve.org/CVERecord?id=CVE-2025-58034) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-11-25 | 0.625 | 6.7 | ✅ | An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiWeb 8.0.0 t… |
 | [CVE-2023-4762](https://www.cve.org/CVERecord?id=CVE-2023-4762) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-02-27 | 0.414 | 8.8 | ✅ | Type Confusion in V8 in Google Chrome prior to 116.0.5845.179 allowed a remote attacker to execute arbitrary code via a crafted HTML page. (Chromium security s… |
 | [CVE-2022-21882](https://www.cve.org/CVERecord?id=CVE-2022-21882) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-02-18 | 0.592 | 7.0 | ✅ | Win32k Elevation of Privilege Vulnerability |
@@ -215,10 +216,10 @@ Top critical items:
 | [CVE-2022-3038](https://www.cve.org/CVERecord?id=CVE-2022-3038) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-04-20 | 0.249 | 8.8 | ✅ | Use after free in Network Service in Google Chrome prior to 105.0.5195.52 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. |
 | [CVE-2022-41128](https://www.cve.org/CVERecord?id=CVE-2022-41128) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-12-09 | 0.248 | 8.8 | ✅ | Windows Scripting Languages Remote Code Execution Vulnerability |
 | [CVE-2022-1096](https://www.cve.org/CVERecord?id=CVE-2022-1096) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-04-18 | 0.247 | 8.8 | ✅ | Type confusion in V8 in Google Chrome prior to 99.0.4844.84 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. |
+| [CVE-2026-32202](https://www.cve.org/CVERecord?id=CVE-2026-32202) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-05-12 | 0.690 | 4.3 | ✅ | Protection mechanism failure in Windows Shell allows an unauthorized attacker to perform spoofing over a network. |
 | [CVE-2025-31201](https://www.cve.org/CVERecord?id=CVE-2025-31201) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-05-08 | 0.140 | 9.8 | ✅ | This issue was addressed by removing the vulnerable code. This issue is fixed in iOS 18.4.1 and iPadOS 18.4.1, macOS Sequoia 15.4.1, tvOS 18.4.1, visionOS 2.4.… |
 | [CVE-2023-32439](https://www.cve.org/CVERecord?id=CVE-2023-32439) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-07-14 | 0.240 | 8.8 | ✅ | A type confusion issue was addressed with improved checks. This issue is fixed in iOS 16.5.1 and iPadOS 16.5.1, iOS 15.7.7 and iPadOS 15.7.7, macOS Ventura 13.… |
 | [CVE-2023-41993](https://www.cve.org/CVERecord?id=CVE-2023-41993) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-10-16 | 0.237 | 8.8 | ✅ | The issue was addressed with improved checks. This issue is fixed in macOS Sonoma 14. Processing web content may lead to arbitrary code execution. Apple is awa… |
-| [CVE-2026-32202](https://www.cve.org/CVERecord?id=CVE-2026-32202) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-05-12 | 0.686 | 4.3 | ✅ | Protection mechanism failure in Windows Shell allows an unauthorized attacker to perform spoofing over a network. |
 | [CVE-2024-43573](https://www.cve.org/CVERecord?id=CVE-2024-43573) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-29 | 0.464 | 6.5 | ✅ | Windows MSHTML Platform Spoofing Vulnerability |
 | [CVE-2024-4947](https://www.cve.org/CVERecord?id=CVE-2024-4947) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-06-10 | 0.152 | 9.6 | ✅ | Type Confusion in V8 in Google Chrome prior to 125.0.6422.60 allowed a remote attacker to execute arbitrary code inside a sandbox via a crafted HTML page. (Chr… |
 | [CVE-2023-32435](https://www.cve.org/CVERecord?id=CVE-2023-32435) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-07-14 | 0.230 | 8.8 | ✅ | A memory corruption issue was addressed with improved state management. This issue is fixed in macOS Ventura 13.3, Safari 16.4, iOS 16.4 and iPadOS 16.4, iOS 1… |
@@ -229,7 +230,6 @@ Top critical items:
 | [CVE-2023-28206](https://www.cve.org/CVERecord?id=CVE-2023-28206) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-05-01 | 0.232 | 8.6 | ✅ | An out-of-bounds write issue was addressed with improved input validation. This issue is fixed in macOS Monterey 12.6.5, iOS 16.4.1 and iPadOS 16.4.1, macOS Ve… |
 | [CVE-2026-139934](https://www.cve.org/CVERecord?id=CVE-2026-139934) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-07 | 0.097 | 9.8 | ✅ | Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. |
 | [CVE-2025-10585](https://www.cve.org/CVERecord?id=CVE-2025-10585) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-10-14 | 0.094 | 9.8 | ✅ | Type confusion in V8 in Google Chrome prior to 140.0.7339.185 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromi… |
-| [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-12 | 0.092 | 9.8 | ✅ | Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. |
 | [CVE-2026-6973](https://www.cve.org/CVERecord?id=CVE-2026-6973) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-05-10 | 0.350 | 7.2 | ✅ | An Improper Input Validation in Ivanti EPMM before versions 12.6.1.1, 12.7.0.1, and 12.8.0.1 allows a remotely authenticated user with administrative access to… |
 | [CVE-2023-37450](https://www.cve.org/CVERecord?id=CVE-2023-37450) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-08-03 | 0.190 | 8.8 | ✅ | The issue was addressed with improved checks. This issue is fixed in iOS 16.6 and iPadOS 16.6, Safari 16.5.2, tvOS 16.6, macOS Ventura 13.5, watchOS 9.6. Proce… |
 | [CVE-2025-43529](https://www.cve.org/CVERecord?id=CVE-2025-43529) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-01-05 | 0.189 | 8.8 | ✅ | A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 26.2, iOS 18.7.3 and iPadOS 18.7.3, iOS 26.2 and iPadOS 26.… |
@@ -253,6 +253,27 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 10 | [CVE-2026-144435](https://www.cve.org/CVERecord?id=CVE-2026-144435) | 🔴 In CISA KEV |
+| Dec 10 | [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | 🔴 In CISA KEV |
+| Dec 10 | [CVE-2026-19496](https://www.cve.org/CVERecord?id=CVE-2026-19496) | 🆕 New |
+| Dec 10 | [CVE-2026-76594](https://www.cve.org/CVERecord?id=CVE-2026-76594) | 🆕 New |
+| Dec 10 | [CVE-2026-87049](https://www.cve.org/CVERecord?id=CVE-2026-87049) | 🆕 New |
+| Dec 10 | [CVE-2026-92218](https://www.cve.org/CVERecord?id=CVE-2026-92218) | 🆕 New |
+| Dec 10 | [CVE-2026-23871](https://www.cve.org/CVERecord?id=CVE-2026-23871) | 🔴 In CISA KEV |
+| Dec 10 | [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | 🔴 In CISA KEV |
+| Dec 10 | [CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383) | 🆕 New |
+| Dec 10 | [CVE-2026-142385](https://www.cve.org/CVERecord?id=CVE-2026-142385) | 🆕 New |
+| Dec 10 | [CVE-2026-142386](https://www.cve.org/CVERecord?id=CVE-2026-142386) | 🆕 New |
+| Dec 10 | [CVE-2026-142388](https://www.cve.org/CVERecord?id=CVE-2026-142388) | 🆕 New |
+| Dec 10 | [CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577) | 🆕 New |
+| Dec 10 | [CVE-2026-149133](https://www.cve.org/CVERecord?id=CVE-2026-149133) | 🆕 New |
+| Dec 10 | [CVE-2026-149134](https://www.cve.org/CVERecord?id=CVE-2026-149134) | 🆕 New |
+| Dec 10 | [CVE-2026-149135](https://www.cve.org/CVERecord?id=CVE-2026-149135) | 🆕 New |
+| Dec 10 | [CVE-2026-149136](https://www.cve.org/CVERecord?id=CVE-2026-149136) | 🆕 New |
+| Dec 10 | [CVE-2026-149137](https://www.cve.org/CVERecord?id=CVE-2026-149137) | 🆕 New |
+| Dec 10 | [CVE-2026-149138](https://www.cve.org/CVERecord?id=CVE-2026-149138) | 🆕 New |
+| Dec 10 | [CVE-2026-112196](https://www.cve.org/CVERecord?id=CVE-2026-112196) | 🆕 New |
+| Dec 10 | [CVE-2026-122184](https://www.cve.org/CVERecord?id=CVE-2026-122184) | 🆕 New |
 | Dec 09 | [CVE-2026-126260](https://www.cve.org/CVERecord?id=CVE-2026-126260) | 🆕 New |
 | Dec 09 | [CVE-2026-110740](https://www.cve.org/CVERecord?id=CVE-2026-110740) | 🆕 New |
 | Dec 09 | [CVE-2026-126124](https://www.cve.org/CVERecord?id=CVE-2026-126124) | 🆕 New |
@@ -282,25 +303,4 @@ Top critical items:
 | Dec 09 | [CVE-2026-122199](https://www.cve.org/CVERecord?id=CVE-2026-122199) | 🆕 New |
 | Dec 09 | [CVE-2026-122200](https://www.cve.org/CVERecord?id=CVE-2026-122200) | 🆕 New |
 | Dec 09 | [CVE-2026-122201](https://www.cve.org/CVERecord?id=CVE-2026-122201) | 🆕 New |
-| Dec 09 | [CVE-2026-122202](https://www.cve.org/CVERecord?id=CVE-2026-122202) | 🆕 New |
-| Dec 09 | [CVE-2026-122203](https://www.cve.org/CVERecord?id=CVE-2026-122203) | 🆕 New |
-| Dec 09 | [CVE-2026-122205](https://www.cve.org/CVERecord?id=CVE-2026-122205) | 🆕 New |
-| Dec 09 | [CVE-2026-122206](https://www.cve.org/CVERecord?id=CVE-2026-122206) | 🆕 New |
-| Dec 09 | [CVE-2026-122207](https://www.cve.org/CVERecord?id=CVE-2026-122207) | 🆕 New |
-| Dec 09 | [CVE-2026-122208](https://www.cve.org/CVERecord?id=CVE-2026-122208) | 🆕 New |
-| Dec 09 | [CVE-2026-122209](https://www.cve.org/CVERecord?id=CVE-2026-122209) | 🆕 New |
-| Dec 09 | [CVE-2026-122212](https://www.cve.org/CVERecord?id=CVE-2026-122212) | 🆕 New |
-| Dec 09 | [CVE-2026-122213](https://www.cve.org/CVERecord?id=CVE-2026-122213) | 🆕 New |
-| Dec 09 | [CVE-2026-122214](https://www.cve.org/CVERecord?id=CVE-2026-122214) | 🆕 New |
-| Dec 09 | [CVE-2026-122215](https://www.cve.org/CVERecord?id=CVE-2026-122215) | 🆕 New |
-| Dec 09 | [CVE-2026-122216](https://www.cve.org/CVERecord?id=CVE-2026-122216) | 🆕 New |
-| Dec 09 | [CVE-2026-122217](https://www.cve.org/CVERecord?id=CVE-2026-122217) | 🆕 New |
-| Dec 09 | [CVE-2026-122218](https://www.cve.org/CVERecord?id=CVE-2026-122218) | 🆕 New |
-| Dec 09 | [CVE-2026-122219](https://www.cve.org/CVERecord?id=CVE-2026-122219) | 🆕 New |
-| Dec 09 | [CVE-2026-122272](https://www.cve.org/CVERecord?id=CVE-2026-122272) | 🆕 New |
-| Dec 09 | [CVE-2026-122273](https://www.cve.org/CVERecord?id=CVE-2026-122273) | 🆕 New |
-| Dec 09 | [CVE-2026-122275](https://www.cve.org/CVERecord?id=CVE-2026-122275) | 🆕 New |
-| Dec 09 | [CVE-2026-122277](https://www.cve.org/CVERecord?id=CVE-2026-122277) | 🆕 New |
-| Dec 09 | [CVE-2026-122278](https://www.cve.org/CVERecord?id=CVE-2026-122278) | 🆕 New |
-| Dec 09 | [CVE-2026-122280](https://www.cve.org/CVERecord?id=CVE-2026-122280) | 🆕 New |
-| ... | | _and 1150 more_ |
+| ... | | _and 1171 more_ |
