@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T15:35:15+00:00",
+  "generated_at": "2026-12-15T12:41:37+00:00",
   "vendor": "apache_software_foundation",
-  "count": 1629,
+  "count": 1630,
   "items": [
     {
       "cve_id": "CVE-2022-22719",
@@ -39670,6 +39670,38 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-148997",
+      "description": "Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 \n  on all platforms allows a client with network access to call the gRPC service without a client certificate via a server started \n  with --client-auth-required but without a readable --trust-cert-collection file, or with --client-auth-required but without \n  --secure.\n\n  Users are recommended to upgrade to version 3.3.3 or 4.0.0, which fixes this issue. Users who cannot upgrade should confirm that \n  both --secure and a valid --trust-cert-collection are set.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tika",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-BETA2",
+              "lessThan": "4.0.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tika",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-22022",

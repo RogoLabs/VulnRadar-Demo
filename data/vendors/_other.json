@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T15:35:15+00:00",
+  "generated_at": "2026-12-15T12:41:37+00:00",
   "vendor": "_other",
-  "count": 1033,
+  "count": 1034,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -55541,6 +55541,67 @@
         "cpe_count": 0,
         "reference_count": 4
       }
+    },
+    {
+      "cve_id": "CVE-2026-147453",
+      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the Facelets `c:set` tag evaluates the expressions in its body and then evaluates the resulting text a second time as an Expression Language expression. When the body of a `c:set` tag refers to data which a client can influence, such as a request parameter or a stored value, a client can supply an expression which the server evaluates, with access to the objects and methods reachable from the Expression Language context of the application.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.3.102",
+              "lessThanOrEqual": "2.3.21",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.32",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0",
+              "lessThan": "4.1.23",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-M1",
+              "lessThan": "5.0.0-M15",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-18660",
