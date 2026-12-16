@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:41:37+00:00",
+  "generated_at": "2026-12-16T06:32:08+00:00",
   "vendor": "vmware",
   "count": 103,
   "items": [
@@ -121,7 +121,7 @@
         "shortDescription": "VMware Tools contains an authentication bypass vulnerability in the vgauth module. A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine. An attacker must have root access over ESXi to exploit this vulnerability.",
         "requiredAction": "Apply updates per vendor instructions.",
         "dueDate": "2023-07-14",
-        "knownRansomwareCampaignUse": "Unknown"
+        "knownRansomwareCampaignUse": "Known"
       },
       "nvd": {
         "cvss_v3_score": 3.9,
@@ -190,7 +190,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.01377,
+      "probability_score": 0.01849,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -258,7 +258,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.01078,
+      "probability_score": 0.01248,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -326,7 +326,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.30273,
+      "probability_score": 0.33945,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -394,7 +394,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.01148,
+      "probability_score": 0.01375,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -514,7 +514,7 @@
         "vendor:vmware"
       ],
       "active_threat": true,
-      "probability_score": 0.98434,
+      "probability_score": 0.99234,
       "kev": {
         "cveID": "CVE-2023-34048",
         "vendorProject": "VMware",
@@ -2518,7 +2518,7 @@
         "vendor:vmware"
       ],
       "active_threat": false,
-      "probability_score": 0.00443,
+      "probability_score": 0.00503,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3131,8 +3131,19 @@
         "product:vmware vcenter server",
         "vendor:vmware"
       ],
-      "active_threat": false,
+      "active_threat": true,
       "probability_score": 0.20709,
+      "kev": {
+        "cveID": "CVE-2026-123903",
+        "vendorProject": "Broadcom",
+        "product": "VMware vCenter Server",
+        "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+        "dateAdded": "2026-12-15",
+        "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-18",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
