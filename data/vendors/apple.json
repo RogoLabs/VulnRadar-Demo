@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:06:48+00:00",
+  "generated_at": "2026-12-17T05:27:46+00:00",
   "vendor": "apple",
   "count": 1398,
   "items": [
@@ -65733,7 +65733,7 @@
     },
     {
       "cve_id": "CVE-2026-112461",
-      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2, visionOS 27.2. Processing a maliciously crafted 3D model may lead to memory corruption.",
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.2, macOS Tahoe 26.7.4, visionOS 27.2. Processing a maliciously crafted 3D model may lead to memory corruption.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -65758,6 +65758,18 @@
         },
         {
           "vendor": "apple",
+          "product": "ipados",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "26.7.4",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "apple",
           "product": "macos",
           "versions": [
             {
@@ -65769,7 +65781,19 @@
             {
               "version": "0",
               "status": "affected",
+              "lessThan": "15.8.4",
+              "versionType": "custom"
+            },
+            {
+              "version": "0",
+              "status": "affected",
               "lessThan": "26.7.2",
+              "versionType": "custom"
+            },
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "26.7.4",
               "versionType": "custom"
             },
             {
@@ -65800,6 +65824,7 @@
       "priority_label": "",
       "matched_terms": [
         "product:ios and ipados",
+        "product:ipados",
         "product:macos",
         "product:visionos",
         "vendor:apple"
@@ -98991,7 +99016,7 @@
     },
     {
       "cve_id": "CVE-2026-86919",
-      "description": "A stack overflow was addressed with improved input validation. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, visionOS 27. An attacker with a paired Bluetooth device may be able to execute arbitrary code.",
+      "description": "A stack overflow was addressed with improved input validation. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, iPadOS 26.7.4, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, visionOS 27. An attacker with a paired Bluetooth device may be able to execute arbitrary code.",
       "cvss_score": 8.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -99010,6 +99035,18 @@
               "version": "0",
               "status": "affected",
               "lessThan": "27",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "apple",
+          "product": "ipados",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "26.7.4",
               "versionType": "custom"
             }
           ]
@@ -99058,6 +99095,7 @@
       "priority_label": "",
       "matched_terms": [
         "product:ios and ipados",
+        "product:ipados",
         "product:macos",
         "product:visionos",
         "vendor:apple"

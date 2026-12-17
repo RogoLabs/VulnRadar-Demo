@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:06:48+00:00",
+  "generated_at": "2026-12-17T05:27:46+00:00",
   "vendor": "google_cloud",
-  "count": 63,
+  "count": 65,
   "items": [
     {
       "cve_id": "CVE-2025-0982",
@@ -1399,6 +1399,38 @@
       }
     },
     {
+      "cve_id": "CVE-2026-106168",
+      "description": "A Confused Deputy vulnerability in the synchronization process of Google Cloud API Hub prior to 2026-09-23 allowed an authenticated attacker to manipulate pending configuration tasks via a time-of-check to time-of-use (TOCTOU) condition, enabling the exfiltration of OpenAPI specifications, deployment resource names, public endpoints, and operational topology metadata from another tenant's API Gateway.\n\n\nThis vulnerability was mitigated on 23 September 2026, and no customer action is needed.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:N/SA:N/U:Clear",
+      "affected": [
+        {
+          "vendor": "google cloud",
+          "product": "google cloud api hub",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2026-09-23",
+              "versionType": "date"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:google cloud api hub",
+        "vendor:google cloud"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-106169",
       "description": "A Deserialization of Untrusted Data vulnerability in the eventbus execution in Google Cloud Application Integration versions prior to 2026-09-22 on Google Cloud Platform allows an authenticated attacker to achieve remote code execution using a crafted serialized Java object.\n\n\nThis vulnerability was patched on 22 September 2026, and no customer action is needed.",
       "cvss_score": 9.4,
@@ -1596,6 +1628,38 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-126056",
+      "description": "An Incorrect Authorization vulnerability in GitHub integration endpoints in Cloud Build prior to 2026-10-20 allows an authenticated attacker to create, modify, or delete GitHub integration configurations in other projects and disclose Secret Manager secrets accessible to the Cloud Build service agent via crafted API requests.\n\n\nThis vulnerability was patched on 20 October 2026, and no customer action is needed.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:L/SI:N/SA:N/U:Clear",
+      "affected": [
+        {
+          "vendor": "google cloud",
+          "product": "cloud build",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "2026-10-20",
+              "versionType": "date"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:cloud build",
+        "vendor:google cloud"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00153
     },
     {
       "cve_id": "CVE-2026-12537",

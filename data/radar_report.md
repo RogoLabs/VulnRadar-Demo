@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-17T00:06:52+00:00`
+Generated: `2026-12-17T05:27:49+00:00`
 
 ## Executive Summary
 
@@ -38,11 +38,11 @@ Top critical items:
 
 ## Summary
 
-- Total items: **27176**
-- Watchlist hits: **26645**
-- CISA KEVs: **929**
-- Exploit Intel (PoC): **1032**
-- Exploit Intel + Watchlist (CRITICAL): **501**
+- Total items: **27184**
+- Watchlist hits: **26653**
+- CISA KEVs: **930**
+- Exploit Intel (PoC): **1033**
+- Exploit Intel + Watchlist (CRITICAL): **502**
 
 ## Top Findings (max 200)
 
@@ -158,7 +158,7 @@ Top critical items:
 | [CVE-2023-24955](https://www.cve.org/CVERecord?id=CVE-2023-24955) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-04-16 | 0.850 | 7.2 | ✅ | Microsoft SharePoint Server Remote Code Execution Vulnerability |
 | [CVE-2022-34713](https://www.cve.org/CVERecord?id=CVE-2022-34713) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-08-30 | 0.776 | 7.8 | ✅ | Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability |
 | [CVE-2025-4427](https://www.cve.org/CVERecord?id=CVE-2025-4427) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-06-09 | 0.999 | 5.3 | ✅ | An authentication bypass in the API component of Ivanti Endpoint Manager Mobile 12.5.0.0 and prior allows attackers to access protected resources without prope… |
-| [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | CRITICAL (CISA KEV + Watchlist) | CRITICAL |  | ✅ | 2026-12-19 | 0.769 | 7.5 | ✅ | Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network. |
+| [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-19 | 0.769 | 7.5 | ✅ | Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network. |
 | [CVE-2025-20362](https://www.cve.org/CVERecord?id=CVE-2025-20362) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-09-26 | 0.869 | 6.5 | ✅ | Update: On November 5, 2025, Cisco became aware of a new attack variant against devices running Cisco Secure ASA Software or Cisco Secure FTD Software releases… |
 | [CVE-2026-129448](https://www.cve.org/CVERecord?id=CVE-2026-129448) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-11-23 | 0.518 | 9.8 | ✅ | Deserialization of Untrusted Data in Apache Roller versions 4.0.0 through 6.1.4 allows an unauthenticated remote attacker to execute arbitrary code. The XML-RP… |
 | [CVE-2023-21529](https://www.cve.org/CVERecord?id=CVE-2023-21529) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-04-27 | 0.616 | 8.8 | ✅ | Microsoft Exchange Server Remote Code Execution Vulnerability |
@@ -253,6 +253,21 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 17 | [CVE-2022-0342](https://www.cve.org/CVERecord?id=CVE-2022-0342) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2026-41225](https://www.cve.org/CVERecord?id=CVE-2026-41225) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2026-120017](https://www.cve.org/CVERecord?id=CVE-2026-120017) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2025-54249](https://www.cve.org/CVERecord?id=CVE-2025-54249) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2024-25608](https://www.cve.org/CVERecord?id=CVE-2024-25608) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2025-4388](https://www.cve.org/CVERecord?id=CVE-2025-4388) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2025-4576](https://www.cve.org/CVERecord?id=CVE-2025-4576) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2024-37152](https://www.cve.org/CVERecord?id=CVE-2024-37152) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2026-58072](https://www.cve.org/CVERecord?id=CVE-2026-58072) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2026-58073](https://www.cve.org/CVERecord?id=CVE-2026-58073) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2025-29927](https://www.cve.org/CVERecord?id=CVE-2025-29927) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2025-46337](https://www.cve.org/CVERecord?id=CVE-2025-46337) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2025-4123](https://www.cve.org/CVERecord?id=CVE-2025-4123) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2026-86934](https://www.cve.org/CVERecord?id=CVE-2026-86934) | 🔴 In CISA KEV |
+| Dec 17 | [CVE-2023-45648](https://www.cve.org/CVERecord?id=CVE-2023-45648) | 🔴 In CISA KEV |
 | Dec 16 | [CVE-2026-127137](https://www.cve.org/CVERecord?id=CVE-2026-127137) | 🆕 New |
 | Dec 16 | [CVE-2026-128848](https://www.cve.org/CVERecord?id=CVE-2026-128848) | 🆕 New |
 | Dec 16 | [CVE-2026-18455](https://www.cve.org/CVERecord?id=CVE-2026-18455) | 🆕 New |
@@ -288,19 +303,4 @@ Top critical items:
 | Dec 11 | [CVE-2026-149837](https://www.cve.org/CVERecord?id=CVE-2026-149837) | 🆕 New |
 | Dec 11 | [CVE-2026-129475](https://www.cve.org/CVERecord?id=CVE-2026-129475) | 🆕 New |
 | Dec 11 | [CVE-2026-129819](https://www.cve.org/CVERecord?id=CVE-2026-129819) | 🆕 New |
-| Dec 11 | [CVE-2026-129901](https://www.cve.org/CVERecord?id=CVE-2026-129901) | 🆕 New |
-| Dec 11 | [CVE-2026-129917](https://www.cve.org/CVERecord?id=CVE-2026-129917) | 🆕 New |
-| Dec 11 | [CVE-2026-132172](https://www.cve.org/CVERecord?id=CVE-2026-132172) | 🆕 New |
-| Dec 11 | [CVE-2026-133731](https://www.cve.org/CVERecord?id=CVE-2026-133731) | 🆕 New |
-| Dec 11 | [CVE-2026-133741](https://www.cve.org/CVERecord?id=CVE-2026-133741) | 🆕 New |
-| Dec 11 | [CVE-2026-133953](https://www.cve.org/CVERecord?id=CVE-2026-133953) | 🆕 New |
-| Dec 11 | [CVE-2026-134067](https://www.cve.org/CVERecord?id=CVE-2026-134067) | 🆕 New |
-| Dec 11 | [CVE-2026-134127](https://www.cve.org/CVERecord?id=CVE-2026-134127) | 🆕 New |
-| Dec 11 | [CVE-2026-134928](https://www.cve.org/CVERecord?id=CVE-2026-134928) | 🆕 New |
-| Dec 11 | [CVE-2026-135072](https://www.cve.org/CVERecord?id=CVE-2026-135072) | 🆕 New |
-| Dec 11 | [CVE-2026-135076](https://www.cve.org/CVERecord?id=CVE-2026-135076) | 🆕 New |
-| Dec 11 | [CVE-2026-135077](https://www.cve.org/CVERecord?id=CVE-2026-135077) | 🆕 New |
-| Dec 11 | [CVE-2026-135086](https://www.cve.org/CVERecord?id=CVE-2026-135086) | 🆕 New |
-| Dec 11 | [CVE-2026-136802](https://www.cve.org/CVERecord?id=CVE-2026-136802) | 🆕 New |
-| Dec 11 | [CVE-2026-136804](https://www.cve.org/CVERecord?id=CVE-2026-136804) | 🆕 New |
-| ... | | _and 323 more_ |
+| ... | | _and 317 more_ |

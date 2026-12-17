@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:06:48+00:00",
+  "generated_at": "2026-12-17T05:27:46+00:00",
   "vendor": "google",
-  "count": 4557,
+  "count": 4558,
   "items": [
     {
       "cve_id": "CVE-2022-0096",
@@ -136029,6 +136029,50 @@
         "cpe_count": 1,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-149818",
+      "description": "A use after free and an uncaught exception in the AsyncIO server (grpc.aio) of gRPC Python (grpcio) allow a remote attacker who can connect to the server to cause a denial of service and, on servers with registered methods, memory corruption that can lead to remote code execution, via an HTTP/2 request whose :path header (the method name) is not valid UTF-8. The request is processed before server interceptors and handlers run, including any authentication they perform. Turning the memory corruption into code execution also requires other RPCs that the attacker has open on the same server.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "grpc python (grpcio)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.84.0",
+              "lessThan": "1.84.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.85.0",
+              "lessThan": "1.85.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "1.86.0",
+              "lessThan": "1.86.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:grpc python (grpcio)",
+        "vendor:google"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-14005",
