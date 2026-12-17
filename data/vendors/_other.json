@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T17:59:03+00:00",
+  "generated_at": "2026-12-17T00:06:48+00:00",
   "vendor": "_other",
-  "count": 1052,
+  "count": 1066,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -7521,6 +7521,876 @@
       }
     },
     {
+      "cve_id": "CVE-2022-0342",
+      "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg/zywall series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.20 through 4.70"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.50 through 5.20"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.32 through 5.20"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.30 through 5.20"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nsg series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.20 through 1.33 Patch 4"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.94874,
+      "kev": {
+        "cveID": "CVE-2022-0342",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 7.5,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 48,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2022-30525",
+      "description": "A OS command injection vulnerability in the CGI program of Zyxel USG FLEX 100(W) firmware versions 5.00 through 5.21 Patch 1, USG FLEX 200 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 500 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 700 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 50(W) firmware versions 5.10 through 5.21 Patch 1, USG20(W)-VPN firmware versions 5.10 through 5.21 Patch 1, ATP series firmware versions 5.10 through 5.21 Patch 1, VPN series firmware versions 4.60 through 5.21 Patch 1, which could allow an attacker to modify specific files and then execute some OS commands on a vulnerable device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 100(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 200 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 500 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 700 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.00 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.21 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg 20(w)-vpn firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.10 through 5.21 Patch 1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.99944,
+      "kev": {
+        "cveID": "CVE-2022-30525",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability",
+        "dateAdded": "2022-05-16",
+        "shortDescription": "A command injection vulnerability in the CGI program of some Zyxel firewall versions could allow an attacker to modify specific files and then execute some OS commands on a vulnerable device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2022-06-06",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": 10.0,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 32,
+        "reference_count": 11
+      }
+    },
+    {
+      "cve_id": "CVE-2023-27992",
+      "description": "The pre-authentication command injection vulnerability in the Zyxel NAS326 firmware versions prior to\u00a0V5.21(AAZF.14)C0, NAS540 firmware versions prior to\u00a0V5.21(AATB.11)C0, and NAS542\u00a0firmware versions prior to V5.21(ABAG.11)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands remotely by sending a crafted HTTP request.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "nas326 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AAZF.14)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas540 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(AATB.11)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "nas542 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "< V5.21(ABAG.11)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.82264,
+      "kev": {
+        "cveID": "CVE-2023-27992",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Network-Attached Storage (NAS) Devices",
+        "vulnerabilityName": "Zyxel Multiple NAS Devices Command Injection Vulnerability",
+        "dateAdded": "2023-06-23",
+        "shortDescription": "Multiple Zyxel network-attached storage (NAS) devices contain a pre-authentication command injection vulnerability that could allow an unauthenticated attacker to execute commands remotely via a crafted HTTP request.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-07-14",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 6,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2023-28771",
+      "description": "Improper error message handling in Zyxel ZyWALL/USG series firmware versions 4.60 through 4.73, VPN series firmware versions 4.60 through 5.35, USG FLEX series firmware versions 4.60 through 5.35, and ATP series firmware versions 4.60 through 5.35, which could allow an unauthenticated attacker to execute some OS commands remotely by sending crafted packets to an affected device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "zywall/usg series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 4.73",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 5.35",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "4.60 through 5.35",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.99284,
+      "kev": {
+        "cveID": "CVE-2023-28771",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability",
+        "dateAdded": "2023-05-31",
+        "shortDescription": "Zyxel ATP, USG FLEX, VPN, and ZyWALL/USG firewalls allow for improper error message handling which could allow an unauthenticated attacker to execute OS commands remotely by sending crafted packets to an affected device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-06-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 40,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2023-33009",
+      "description": "A buffer overflow vulnerability in the notification function in Zyxel ATP series firmware versions 4.60 through 5.36 Patch 1, USG FLEX series firmware versions 4.60 through 5.36 Patch 1, USG FLEX 50(W) firmware versions 4.60 through 5.36 Patch 1, USG20(W)-VPN firmware versions 4.60 through 5.36 Patch 1, VPN series firmware versions 4.60 through 5.36 Patch 1, ZyWALL/USG series firmware versions 4.60 through 4.73 Patch 1, could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and even a remote code execution on an affected device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 5.36 Patch 1"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "zywall/usg series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.60 through 4.73 Patch 1"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.28144,
+      "kev": {
+        "cveID": "CVE-2023-33009",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Buffer Overflow Vulnerability",
+        "dateAdded": "2023-06-05",
+        "shortDescription": "Zyxel ATP, USG FLEX, USG FLEX 50(W), USG20(W)-VPN, VPN, and ZyWALL/USG firewalls contain a buffer overflow vulnerability in the notification function that could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and remote code execution on an affected device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-06-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 92,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2023-33010",
+      "description": "A buffer overflow vulnerability in the ID processing function in Zyxel ATP series firmware versions 4.32 through 5.36 Patch 1, USG FLEX series firmware versions 4.50 through 5.36 Patch 1, USG FLEX 50(W) firmware versions 4.25 through 5.36 Patch 1, USG20(W)-VPN firmware versions 4.25 through 5.36 Patch 1, VPN series firmware versions 4.30 through 5.36 Patch 1, ZyWALL/USG series firmware versions 4.25 through 4.73 Patch 1, could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and even a remote code execution on an affected device.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "version": "4.32 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "version": "4.50 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) firmware",
+          "versions": [
+            {
+              "version": "4.25 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn firmware",
+          "versions": [
+            {
+              "version": "4.25 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "vpn series firmware",
+          "versions": [
+            {
+              "version": "4.30 through 5.36 Patch 1",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "zywall/usg series firmware",
+          "versions": [
+            {
+              "version": "4.25 through 4.73 Patch 1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.29024,
+      "kev": {
+        "cveID": "CVE-2023-33010",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Buffer Overflow Vulnerability",
+        "dateAdded": "2023-06-05",
+        "shortDescription": "Zyxel ATP, USG FLEX, USG FLEX 50(W), USG20(W)-VPN, VPN, and ZyWALL/USG firewalls contain a buffer overflow vulnerability in the ID processing function that could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and remote code execution on an affected device.",
+        "requiredAction": "Apply updates per vendor instructions.",
+        "dueDate": "2023-06-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 90,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2024-11667",
+      "description": "A directory traversal vulnerability in the web management interface of Zyxel ATP series firmware versions V5.00 through V5.38, USG FLEX series firmware\u00a0versions V5.00 through V5.38,\u00a0USG FLEX 50(W) series firmware\u00a0versions V5.10 through V5.38, and\u00a0USG20(W)-VPN series firmware\u00a0versions V5.10 through V5.38 could allow an attacker to download or upload files via a crafted URL.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "atp series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.00 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg flex 50(w) series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.10 through V5.38"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "usg20(w)-vpn series firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "versions V5.10 through V5.38"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.02954,
+      "kev": {
+        "cveID": "CVE-2024-11667",
+        "vendorProject": "Zyxel",
+        "product": "Multiple Firewalls",
+        "vulnerabilityName": "Zyxel Multiple Firewalls Path Traversal Vulnerability",
+        "dateAdded": "2024-12-03",
+        "shortDescription": "Multiple Zyxel firewalls contain a path traversal vulnerability in the web management interface that could allow an attacker to download or upload files via a crafted URL.",
+        "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+        "dueDate": "2024-12-24",
+        "knownRansomwareCampaignUse": "Known"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 21,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-40890",
+      "description": "**UNSUPPORTED WHEN ASSIGNED**\nA post-authentication command injection vulnerability in the CGI program of the legacy DSL CPE Zyxel VMG4325-B10A firmware version 1.00(AAFR.4)C0_20170615 could allow an authenticated attacker to execute operating system (OS) commands on an affected device by sending a crafted HTTP POST request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg4325-b10a firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(AAFR.4)C0_20170615"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.20734,
+      "kev": {
+        "cveID": "CVE-2024-40890",
+        "vendorProject": "Zyxel",
+        "product": "DSL CPE Devices",
+        "vulnerabilityName": "Zyxel DSL CPE OS Command Injection Vulnerability",
+        "dateAdded": "2025-02-11",
+        "shortDescription": "Multiple Zyxel DSL CPE devices contain a post-authentication command injection vulnerability in the CGI program that could allow an authenticated attacker to execute OS commands via a crafted HTTP request.",
+        "requiredAction": "The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization if a current mitigation is unavailable.",
+        "dueDate": "2025-03-04",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 28,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2024-40891",
+      "description": "**UNSUPPORTED WHEN ASSIGNED**\nA post-authentication command injection vulnerability in the management commands of the legacy DSL CPE Zyxel VMG4325-B10A firmware version\u00a01.00(AAFR.4)C0_20170615 could allow an authenticated attacker to execute operating system (OS) commands\u00a0on an affected device via Telnet.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "vmg4325-b10a firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 1.00(AAFR.4)C0_20170615"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.22748,
+      "kev": {
+        "cveID": "CVE-2024-40891",
+        "vendorProject": "Zyxel",
+        "product": "DSL CPE Devices",
+        "vulnerabilityName": "Zyxel DSL CPE OS Command Injection Vulnerability",
+        "dateAdded": "2025-02-11",
+        "shortDescription": "Multiple Zyxel DSL CPE devices contain a post-authentication command injection vulnerability in the management commands that could allow an authenticated attacker to execute OS commands via Telnet.",
+        "requiredAction": "The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization if a current mitigation is unavailable.",
+        "dueDate": "2025-03-04",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 28,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-7273",
+      "description": "A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through\u00a02.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTQ.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHH.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-8hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHI.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-10hp firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAZI.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-16 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHJ.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHL.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24e firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHK.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24ep firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTO.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-24hpv2 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(ABTP.1)C0"
+            }
+          ]
+        },
+        {
+          "vendor": "zyxel",
+          "product": "gs1900-48 firmware",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "<= 2.90(AAHN.1)C0"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.0148,
+      "kev": {
+        "cveID": "CVE-2026-7273",
+        "vendorProject": "Zyxel",
+        "product": "GS1900 Series Switches",
+        "vulnerabilityName": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
+        "dateAdded": "2026-09-21",
+        "shortDescription": "Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-09-24",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-121"
+        ],
+        "cpe_count": 20,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2022-0543",
       "description": "It was discovered, that redis, a persistent key-value database, due to a packaging issue, is prone to a (Debian-specific) Lua sandbox escape, which could result in remote code execution.",
       "cvss_score": 10.0,
@@ -8233,6 +9103,81 @@
         ],
         "cpe_count": 3,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-41225",
+      "description": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands.\n\n\u00a0Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "f5",
+          "product": "big-ip",
+          "versions": [
+            {
+              "status": "unaffected",
+              "version": "21.1.0",
+              "lessThan": "*",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "21.0.0",
+              "lessThan": "21.0.0.2",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "17.5.0",
+              "lessThan": "17.5.1.6",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "17.1.0",
+              "lessThan": "17.1.3.2",
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "16.1.0",
+              "lessThan": "*",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00367,
+      "kev": {
+        "cveID": "CVE-2026-41225",
+        "vendorProject": "F5",
+        "product": "BIG-IP",
+        "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-648"
+        ],
+        "cpe_count": 84,
+        "reference_count": 1
       }
     },
     {
@@ -15003,6 +15948,115 @@
       }
     },
     {
+      "cve_id": "CVE-2026-120017",
+      "description": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "sap_se",
+          "product": "sap netweaver as abap and abap platform (saml2 service provider)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 702"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 731"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 740"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 750"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 751"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 752"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 753"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 754"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 755"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 756"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 757"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 758"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 816"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 920"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 921"
+            },
+            {
+              "status": "affected",
+              "version": "SAP_BASIS 922"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.0044,
+      "kev": {
+        "cveID": "CVE-2026-120017",
+        "vendorProject": "SAP",
+        "product": "NetWeaver AS ABAP and ABAP Platform",
+        "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2022-23131",
       "description": "In the case of instances where the SAML SSO authentication is enabled (non-default), session data can be modified by a malicious actor, because a user login stored in the session was not verified. Malicious unauthenticated actor may exploit this issue to escalate privileges and gain admin access to Zabbix Frontend. To perform the attack, SAML authentication is required to be enabled and the actor has to know the username of Zabbix user (or use the guest account, which is disabled by default).",
       "cvss_score": 9.1,
@@ -15771,6 +16825,57 @@
         ],
         "cpe_count": 152,
         "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2025-54249",
+      "description": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access.",
+      "cvss_score": 6.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "adobe",
+          "product": "adobe experience manager",
+          "versions": [
+            {
+              "lessThanOrEqual": "6.5.23.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.02248,
+      "kev": {
+        "cveID": "CVE-2025-54249",
+        "vendorProject": "Adobe",
+        "product": "Experience Manager",
+        "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-30",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 4,
+        "reference_count": 1
       }
     },
     {
@@ -18659,787 +19764,6 @@
         ],
         "cpe_count": 6,
         "reference_count": 12
-      }
-    },
-    {
-      "cve_id": "CVE-2022-30525",
-      "description": "A OS command injection vulnerability in the CGI program of Zyxel USG FLEX 100(W) firmware versions 5.00 through 5.21 Patch 1, USG FLEX 200 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 500 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 700 firmware versions 5.00 through 5.21 Patch 1, USG FLEX 50(W) firmware versions 5.10 through 5.21 Patch 1, USG20(W)-VPN firmware versions 5.10 through 5.21 Patch 1, ATP series firmware versions 5.10 through 5.21 Patch 1, VPN series firmware versions 4.60 through 5.21 Patch 1, which could allow an attacker to modify specific files and then execute some OS commands on a vulnerable device.",
-      "cvss_score": 9.8,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 100(w) firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "5.00 through 5.21 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 200 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "5.00 through 5.21 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 500 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "5.00 through 5.21 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 700 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "5.00 through 5.21 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "atp series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "5.10 through 5.21 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "vpn series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "4.60 through 5.21 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 50(w) firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "5.10 through 5.21 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg 20(w)-vpn firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "5.10 through 5.21 Patch 1"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.99944,
-      "kev": {
-        "cveID": "CVE-2022-30525",
-        "vendorProject": "Zyxel",
-        "product": "Multiple Firewalls",
-        "vulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability",
-        "dateAdded": "2022-05-16",
-        "shortDescription": "A command injection vulnerability in the CGI program of some Zyxel firewall versions could allow an attacker to modify specific files and then execute some OS commands on a vulnerable device.",
-        "requiredAction": "Apply updates per vendor instructions.",
-        "dueDate": "2022-06-06",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": 10.0,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-78"
-        ],
-        "cpe_count": 32,
-        "reference_count": 11
-      }
-    },
-    {
-      "cve_id": "CVE-2023-27992",
-      "description": "The pre-authentication command injection vulnerability in the Zyxel NAS326 firmware versions prior to\u00a0V5.21(AAZF.14)C0, NAS540 firmware versions prior to\u00a0V5.21(AATB.11)C0, and NAS542\u00a0firmware versions prior to V5.21(ABAG.11)C0 could allow an unauthenticated attacker to execute some operating system (OS) commands remotely by sending a crafted HTTP request.",
-      "cvss_score": 9.8,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "nas326 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "< V5.21(AAZF.14)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "nas540 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "< V5.21(AATB.11)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "nas542 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "< V5.21(ABAG.11)C0"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.82264,
-      "kev": {
-        "cveID": "CVE-2023-27992",
-        "vendorProject": "Zyxel",
-        "product": "Multiple Network-Attached Storage (NAS) Devices",
-        "vulnerabilityName": "Zyxel Multiple NAS Devices Command Injection Vulnerability",
-        "dateAdded": "2023-06-23",
-        "shortDescription": "Multiple Zyxel network-attached storage (NAS) devices contain a pre-authentication command injection vulnerability that could allow an unauthenticated attacker to execute commands remotely via a crafted HTTP request.",
-        "requiredAction": "Apply updates per vendor instructions.",
-        "dueDate": "2023-07-14",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-78"
-        ],
-        "cpe_count": 6,
-        "reference_count": 3
-      }
-    },
-    {
-      "cve_id": "CVE-2023-28771",
-      "description": "Improper error message handling in Zyxel ZyWALL/USG series firmware versions 4.60 through 4.73, VPN series firmware versions 4.60 through 5.35, USG FLEX series firmware versions 4.60 through 5.35, and ATP series firmware versions 4.60 through 5.35, which could allow an unauthenticated attacker to execute some OS commands remotely by sending crafted packets to an affected device.",
-      "cvss_score": 9.8,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "zywall/usg series firmware",
-          "versions": [
-            {
-              "version": "4.60 through 4.73",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "vpn series firmware",
-          "versions": [
-            {
-              "version": "4.60 through 5.35",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex series firmware",
-          "versions": [
-            {
-              "version": "4.60 through 5.35",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "atp series firmware",
-          "versions": [
-            {
-              "version": "4.60 through 5.35",
-              "status": "affected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.99284,
-      "kev": {
-        "cveID": "CVE-2023-28771",
-        "vendorProject": "Zyxel",
-        "product": "Multiple Firewalls",
-        "vulnerabilityName": "Zyxel Multiple Firewalls OS Command Injection Vulnerability",
-        "dateAdded": "2023-05-31",
-        "shortDescription": "Zyxel ATP, USG FLEX, VPN, and ZyWALL/USG firewalls allow for improper error message handling which could allow an unauthenticated attacker to execute OS commands remotely by sending crafted packets to an affected device.",
-        "requiredAction": "Apply updates per vendor instructions.",
-        "dueDate": "2023-06-21",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-78"
-        ],
-        "cpe_count": 40,
-        "reference_count": 5
-      }
-    },
-    {
-      "cve_id": "CVE-2023-33009",
-      "description": "A buffer overflow vulnerability in the notification function in Zyxel ATP series firmware versions 4.60 through 5.36 Patch 1, USG FLEX series firmware versions 4.60 through 5.36 Patch 1, USG FLEX 50(W) firmware versions 4.60 through 5.36 Patch 1, USG20(W)-VPN firmware versions 4.60 through 5.36 Patch 1, VPN series firmware versions 4.60 through 5.36 Patch 1, ZyWALL/USG series firmware versions 4.60 through 4.73 Patch 1, could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and even a remote code execution on an affected device.",
-      "cvss_score": 9.8,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "atp series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "4.60 through 5.36 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "4.60 through 5.36 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 50(w) firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "4.60 through 5.36 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg20(w)-vpn firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "4.60 through 5.36 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "vpn series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "4.60 through 5.36 Patch 1"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "zywall/usg series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "4.60 through 4.73 Patch 1"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.28144,
-      "kev": {
-        "cveID": "CVE-2023-33009",
-        "vendorProject": "Zyxel",
-        "product": "Multiple Firewalls",
-        "vulnerabilityName": "Zyxel Multiple Firewalls Buffer Overflow Vulnerability",
-        "dateAdded": "2023-06-05",
-        "shortDescription": "Zyxel ATP, USG FLEX, USG FLEX 50(W), USG20(W)-VPN, VPN, and ZyWALL/USG firewalls contain a buffer overflow vulnerability in the notification function that could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and remote code execution on an affected device.",
-        "requiredAction": "Apply updates per vendor instructions.",
-        "dueDate": "2023-06-26",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-120"
-        ],
-        "cpe_count": 92,
-        "reference_count": 3
-      }
-    },
-    {
-      "cve_id": "CVE-2023-33010",
-      "description": "A buffer overflow vulnerability in the ID processing function in Zyxel ATP series firmware versions 4.32 through 5.36 Patch 1, USG FLEX series firmware versions 4.50 through 5.36 Patch 1, USG FLEX 50(W) firmware versions 4.25 through 5.36 Patch 1, USG20(W)-VPN firmware versions 4.25 through 5.36 Patch 1, VPN series firmware versions 4.30 through 5.36 Patch 1, ZyWALL/USG series firmware versions 4.25 through 4.73 Patch 1, could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and even a remote code execution on an affected device.",
-      "cvss_score": 9.8,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "atp series firmware",
-          "versions": [
-            {
-              "version": "4.32 through 5.36 Patch 1",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex series firmware",
-          "versions": [
-            {
-              "version": "4.50 through 5.36 Patch 1",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 50(w) firmware",
-          "versions": [
-            {
-              "version": "4.25 through 5.36 Patch 1",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg20(w)-vpn firmware",
-          "versions": [
-            {
-              "version": "4.25 through 5.36 Patch 1",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "vpn series firmware",
-          "versions": [
-            {
-              "version": "4.30 through 5.36 Patch 1",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "zywall/usg series firmware",
-          "versions": [
-            {
-              "version": "4.25 through 4.73 Patch 1",
-              "status": "affected"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.29024,
-      "kev": {
-        "cveID": "CVE-2023-33010",
-        "vendorProject": "Zyxel",
-        "product": "Multiple Firewalls",
-        "vulnerabilityName": "Zyxel Multiple Firewalls Buffer Overflow Vulnerability",
-        "dateAdded": "2023-06-05",
-        "shortDescription": "Zyxel ATP, USG FLEX, USG FLEX 50(W), USG20(W)-VPN, VPN, and ZyWALL/USG firewalls contain a buffer overflow vulnerability in the ID processing function that could allow an unauthenticated attacker to cause denial-of-service (DoS) conditions and remote code execution on an affected device.",
-        "requiredAction": "Apply updates per vendor instructions.",
-        "dueDate": "2023-06-26",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-120"
-        ],
-        "cpe_count": 90,
-        "reference_count": 3
-      }
-    },
-    {
-      "cve_id": "CVE-2024-11667",
-      "description": "A directory traversal vulnerability in the web management interface of Zyxel ATP series firmware versions V5.00 through V5.38, USG FLEX series firmware\u00a0versions V5.00 through V5.38,\u00a0USG FLEX 50(W) series firmware\u00a0versions V5.10 through V5.38, and\u00a0USG20(W)-VPN series firmware\u00a0versions V5.10 through V5.38 could allow an attacker to download or upload files via a crafted URL.",
-      "cvss_score": 7.5,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "atp series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "versions V5.00 through V5.38"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "versions V5.00 through V5.38"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg flex 50(w) series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "versions V5.10 through V5.38"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "usg20(w)-vpn series firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "versions V5.10 through V5.38"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.02954,
-      "kev": {
-        "cveID": "CVE-2024-11667",
-        "vendorProject": "Zyxel",
-        "product": "Multiple Firewalls",
-        "vulnerabilityName": "Zyxel Multiple Firewalls Path Traversal Vulnerability",
-        "dateAdded": "2024-12-03",
-        "shortDescription": "Multiple Zyxel firewalls contain a path traversal vulnerability in the web management interface that could allow an attacker to download or upload files via a crafted URL.",
-        "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
-        "dueDate": "2024-12-24",
-        "knownRansomwareCampaignUse": "Known"
-      },
-      "nvd": {
-        "cvss_v3_score": 9.8,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-22"
-        ],
-        "cpe_count": 21,
-        "reference_count": 2
-      }
-    },
-    {
-      "cve_id": "CVE-2024-40890",
-      "description": "**UNSUPPORTED WHEN ASSIGNED**\nA post-authentication command injection vulnerability in the CGI program of the legacy DSL CPE Zyxel VMG4325-B10A firmware version 1.00(AAFR.4)C0_20170615 could allow an authenticated attacker to execute operating system (OS) commands on an affected device by sending a crafted HTTP POST request.",
-      "cvss_score": 8.8,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "vmg4325-b10a firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 1.00(AAFR.4)C0_20170615"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.20734,
-      "kev": {
-        "cveID": "CVE-2024-40890",
-        "vendorProject": "Zyxel",
-        "product": "DSL CPE Devices",
-        "vulnerabilityName": "Zyxel DSL CPE OS Command Injection Vulnerability",
-        "dateAdded": "2025-02-11",
-        "shortDescription": "Multiple Zyxel DSL CPE devices contain a post-authentication command injection vulnerability in the CGI program that could allow an authenticated attacker to execute OS commands via a crafted HTTP request.",
-        "requiredAction": "The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization if a current mitigation is unavailable.",
-        "dueDate": "2025-03-04",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 8.8,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-78"
-        ],
-        "cpe_count": 28,
-        "reference_count": 2
-      }
-    },
-    {
-      "cve_id": "CVE-2024-40891",
-      "description": "**UNSUPPORTED WHEN ASSIGNED**\nA post-authentication command injection vulnerability in the management commands of the legacy DSL CPE Zyxel VMG4325-B10A firmware version\u00a01.00(AAFR.4)C0_20170615 could allow an authenticated attacker to execute operating system (OS) commands\u00a0on an affected device via Telnet.",
-      "cvss_score": 8.8,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "vmg4325-b10a firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 1.00(AAFR.4)C0_20170615"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.22748,
-      "kev": {
-        "cveID": "CVE-2024-40891",
-        "vendorProject": "Zyxel",
-        "product": "DSL CPE Devices",
-        "vulnerabilityName": "Zyxel DSL CPE OS Command Injection Vulnerability",
-        "dateAdded": "2025-02-11",
-        "shortDescription": "Multiple Zyxel DSL CPE devices contain a post-authentication command injection vulnerability in the management commands that could allow an authenticated attacker to execute OS commands via Telnet.",
-        "requiredAction": "The impacted product could be end-of-life (EoL) and/or end-of-service (EoS). Users should discontinue product utilization if a current mitigation is unavailable.",
-        "dueDate": "2025-03-04",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 8.8,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-78"
-        ],
-        "cpe_count": 28,
-        "reference_count": 2
-      }
-    },
-    {
-      "cve_id": "CVE-2026-7273",
-      "description": "A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through\u00a02.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
-      "cvss_score": 8.8,
-      "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "affected": [
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-48hpv2 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(ABTQ.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-8 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(AAHH.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-8hp firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(AAHI.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-10hp firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(AAZI.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-16 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(AAHJ.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-24 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(AAHL.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-24e firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(AAHK.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-24ep firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(ABTO.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-24hpv2 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(ABTP.1)C0"
-            }
-          ]
-        },
-        {
-          "vendor": "zyxel",
-          "product": "gs1900-48 firmware",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "<= 2.90(AAHN.1)C0"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.0148,
-      "kev": {
-        "cveID": "CVE-2026-7273",
-        "vendorProject": "Zyxel",
-        "product": "GS1900 Series Switches",
-        "vulnerabilityName": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
-        "dateAdded": "2026-09-21",
-        "shortDescription": "Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-09-24",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 8.8,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-121"
-        ],
-        "cpe_count": 20,
-        "reference_count": 3
       }
     },
     {
@@ -43309,6 +43633,261 @@
       }
     },
     {
+      "cve_id": "CVE-2024-25608",
+      "description": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
+      "cvss_score": 6.1,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "liferay",
+          "product": "portal",
+          "versions": [
+            {
+              "lessThanOrEqual": "7.4.3.18",
+              "status": "affected",
+              "version": "7.2.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "liferay",
+          "product": "dxp",
+          "versions": [
+            {
+              "lessThanOrEqual": "7.4.13.u18",
+              "status": "affected",
+              "version": "7.4.13",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "7.3.10-dxp-3",
+              "status": "affected",
+              "version": "7.3.10",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "7.2.10-dxp-18",
+              "status": "affected",
+              "version": "7.2.10",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00968,
+      "kev": {
+        "cveID": "CVE-2024-25608",
+        "vendorProject": "Liferay",
+        "product": "Portal and DXP",
+        "vulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-30",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-601"
+        ],
+        "cpe_count": 51,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2025-4388",
+      "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
+      "cvss_score": 6.9,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "liferay",
+          "product": "portal",
+          "versions": [
+            {
+              "lessThanOrEqual": "7.4.3.131",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "liferay",
+          "product": "dxp",
+          "versions": [
+            {
+              "lessThanOrEqual": "7.4.13-u92",
+              "status": "affected",
+              "version": "7.4.13",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q1.12",
+              "status": "affected",
+              "version": "2024.Q1.1",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q2.13",
+              "status": "affected",
+              "version": "2024.Q2.0",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q3.13",
+              "status": "affected",
+              "version": "2024.Q3.1",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q4.5",
+              "status": "affected",
+              "version": "2024.Q4.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.03895,
+      "kev": {
+        "cveID": "CVE-2025-4388",
+        "vendorProject": "Liferay",
+        "product": "Portal and DXP",
+        "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user\u2019s browser.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 4,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2025-4576",
+      "description": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.133, and Liferay DXP 2025.Q1.0 through 2025.Q1.4 ,2024.Q4.0 through 2024.Q4.7, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.15, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/blogs/blogs-web/src/main/resources/META-INF/resources/blogs/entry_cover_image_caption.jsp",
+      "cvss_score": 6.9,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "liferay",
+          "product": "portal",
+          "versions": [
+            {
+              "lessThanOrEqual": "7.4.3.132",
+              "status": "affected",
+              "version": "7.4.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "liferay",
+          "product": "dxp",
+          "versions": [
+            {
+              "lessThanOrEqual": "7.4.13-u92",
+              "status": "affected",
+              "version": "7.4.13",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q1.15",
+              "status": "affected",
+              "version": "2024.Q1.1",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q2.13",
+              "status": "affected",
+              "version": "2024.Q2.0",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q3.13",
+              "status": "affected",
+              "version": "2024.Q3.1",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2024.Q4.7",
+              "status": "affected",
+              "version": "2024.Q4.0",
+              "versionType": "maven"
+            },
+            {
+              "lessThanOrEqual": "2025.Q1.4",
+              "status": "affected",
+              "version": "2025.Q1.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00648,
+      "kev": {
+        "cveID": "CVE-2025-4576",
+        "vendorProject": "Liferay",
+        "product": "Portal and DXP",
+        "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry\u2019s cover image caption. The script could execute in a user\u2019s browser.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 99,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2024-27322",
       "description": "Deserialization of untrusted data can occur in the R statistical programming language, on any version starting at 1.4.0 up to and not including 4.4.0, enabling a maliciously crafted RDS (R Data Serialization) formatted file or R package to run arbitrary code on an end user\u2019s system when interacted with.",
       "cvss_score": 8.8,
@@ -43940,6 +44519,64 @@
       }
     },
     {
+      "cve_id": "CVE-2024-37152",
+      "description": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by  /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17.",
+      "cvss_score": 5.3,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "argoproj",
+          "product": "argo-cd",
+          "versions": [
+            {
+              "version": ">= 2.9.3, < 2.9.17",
+              "status": "affected"
+            },
+            {
+              "version": ">= 2.10.0, < 2.10.12",
+              "status": "affected"
+            },
+            {
+              "version": ">= 2.11.0, < 2.11.3",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.02348,
+      "kev": {
+        "cveID": "CVE-2024-37152",
+        "vendorProject": "Argo Project",
+        "product": "Argo CD",
+        "vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287",
+          "CWE-306"
+        ],
+        "cpe_count": 3,
+        "reference_count": 4
+      }
+    },
+    {
       "cve_id": "CVE-2024-39717",
       "description": "The Versa Director GUI provides an option to customize the look and feel of the user interface. This option is only available for a user logged with Provider-Data-Center-Admin or Provider-Data-Center-System-Admin. (Tenant level users do not have this privilege). The \u201cChange Favicon\u201d (Favorite Icon) option can be mis-used to upload a malicious file ending with .png extension to masquerade as image file. This is possible only after a user with Provider-Data-Center-Admin or Provider-Data-Center-System-Admin has successfully authenticated and logged in.",
       "cvss_score": 6.6,
@@ -44114,6 +44751,108 @@
         ],
         "cpe_count": 1,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-58072",
+      "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+      "cvss_score": 9.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "service provider console",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "9.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00474,
+      "kev": {
+        "cveID": "CVE-2026-58072",
+        "vendorProject": "Veeam",
+        "product": "Service Provider Console",
+        "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-58073",
+      "description": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
+      "cvss_score": 9.5,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "veeam",
+          "product": "service provider console",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "9.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00317,
+      "kev": {
+        "cveID": "CVE-2026-58073",
+        "vendorProject": "Veeam",
+        "product": "Service Provider Console",
+        "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-288"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -49605,6 +50344,68 @@
       }
     },
     {
+      "cve_id": "CVE-2025-29927",
+      "description": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "vercel",
+          "product": "next.js",
+          "versions": [
+            {
+              "version": ">= 11.1.4, < 12.3.5",
+              "status": "affected"
+            },
+            {
+              "version": ">= 14.0.0, < 14.2.25",
+              "status": "affected"
+            },
+            {
+              "version": ">= 15.0.0, < 15.2.3",
+              "status": "affected"
+            },
+            {
+              "version": ">= 13.0.0, < 13.5.9",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.99225,
+      "kev": {
+        "cveID": "CVE-2025-29927",
+        "vendorProject": "Vercel",
+        "product": "Next.js",
+        "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+        "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-285",
+          "CWE-863"
+        ],
+        "cpe_count": 4,
+        "reference_count": 8
+      }
+    },
+    {
       "cve_id": "CVE-2025-2746",
       "description": "An authentication bypass vulnerability in Kentico Xperience allows authentication bypass via the Staging Sync Server password handling of empty SHA1 usernames in digest authentication. Authentication bypass allows an attacker to control administrative objects.This issue affects Xperience through 13.0.172.",
       "cvss_score": 9.8,
@@ -50870,6 +51671,55 @@
       }
     },
     {
+      "cve_id": "CVE-2025-46337",
+      "description": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+      "affected": [
+        {
+          "vendor": "adodb",
+          "product": "adodb",
+          "versions": [
+            {
+              "version": "< 5.22.9",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00771,
+      "kev": {
+        "cveID": "CVE-2025-46337",
+        "vendorProject": "ADOdb",
+        "product": "ADOdb",
+        "vulnerabilityName": "ADOdb SQL Injection Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
       "cve_id": "CVE-2025-47729",
       "description": "The TeleMessage archiving backend through 2025-05-05 holds cleartext copies of messages from TM SGNL (aka Archive Signal) app users, which is different functionality than described in the TeleMessage \"End-to-End encryption from the mobile phone through to the corporate archive\" documentation, as exploited in the wild in May 2025.",
       "cvss_score": 1.9,
@@ -51303,6 +52153,94 @@
           "CWE-306"
         ],
         "cpe_count": 2,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2025-4123",
+      "description": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF.\n\nThe default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive.",
+      "cvss_score": 7.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+      "affected": [
+        {
+          "vendor": "grafana",
+          "product": "grafana",
+          "versions": [
+            {
+              "lessThan": "10.4.19",
+              "status": "affected",
+              "version": "10.4.18+security-01",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.2.10",
+              "status": "affected",
+              "version": "11.2.9+security-01",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.3.7",
+              "status": "affected",
+              "version": "11.3.6+security-01",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.4.5",
+              "status": "affected",
+              "version": "11.4.4+security-01",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.5.5",
+              "status": "affected",
+              "version": "11.5.4+security-01",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.6.2",
+              "status": "affected",
+              "version": "11.6.1+security-01",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "12.0.1",
+              "status": "affected",
+              "version": "12.0.0+security-01",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.97396,
+      "kev": {
+        "cveID": "CVE-2025-4123",
+        "vendorProject": "Grafana",
+        "product": "Grafana",
+        "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user\u2019s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-30",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79",
+          "CWE-601"
+        ],
+        "cpe_count": 13,
         "reference_count": 3
       }
     },
@@ -65621,6 +66559,57 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-86934",
+      "description": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "claris",
+          "product": "filemaker server",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "26.0.3",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00315,
+      "kev": {
+        "cveID": "CVE-2026-86934",
+        "vendorProject": "Claris",
+        "product": "FileMaker Server",
+        "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 1,
+        "reference_count": 1
       }
     },
     {
