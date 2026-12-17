@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T18:26:57+00:00",
+  "generated_at": "2026-12-17T22:51:51+00:00",
   "vendor": "_other",
-  "count": 1066,
+  "count": 1067,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -56993,6 +56993,46 @@
         ],
         "cpe_count": 10,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-151754",
+      "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "barracuda networks",
+          "product": "email security gateway (esg)",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "9.4.0.033",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.01145,
+      "kev": {
+        "cveID": "CVE-2026-151754",
+        "vendorProject": "Barracuda Networks",
+        "product": "Email Security Gateway (ESG)",
+        "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown"
       }
     },
     {
