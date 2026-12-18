@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T22:51:51+00:00",
+  "generated_at": "2026-12-18T02:10:26+00:00",
   "vendor": "_other",
-  "count": 1067,
+  "count": 1077,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -1902,15 +1902,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-347"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 439,
+        "reference_count": 2
       }
     },
     {
@@ -29620,6 +29620,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-123771",
+      "description": "EV::ClickHouse versions before 0.09 for Perl allow a ClickHouse server to block the event loop via the timezone of a DateTime column type.\n\nEV::ClickHouse is an asynchronous ClickHouse client for the EV event loop.\n\nOver the native protocol, the client copies the timezone named in a server-sent DateTime or DateTime64 column type into the TZ environment variable without validation and calls tzset. glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a device that never returns data hangs the process inside tzset. SELECT results reach this when decode_datetime is enabled. From 0.07, a native INSERT also reaches it, as the encoders take column types from the server.\n\nA malicious server, or an attacker on the path of a connection without TLS, can stop every connection and timer in the process.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.09",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.01047,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-123776",
       "description": "RRD::CGI::Image versions through 0.01 for Perl pass CGI query parameters containting \"tz\" to tzset(), , so a FIFO or device path blocks the CGI process.\n\nThe normalize_params method sends any query key matching /tz/i to tz(), which sets $ENV{TZ} to that value, with no validation. It then calls tzset(). glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a blocking device stalls the process inside tzset().",
       "cvss_score": 9.8,
@@ -31899,7 +31939,7 @@
         "cwe_ids": [
           "CWE-190"
         ],
-        "cpe_count": 1,
+        "cpe_count": 7,
         "reference_count": 4
       }
     },
@@ -32026,6 +32066,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-144507",
+      "description": "CPAN::InGit versions before 0.011 for Perl allow an upstream mirror to overwrite files outside the working tree via a .. path in its package index.\n\nCPAN::InGit manages custom CPAN trees in git to pin versions for projects.\n\nWhen cpangit-add imports a distribution, the path column of the upstream's 02packages.details.txt becomes the file name unchecked. With the target branch checked out, set_path creates each directory and writes the file in the working tree before libgit2 rejects the path, so a path such as ../../.git/config replaces that file with bytes the upstream serves.\n\nA malicious upstream, or an attacker on the network path to an http:// upstream, can overwrite any file the operator can write, including .git/config, where a planted setting runs commands on the next git command.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.011",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0092,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-144508",
       "description": "CPAN::InGit::Server versions from 0.006 before 0.011 for Perl allow unauthenticated clients to exhaust memory via letter-case variants of a commit id in the tree cache.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nThe server caches one tree with its parsed package index per URL. A ~commit URL matches the commit id in any letter case, and the cache is keyed by the URL text, so each casing of one id adds an entry. The cache was meant to be a 20-entry LRU, but the check for Tree::RB::XS always fails, so no entry is ever evicted.",
       "cvss_score": 7.5,
@@ -32060,6 +32140,212 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144514",
+      "description": "AWS::S3 versions before 3.01 for Perl loop forever listing a bucket that holds a key of \"0\", as FileIterator drops a marker that is false in Perl.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nFileIterator continues a listing from the last key of the previous page, but sends that key as the marker only when it is true in Perl. When a page ends with the key \"0\", the next request carries no marker and S3 returns the first page again, so the iteration restarts without end and never reaches the keys after \"0\".\n\nAn attacker who can choose object names in a bucket can make every full listing of it run forever, issuing one ListObjects request per page.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144515",
+      "description": "AWS::S3 versions from 0.040 before 0.17, from 0.18 before 3.01 for Perl upload a key with a leading slash to a different object than the one they read and delete.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nRequests that read or delete an object drop a leading slash from its key, so \"/report.pdf\" addresses the object \"report.pdf\". The upload request builds its URL separately and keeps the slash, so it writes the object \"/report.pdf\". Since 0.18 the honor_leading_slashes option keeps the slash on every request, but it is off by default.\n\nIn an application that stores uploads under user-chosen names and checks ownership by name, a user who uploads \"/report.pdf\" can then read or delete another user's \"report.pdf\".",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.17",
+              "status": "affected",
+              "version": "0.040",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.01",
+              "status": "affected",
+              "version": "0.18",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00371,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-706"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144516",
+      "description": "AWS::S3 versions before 3.00 for Perl allow an object key to turn an upload into a bucket policy or ACL change, as the key goes into the request URL unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe upload request appends the key to its URL as is and signs the request as parsed, so a \"?\" in the key starts a query string that selects another S3 operation. A key of \"?policy\" sends a signed PutBucketPolicy carrying the file contents, and \"name?acl\" writes the contents as the ACL of the object \"name\".\n\nAn attacker who chooses the name of an uploaded file can replace the bucket policy, for example to make every object public, or set the ACL of another object.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144517",
+      "description": "AWS::S3 versions before 3.00 for Perl send requests and presigned URLs over plain HTTP by default.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe secure attribute defaults to false, and every request URL and presigned URL takes its scheme from it. A client constructed as the documentation shows, without secure, uses http for everything.\n\nAn attacker on the network path can read and modify object contents and listings, and capture the session token, signed requests and presigned URLs.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0025,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-319"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-144518",
+      "description": "AWS::S3 versions before 3.00 for Perl allow an object key to add other objects to a delete_multi request, as keys go into the request XML unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\ndelete_multi places each key between Key tags in the Multi-Object Delete body without XML escaping. A key containing \"</Key></Object><Object><Key>\" closes its own entry and opens another naming an object of its choosing.\n\nAn attacker who controls part of a key passed to delete_multi can delete any object the application's credentials allow, including objects outside a per-user prefix.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00474,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-91"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -33297,7 +33583,7 @@
           "CWE-125",
           "CWE-190"
         ],
-        "cpe_count": 1,
+        "cpe_count": 7,
         "reference_count": 4
       }
     },
@@ -35007,7 +35293,7 @@
         "cwe_ids": [
           "CWE-680"
         ],
-        "cpe_count": 1,
+        "cpe_count": 7,
         "reference_count": 3
       }
     },
@@ -38679,8 +38965,8 @@
         "cwe_ids": [
           "CWE-639"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 2,
+        "reference_count": 3
       }
     },
     {
@@ -39384,7 +39670,18 @@
         "vendor:linux mint"
       ],
       "active_threat": false,
-      "probability_score": 0.00484
+      "probability_score": 0.00484,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-843"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2023-45249",
@@ -46612,7 +46909,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00534
+      "probability_score": 0.00534,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-128848",
@@ -46656,7 +46964,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00696
+      "probability_score": 0.00696,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-18455",
@@ -46694,7 +47013,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-18456",
@@ -46762,7 +47092,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-590"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-18457",
@@ -47069,7 +47410,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00522
+      "probability_score": 0.00522,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-19850",
@@ -47137,7 +47490,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00562
+      "probability_score": 0.00562,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-2467",
@@ -47498,7 +47862,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-134"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-7300",
@@ -47682,7 +48057,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-84263",
@@ -47750,7 +48136,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-84264",
@@ -47794,7 +48191,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00444
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-84265",
@@ -47862,7 +48270,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00444
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-86598",
@@ -47930,7 +48349,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00444
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122",
+          "CWE-191"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-86599",
@@ -47998,7 +48429,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-682"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-8849",
@@ -48109,7 +48551,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00572
+      "probability_score": 0.00572,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92900",
@@ -48171,7 +48624,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00579
+      "probability_score": 0.00579,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125",
+          "CWE-193"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92901",
@@ -48239,7 +48704,18 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00632
+      "probability_score": 0.00632,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92902",
@@ -48307,7 +48783,19 @@
         "vendor:rti"
       ],
       "active_threat": false,
-      "probability_score": 0.00632
+      "probability_score": 0.00632,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125",
+          "CWE-190"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2024-54085",
@@ -50891,15 +51379,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-116"
         ],
-        "cpe_count": 0,
-        "reference_count": 17
+        "cpe_count": 6,
+        "reference_count": 18
       }
     },
     {
@@ -55330,7 +55818,21 @@
         "vendor:kunchenguid"
       ],
       "active_threat": false,
-      "probability_score": 0.00489
+      "probability_score": 0.00489,
+      "nvd": {
+        "cvss_v3_score": 8.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-290",
+          "CWE-306",
+          "CWE-346",
+          "CWE-352"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-102489",
@@ -57567,7 +58069,18 @@
         "vendor:eclipse foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00696
+      "probability_score": 0.00696,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-18660",
@@ -59075,6 +59588,64 @@
       }
     },
     {
+      "cve_id": "CVE-2026-154269",
+      "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "drupal",
+          "product": "drupal core",
+          "versions": [
+            {
+              "lessThan": "10.6.24",
+              "status": "affected",
+              "version": "0.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.4.15",
+              "status": "affected",
+              "version": "11.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.5.1",
+              "status": "affected",
+              "version": "11.5.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "12.0.1",
+              "status": "affected",
+              "version": "12.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-154269",
+        "vendorProject": "Drupal",
+        "product": "Core",
+        "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-9082",
       "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Drupal Drupal core allows SQL Injection.\n\nThis issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10.5.10, from 10.6.0 before 10.6.9, from 11.0.0 before 11.1.10, from 11.2.0 before 11.2.12, from 11.3.0 before 11.3.10.",
       "cvss_score": 9.8,
@@ -59204,6 +59775,256 @@
         ],
         "cpe_count": 1,
         "reference_count": 12
+      }
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "description": "An improper validation vulnerability\u00a0exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "cvss_score": 9.5,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+      "affected": [
+        {
+          "vendor": "ping identity",
+          "product": "pingam",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.0.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.5.0",
+              "lessThanOrEqual": "7.5.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.4.0",
+              "lessThanOrEqual": "7.4.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.3.0",
+              "lessThanOrEqual": "7.3.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0",
+              "lessThanOrEqual": "7.1.4",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThanOrEqual": "7.0.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-133146",
+        "vendorProject": "Ping Identity",
+        "product": "PingAM",
+        "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+      "affected": [
+        {
+          "vendor": "ping identity",
+          "product": "pingidm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.0.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.5.0",
+              "lessThanOrEqual": "7.5.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.4.0",
+              "lessThanOrEqual": "7.4.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.3.0",
+              "lessThanOrEqual": "7.3.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.37149,
+      "kev": {
+        "cveID": "CVE-2026-80325",
+        "vendorProject": "Ping Identity",
+        "product": "PingIDM",
+        "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-732"
+        ],
+        "cpe_count": 5,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-80326",
+      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+      "affected": [
+        {
+          "vendor": "ping identity",
+          "product": "pingidm",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.0.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.5.0",
+              "lessThanOrEqual": "7.5.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.4.0",
+              "lessThanOrEqual": "7.4.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.3.0",
+              "lessThanOrEqual": "7.3.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0",
+              "lessThanOrEqual": "7.1.6",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThanOrEqual": "7.0.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.0253,
+      "kev": {
+        "cveID": "CVE-2026-80326",
+        "vendorProject": "Ping Identity",
+        "product": "PingIDM",
+        "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-281"
+        ],
+        "cpe_count": 8,
+        "reference_count": 3
       }
     },
     {
@@ -59678,8 +60499,8 @@
           "CWE-345",
           "CWE-502"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 2,
+        "reference_count": 3
       }
     },
     {
@@ -59712,7 +60533,50 @@
         "vendor:pynapple-org"
       ],
       "active_threat": false,
-      "probability_score": 0.00421
+      "probability_score": 0.00421,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155156",
+      "description": "chrome-php/chrome before 1.17.1 contains an insecure temporary file vulnerability in BrowserProcess::createTempDir() that allows local attackers to supply the browser profile directory by exploiting a tempnam()/unlink()/mkdir() race. Attackers who can write to the shared temporary directory can pre-create the --user-data-dir path to read session cookies or run programs via a planted extension with a native messaging host.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "chrome-php",
+          "product": "chrome",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "1.17.1",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:chrome",
+        "vendor:chrome-php"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-17510",
@@ -66388,174 +67252,6 @@
         ],
         "cpe_count": 12,
         "reference_count": 5
-      }
-    },
-    {
-      "cve_id": "CVE-2026-80325",
-      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
-      "cvss_score": 9.3,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-      "affected": [
-        {
-          "vendor": "ping identity",
-          "product": "pingidm",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "8.1.0",
-              "lessThanOrEqual": "8.1.1",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "8.0.0",
-              "lessThanOrEqual": "8.0.2",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.5.0",
-              "lessThanOrEqual": "7.5.3",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.4.0",
-              "lessThanOrEqual": "7.4.3",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.3.0",
-              "lessThanOrEqual": "7.3.3",
-              "versionType": "semver"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.37149,
-      "kev": {
-        "cveID": "CVE-2026-80325",
-        "vendorProject": "Ping Identity",
-        "product": "PingIDM",
-        "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-        "dateAdded": "2026-12-04",
-        "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-07",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 9.9,
-        "cvss_v3_severity": "CRITICAL",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-732"
-        ],
-        "cpe_count": 5,
-        "reference_count": 3
-      }
-    },
-    {
-      "cve_id": "CVE-2026-80326",
-      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "cvss_score": 9.3,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-      "affected": [
-        {
-          "vendor": "ping identity",
-          "product": "pingidm",
-          "versions": [
-            {
-              "status": "affected",
-              "version": "8.1.0",
-              "lessThanOrEqual": "8.1.1",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "8.0.0",
-              "lessThanOrEqual": "8.0.2",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.5.0",
-              "lessThanOrEqual": "7.5.3",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.4.0",
-              "lessThanOrEqual": "7.4.3",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.3.0",
-              "lessThanOrEqual": "7.3.3",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.2.0",
-              "lessThanOrEqual": "7.2.2",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.1.0",
-              "lessThanOrEqual": "7.1.6",
-              "versionType": "semver"
-            },
-            {
-              "status": "affected",
-              "version": "7.0.0",
-              "lessThanOrEqual": "7.0.4",
-              "versionType": "semver"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": false,
-      "in_watchlist": false,
-      "in_patchthis": true,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [],
-      "active_threat": true,
-      "probability_score": 0.0253,
-      "kev": {
-        "cveID": "CVE-2026-80326",
-        "vendorProject": "Ping Identity",
-        "product": "PingIDM",
-        "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-        "dateAdded": "2026-12-04",
-        "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-07",
-        "knownRansomwareCampaignUse": "Unknown"
-      },
-      "nvd": {
-        "cvss_v3_score": 8.8,
-        "cvss_v3_severity": "HIGH",
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": [
-          "CWE-281"
-        ],
-        "cpe_count": 8,
-        "reference_count": 3
       }
     },
     {
