@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T23:34:31+00:00",
+  "generated_at": "2026-12-19T04:44:28+00:00",
   "vendor": "apache_software_foundation",
-  "count": 1665,
+  "count": 1750,
   "items": [
     {
       "cve_id": "CVE-2022-22719",
@@ -12231,8 +12231,8 @@
         "cwe_ids": [
           "CWE-20"
         ],
-        "cpe_count": 64,
-        "reference_count": 7
+        "cpe_count": 67,
+        "reference_count": 9
       }
     },
     {
@@ -17740,7 +17740,7 @@
           "CWE-116"
         ],
         "cpe_count": 2,
-        "reference_count": 5
+        "reference_count": 7
       }
     },
     {
@@ -27860,6 +27860,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-102482",
+      "description": "When OAuth login is enabled, accounts provisioned from identity provider claims were not checked for conflicts with existing accounts.\nA user of the configured identity provider could be authenticated as an existing account.\n\nThis issue affects Apache StreamPipes: from 0.97.0 before 0.99.0.\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue. Administrators should also check for duplicate accounts with the same username.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache streampipes",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.97.0",
+              "lessThan": "0.99.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache streampipes",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00757,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-290"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-102495",
       "description": "Apache XmlSchema doesn't limit how deeply schema imports and includes can be nested, so a malicious schema can make parsing recurse until the stack overflows. This causes a denial of service.\nUsers are recommended to upgrade to version 2.3.3, which fixes this issue.",
       "cvss_score": 7.5,
@@ -28388,6 +28431,49 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-127"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-103240",
+      "description": "Missing Authorization vulnerability in the compact adapter API of Apache StreamPipes.\n\nAn authenticated user with the privilege to create adapters, but without the privilege to manage pipelines, can create and start a pipeline by requesting that the adapter's data be persisted.\n\nThis issue affects Apache StreamPipes: from 0.97.0 before 0.99.0.\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache streampipes",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.97.0",
+              "lessThan": "0.99.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache streampipes",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00654,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
         ],
         "cpe_count": 0,
         "reference_count": 2
@@ -29264,6 +29350,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-104987",
+      "description": "Improper Neutralization of Special Elements in Data Query Logic vulnerability in Apache StreamPipes.\n\n\n\n\nThis issue affects Apache StreamPipes: from 0.90.0 before 0.99.0.\n\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache streampipes",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.90.0",
+              "lessThan": "0.99.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache streampipes",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00752,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-943"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-105031",
       "description": "When using the OpenSSL TLS implementation, both the pn_ssl_domain_set_trusted_ca_db() &\u00a0pn_tls_config_set_trusted_certs() APIs added to rather than replaced the default system trust anchors. Leading to potentially trusting unexpected peer certificates.\n\n\n\nThis can be worked around by setting the SSL_CERT_FILE environment variable for the application to /dev/null.\n\n\n\nThis issue does not affect the Win32 SChannel TLS implementation.\n\n\n\nThis issue affects Apache Qpid Proton C: through 0.40.0.\n\n\n\nUsers are recommended to upgrade to version 0.41.1, which fixes the issue.",
       "cvss_score": 9.1,
@@ -29663,6 +29792,49 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-105940",
+      "description": "Deserialization of untrusted data vulnerability in Apache StreamPipes.\n\n\n\nWith OAuth login enabled, unauthenticated attackers can trigger Java deserialization of a crafted cookie, leading to denial of service and server-side request forgery.\n\n\n\nThis issue affects Apache StreamPipes: from 0.97.0 before 0.99.0.\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache streampipes",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.97.0",
+              "lessThan": "0.99.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache streampipes",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0103,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
         ],
         "cpe_count": 0,
         "reference_count": 2
@@ -33875,6 +34047,48 @@
       }
     },
     {
+      "cve_id": "CVE-2026-111983",
+      "description": "Access Control List bypass in Default RSS Generator in Apache JSPWIKI 2.12.5 and earlier and 3.0.0 on all platforms allows access to information that may bypass page level access control lists via the RSS and ATOM feeds (if enabled).\nUsers are recommended to upgrade to version 2.12.6 or 3.0.1 which fixes this issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache jspwiki",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache jspwiki",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00668,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-288"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-112162",
       "description": "Authentication bypass using an alternate path or channel vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0.\u00a0Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nPrecondition: this works only against a directory that accepts an\u00a0unauthenticated bind (RFC 4513 5.1.2 - simple bind, non-empty DN,\u00a0zero-length password).\u00a0An unauthenticated remote attacker can log in as any existing\u00a0LDAP-backed user by submitting that user's login with an EMPTY password.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
       "cvss_score": 9.8,
@@ -34084,6 +34298,111 @@
       }
     },
     {
+      "cve_id": "CVE-2026-113467",
+      "description": "Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a remote attacker to read the data of every tenant through GORM for Hibernate and, where the application binds request data to a multi-tenant domain object, to create records in other tenants or move records there via a request that the application's TenantResolver resolves to the name of the default connection source, \"DEFAULT\" in Grails 7 and \"default\" in Grails 8, which GORM treated as running without a tenant, for example a request for the host DEFAULT.example.com (default.example.com in Grails 8) or for a host name without a dot with SubDomainTenantResolver. In 8.0.0-M6 through 8.0.0, with a numeric tenant id, GORM for MongoDB, GORM for Neo4j and the in-memory datastore read and wrote the tenant 0 instead.\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.\n\nEarlier GORM releases distributed separately from Apache Grails, from GORM 6.0.0 (Grails 3.2.0) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data mapping core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.17",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.7",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.4",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data hibernate 5 core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.17",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.7",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.4",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data hibernate 7 core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.0.0-M2",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails data hibernate 5 core",
+        "product:apache grails data hibernate 7 core",
+        "product:apache grails data mapping core",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00927,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-113508",
       "description": "Apache Airflow's logout endpoint attempted to revoke the presented token on the server, but any failure during revocation was silently ignored and logout still reported success. When the auth manager redirects logout to an external logout URL (for example the FAB or Keycloak auth managers), server-side revocation is the only thing that invalidates the Airflow token; it failed on database errors and, reliably, for tokens from an external issuer accepted via `[api_auth] trusted_jwks_url` whose token identifier is longer than 32 characters. Anyone holding a copy of a user's token from before logout could keep using it against the Airflow API until it expired. Users are advised to upgrade to apache-airflow 3.4.0 or later.",
       "cvss_score": 7.5,
@@ -34246,6 +34565,246 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-113634",
+      "description": "Incorrect Authorization (tenant isolation bypass) in GORM for Hibernate DISCRIMINATOR multi-tenancy (grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a remote attacker who is a user of one tenant to read the instances of other tenants via an id that the application passes to load or proxy, or via a collection of a multi-tenant entity that the tenant filter did not restrict: one that Hibernate loaded lazily in a session where no query had restricted the tenant or after Tenants.withoutId, fetched by join with an instance loaded by id, fetched by join through another association or, on Hibernate 5, by a criteria query on an entity that isn't multi-tenant, or a many-to-many collection.\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.\n\nEarlier GORM for Hibernate releases distributed separately from Apache Grails, from GORM 6.0.0 (Grails 3.2.0) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data hibernate 5 core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.17",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.7",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.4",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data hibernate 7 core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.0.0-M2",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails data hibernate 5 core",
+        "product:apache grails data hibernate 7 core",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00908,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-113635",
+      "description": "Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows an unauthenticated remote attacker to create records in any tenant where the application binds request data to a multi-tenant domain object and, in 8.0.0-M6 through 8.0.0 with GORM for MongoDB, GORM for Neo4j or the in-memory datastore, to read the data of every tenant via a request for which the application's TenantResolver returns null, as one that reads the tenant from the logged-in user does for an anonymous request, which GORM did not treat as a missing tenant.\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.\n\nEarlier GORM releases distributed separately from Apache Grails, from GORM 6.0.4 (Grails 3.2.3) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data mapping core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.17",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.7",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.4",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data hibernate 5 core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.17",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.7",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.4",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data hibernate 7 core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.0.0-M2",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails data hibernate 5 core",
+        "product:apache grails data hibernate 7 core",
+        "product:apache grails data mapping core",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00957,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-113636",
+      "description": "Authorization Bypass Through User-Controlled Key (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy lookups by id (grails-datamapping-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a remote attacker who is a user of one tenant to read the instances of other tenants and, where the application updates or deletes the instance it looked up, to change or delete them via an id passed to get, read, exists, load or proxy on GORM for MongoDB and the in-memory datastore, or to getAll on the in-memory datastore and, in 8.0.0-M6 through 8.0.0, GORM for Neo4j, which looked the instance up by its key without restricting it to the current tenant. GORM for Hibernate is not affected.\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.\n\nEarlier GORM releases distributed separately from Apache Grails, from GORM for MongoDB 6.0.0 (Grails 3.2.0) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data mapping core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.17",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.7",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.4",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails data mapping core",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00908,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -34794,6 +35353,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-115939",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted body or headers.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-115942",
       "description": "A misconfigured wildcard TLS certificate causes a stack read overflow.\n\n\n\nThis issue does not affect any wildcard certificate issued to the RFC9525 standard - the fix only accepts certificates that comply to this standard.\n\n\n\nThis issue affects Apache Qpid Proton C: through 0.40.0.\n\n\n\nUsers are recommended to upgrade to version 0.41.1, which fixes the issue.",
       "cvss_score": 7.5,
@@ -34834,6 +35436,49 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-115944",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\n\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -35039,7 +35684,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00521
+      "probability_score": 0.00521,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-116561",
@@ -35389,7 +36045,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00428
+      "probability_score": 0.00428,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-409"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-117517",
@@ -35513,6 +36180,80 @@
       }
     },
     {
+      "cve_id": "CVE-2026-118031",
+      "description": "Missing Authorization vulnerability in the security filter chain initialization in Apache Grails Spring Security from 7.0.0-M4 before 7.0.18, from 7.1.0 before 7.1.8, from 7.2.0 before 7.2.5, and from 8.0.0-M1 before 8.0.1 on embedded servlet containers allows an unauthenticated remote attacker to access endpoints protected by @Secured annotations, static rules or Requestmap entries via HTTP requests sent during application startup, before the plugin has built its security filter chains.\n\n\n\nThis issue also affects org.grails.plugins:spring-security-core from 5.0.0-RC1 through 7.0.0-M3, released before Grails joined the ASF, for which no fix will be released.\n\n\n\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails spring security",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0-M4",
+              "lessThan": "7.0.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0",
+              "lessThan": "7.1.8",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThan": "7.2.5",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThan": "8.0.1",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "grails spring security plugin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-RC1",
+              "lessThanOrEqual": "7.0.0-M3",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails spring security",
+        "product:grails spring security plugin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00883,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-118196",
       "description": "OAuth 1 rebinding vulnerability in Apache Allura.\n\n\n\nThis issue affects Apache Allura: through 1.22.0.\n\n\n\nUsers are recommended to upgrade to version 1.22.1, which fixes the issue.",
       "cvss_score": 9.1,
@@ -35623,6 +36364,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-118362",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-118411",
       "description": "Cross-Site Request Forgery (CSRF) in Apache Roller 5.0.1 through 6.1.6 allows an unauthenticated attacker to create an administrator account if a logged-in Roller administrator opens a link that the attacker controls. The request-token check applied only to POST requests, and administrative actions also accepted GET requests. Users are recommended to upgrade to Apache Roller 6.1.7 or later, which requires POST and a valid token for actions that change data.",
       "cvss_score": 8.8,
@@ -35663,6 +36447,49 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-118416",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted Received header field.\nThis issue affects Apache SpamAssassin: from 3.0.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -35733,6 +36560,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-118473",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted address header field.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-118493",
       "description": "Insertion of Sensitive Information into Log File vulnerability in the Apache Iggy server. If Apache Iggy 0.9.0 started without IGGY_ROOT_USERNAME and IGGY_ROOT_PASSWORD, it generated a root password and wrote it to the server log file, which is enabled by default. The system snapshot command (GetSnapshot on the binary transports and POST /snapshot on HTTP) let a user with only the read_servers permission download the server log files. That user could read the generated root password and log in as root.\n\nThis issue affects Apache Iggy: 0.9.0.\n\nUsers are recommended to upgrade to version 0.10.0, which fixes the issue. Version 0.10.0 never generates a root password, and the snapshot requires the manage_servers permission. If a 0.9.0 server generated its root password, change that password.",
       "cvss_score": 7.5,
@@ -35776,6 +36646,73 @@
       }
     },
     {
+      "cve_id": "CVE-2026-118580",
+      "description": "Improper neutralization of whitespace vulnerability in Apache Tomcat allowed the LockoutRealm to be bypassed.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected:\u00a0from 8.5.0 through 8.5.100, from 7.0.0 through 7.0.109.\u00a0Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125 which fix the issue.\nNote: Tomcat 11.0.28 was not released",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M1",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.0.M1",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.5.0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThanOrEqual": "7.0.109",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00779,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-156"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-118636",
       "description": "**UNSUPPORTED WHEN ASSIGNED**\u00a0\n\nJavaNativeMessageDecoder in the MINA 3.0 codec module calls ObjectInputStream.readObject() on frame bytes with no class filter, so an\napplication that puts it in front of an untrusted peer is open to gadget-chain RCE.\n\nAs the 3.0.0 branch is inactive, we do not plan to release a version that fixes this issue. \n\nUsers are recommended to use the latest Apache MINA 2.2.X branch.",
       "cvss_score": 9.8,
@@ -35816,6 +36753,49 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-118980",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin, when the ExtractText plugin is enabled, by sending a message with a crafted attachment.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -35915,6 +36895,178 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119454",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.1.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119455",
+      "description": "A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with crafted header fields.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.1.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119456",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.1.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119464",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML attribute.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -36044,6 +37196,178 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120137",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML style.\nThis issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.2.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120181",
+      "description": "A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with a crafted MIME part header.\nThis issue affects Apache SpamAssassin: from 4.0.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120183",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted quoted-printable content.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120352",
+      "description": "In the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager's API token endpoint (POST /auth/token) fell back to checking the local password database for every configured authentication type, and its password check could be passed with a password made only of NUL characters. An unauthenticated network client who knows a user name or e-mail address could use this to obtain a valid API token for any account that has no local password, including Admin accounts. This affects deployments that use the FAB auth manager with OAuth, LDAP or REMOTE_USER login, where accounts are registered at first login without a local password (this bypasses single sign-on and any second factor in front of it), and deployments using the default database authentication whose users were loaded with \"airflow users import\". Accounts created with a real local password, and deployments using the default Simple auth manager, are not affected. Users are recommended to upgrade to apache-airflow-providers-fab 3.12.0 or later, which uses only the configured authentication type when creating tokens and rejects empty and NUL-only passwords.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow fab provider",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.0.0",
+              "lessThan": "3.12.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow fab provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0091,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
@@ -36760,7 +38084,128 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00598
+      "probability_score": 0.00598,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-123794",
+      "description": "In Apache CXF, OAuthScopesFilter stored @Scopes rules by method name only, so overloaded or overridden JAX-RS resource methods could share one rule. As a result, a method requiring a privileged scope could be invoked with a token holding only a weaker scope. Users are recommended to upgrade to 4.2.5, 4.1.10 or 3.6.14, which fix the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00979,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-694"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-123795",
+      "description": "In Apache CXF, ClaimsAuthorizingInterceptor stored @Claim rules by method name only, and recorded an empty rule for every method without a @Claim annotation. As a result, an unannotated overload could remove the claim requirements of an annotated method with the same name, and @Claim annotations declared on interfaces were ignored, allowing any authenticated caller to invoke the protected method regardless of their claims. Users are recommended to upgrade to 4.2.5, 4.1.10 or 3.6.14, which fix the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00868,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-694"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-124023",
@@ -37230,6 +38675,61 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-200"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-126696",
+      "description": "When Apache CXF reads a multipart message, such as a SOAP message with attachments or an MTOM message, it searches the body for the MIME boundary named in the message. The time this search takes grows with the length of the boundary multiplied by the size of the body. CXF did not limit the boundary\u2019s length, so an unauthenticated attacker could choose a very long boundary and send a large body built to defeat the search, using a lot of CPU time per request. A few such requests sent in parallel could make the service unavailable. CXF clients that read multipart responses are affected in the same way if the server is malicious.\u00a0Users are recommended to upgrade to 4.2.5, 4.1.10 or 3.6.14, which fix the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01143,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
         ],
         "cpe_count": 0,
         "reference_count": 3
@@ -37939,6 +39439,61 @@
       }
     },
     {
+      "cve_id": "CVE-2026-130013",
+      "description": "In Apache CXF, the Aegis databinding created SOAP-encoded arrays at the size declared in the message\u2019s arrayType attribute, regardless of how many elements the message actually contained. An unauthenticated attacker could send a small request declaring a very large array, causing the server to allocate large amounts of memory. A few such requests could exhaust the heap and make the service unavailable, and on JVMs configured to exit on OutOfMemoryError a single request could terminate the process. Only services using the Aegis databinding with the SOAP 1.1 encoded type mapping (RPC/encoded) are affected.\n\nUsers are recommended to upgrade to versions 4.2.5 or 4.1.0 or 3.6.14, which limits the declared size of each array and the total declared size of all arrays in a message to 1,000,000 elements by default. The limits can be changed with the org.apache.cxf.aegis.encoded.maxArrayElements and org.apache.cxf.aegis.encoded.maxTotalArrayElements properties.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01143,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-130019",
       "description": "When a table is loaded or committed, Polaris read the table metadata file from the table's own storage and used the location and the\u00a0write.data.path\u00a0/\u00a0write.metadata.path\u00a0values it contained, without comparing them to the locations recorded for the table in Polaris. A commit then persisted these values as the table's stored locations, and storage credentials vended for the table were scoped to them. A principal with write access to the storage of one table could therefore modify that table's metadata file so that it named the location of another table, and then obtain vended storage credentials covering the other table's data. These credentials allow reading, writing and deleting that data, and are issued even when per-table credential scoping (for example STS) is in use and with default settings.\n\n\n\nExploitation requires an authenticated principal that can write to a table's storage (for example with the credentials vended for its own table) and commit to that table. The data that can be reached is bounded by the storage role the catalog is configured with.\n\n\n\nThis issue affects Apache Polaris: from 0.9.0 before 1.9.0.\n\n\n\nUsers are recommended to upgrade to version 1.9.0, which fixes the issue. In 1.9.0, loading a table whose metadata location or write paths differ from those recorded in Polaris is refused. Tables last committed by Polaris before 1.3.0 do not have these values recorded and are not protected until their next commit, which then validates and records all their locations.",
       "cvss_score": 8.7,
@@ -38041,6 +39596,61 @@
         ],
         "cpe_count": 0,
         "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-130642",
+      "description": "The CORBA binding read the length of a CORBA sequence from the incoming message and allocated memory for it before reading any of the data, without checking it against the sequence\u2019s declared bound. An unauthenticated attacker could send a small request declaring a very large sequence, causing the server to allocate large amounts of memory and potentially exhausting the heap and making the service unavailable. A malicious server could do the same to a CXF CORBA client. Users are recommended to upgrade to versions 4.2.5 or 4.1.10 or 3.6.14, which fix this issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01177,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -38213,6 +39823,67 @@
         ],
         "cpe_count": 0,
         "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-132614",
+      "description": "Missing release of resource after effective lifetime vulnerability in Apache Tomcat enables DoS via connection exhaustion when HTTP/2 sendfile is used.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.19 through 9.0.124.\u00a0\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M1",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.19",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0096,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-772"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -39066,6 +40737,67 @@
       }
     },
     {
+      "cve_id": "CVE-2026-133868",
+      "description": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M26 through 11.0.29, from 10.1.30 through 10.1.62, 9.0.95 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125 which fix the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M26",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.30",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.95",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00898,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-401"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-133953",
       "description": "Missing release of resource after effective lifetime vulnerability in Apache TinkerPop: gremlin-server.\n\n\n\nIt is possible for certain traversals to continue running and consuming server resources beyond the configured evaluationTimeout, potentially supporting a DoS attack.\n\n\n\nThis issue affects Apache TinkerPop: gremlin-server: from 3.4.0 before 3.7.8, from 3.8.0 before 3.8.3.\n\n\n\nUsers are recommended to upgrade to version 3.7.8 or 3.8.3, which fixes the issue.",
       "cvss_score": 7.5,
@@ -39260,6 +40992,264 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-134621",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-134653",
+      "description": "A remote attacker can cause excessive memory and CPU consumption in SpamAssassin, ending scans, stopping spamd and bypassing spam scanning, by sending a message with a To header field that SpamAssassin uses as a regular expression.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-155"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-134723",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\n  This issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.3.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-134724",
+      "description": "A remote attacker can cause excessive memory and CPU consumption in SpamAssassin's learning and markup removal tools, stopping learning runs, by sending a message with an X-Spam-Prev- header field whose name SpamAssassin uses as a regular expression.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-155"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-134736",
+      "description": "A remote attacker can tie up SpamAssassin's scanning processes and bypass spam scoring by sending a message with crafted header fields.\n  This issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.3.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00498,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-134737",
+      "description": "A remote attacker can cause excessive CPU and memory consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted links.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -39685,7 +41675,219 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00716
+      "probability_score": 0.00716,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-384"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135281",
+      "description": "Buffer under-read vulnerability in Apache Tomcat meant that a large non-blocking write could result in the response body being split between the current request and the next request received on that connection leading most likely to failure of the second request and possibly leakage of data from the first response to the second.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected:\u00a0from 8.5.0 through 8.5.100.\u00a0Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 and 9.0.125, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M1",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.0.M1",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.5.0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.109",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00932,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-127"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135329",
+      "description": "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat's AJP connector.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.2.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected:\u00a0from 8.5.0 through 8.5.100, from 7.0.55 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M1",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.0.M1",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.5.0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.55",
+              "lessThanOrEqual": "7.0.109",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00755,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-444"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135902",
+      "description": "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthenticationWhenDeny was configured on a request filter valve.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M5 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected:\nfrom 8.5.71 through 8.5.100.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M5",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.5.71",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.109",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.0.M1",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00966,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-303"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-135912",
@@ -39804,6 +42006,67 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-538"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-136767",
+      "description": "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat due to processing a bare LF.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M20 through 11.0.29, from 10.1.24 through 10.1.62, from 9.0.89 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 90.125, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M20",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.24",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.89",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00895,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-444"
         ],
         "cpe_count": 0,
         "reference_count": 2
@@ -40068,6 +42331,410 @@
       }
     },
     {
+      "cve_id": "CVE-2026-136989",
+      "description": "Incorrect object recycling and re-use vulnerability in Apache Tomcat when an\u00a0HTTP/2 stream is closed during async processing can lead to request/response mix-up.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M23 through 11.0.29, from 10.1.27 through 10.1.62, from 9.0.92 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M23",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.27",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.92",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00949,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-662"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137115",
+      "description": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat caused by incorrect processing of the request URL during an asynchronous dispatch.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M22 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected:\u00a0from 8.5.16 through 8.5.100, from 7.0.0 through 7.0.109.\u00a0Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M1",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.0.M22",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.5.16",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThanOrEqual": "7.0.109",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00888,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-401"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137282",
+      "description": "A remote attacker can cause excessive memory consumption and bypass of spam scanning in SpamAssassin by sending a message with a crafted HTML part.\n  This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.2.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137332",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted MIME part header.\n  This issue affects Apache SpamAssassin: from 3.1.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.1.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137599",
+      "description": "Inefficient Algorithmic Complexity vulnerability in Apache Tomact when normalizing the context path after a call to AsyncContext.dispatch() could trigger a DoS.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124,.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected:\u00a0from 8.5.0 through 8.5.100, from 7.0.58 through 7.0.109.\u00a0Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M1",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.0.M1",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.5.0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.58",
+              "lessThanOrEqual": "7.0.109",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00952,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137659",
+      "description": "The fix for CVE-2026-40961 in Apache Airflow was incomplete. is_safe_url, which checks the post-login redirect target, still accepted scheme-prefixed triple-slash targets (http:///host) and double-encoded backslash targets, and the login endpoints then redirected to the original, unvalidated value. An unauthenticated attacker could send a crafted Airflow login link that redirects a user to an attacker-controlled site right after they log in. Users who already upgraded for CVE-2026-40961 must also apply this fix: upgrade to apache-airflow-core 3.4.1 or later.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "3.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00536,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-601"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137712",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137808",
+      "description": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending crafted messages.\n  This issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-137827",
       "description": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address.\u00a0Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected.\u00a0All releases of mod_http2 from GitHub are affected by this issue.\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.",
       "cvss_score": 9.8,
@@ -40105,6 +42772,935 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-820"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137918",
+      "description": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0-M14 through 9.0.124, from 8.5.9 through 8.5.100.\n\n\n\nUsers are recommended to upgrade to version 11.0.30. 10.1.63, 9.0.125, which fix the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.0-M1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.0-M1",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.0-M14",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.5.9",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.109",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0098,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-401"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138046",
+      "description": "Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a\u00a0trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.1",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.32",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.97",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThanOrEqual": "8.5.100",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01041,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-288"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138116",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138228",
+      "description": "A remote attacker can use SpamAssassin to flood DNS blocklists and other name servers with queries by sending a crafted message.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00622,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-406"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138230",
+      "description": "Inefficient Algorithmic Complexity vulnerability in the JSON parsing of Apache Grails Web Common, which request.JSON and JSON.parse use, from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to hold a request thread for seconds per request, and with a few requests at once to make the application unresponsive, via a JSON body with a long number, such as one of 400,000 digits, to an action that reads request.JSON, or via untrusted text passed to JSON.parse. Converting such a number took time that grows with the square of its length.\n\n\nThis issue also affects org.grails:grails-web-common from 3.3.11 through 3.3.18 and from 4.0.0 through 7.0.0-M3, released before Grails joined the ASF, for which no fix will be released.\n\n\n\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue. An unquoted JSON value of more than 1,000 characters is then kept as a string.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails web common",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0-M4",
+              "lessThan": "7.0.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThan": "7.1.8",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThan": "7.2.5",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThan": "8.0.1",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "grails web common",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.3.11",
+              "lessThanOrEqual": "3.3.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThanOrEqual": "7.0.0-M3",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails web common",
+        "product:grails web common",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01039,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138232",
+      "description": "Inefficient Algorithmic Complexity vulnerability in the data binding and validation of Apache Grails (grails-databinding-core, grails-web-databinding, grails-controllers and grails-datamapping-validation) from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to hold a request thread for minutes per request, and with a few requests at once to make the application unresponsive, via a JSON request body of about 20 bytes with a number that has a large exponent, such as 1e-99999999, which data binding converted for a property of type Integer, Long or BigInteger of a command object or domain class, or for the id by which an element of a collection of domain classes or a domain class action argument is looked up, or which a scale constraint on a BigDecimal property rounded in validation. Converting or rounding such a number took time that grows faster than its exponent.\n\n\nThis issue also affects org.grails:grails-databinding from 2.3.0 through 7.0.0-M3, released before Grails joined the ASF, for which no fix will be released.\n\n\n\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue. A number whose BigDecimal scale is beyond 1,000 either way, such as 1e-1001 or 1e1001, is then not bound and gives a type mismatch error, and no domain class instance is looked up by it.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails databinding core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0-M4",
+              "lessThan": "7.0.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThan": "7.1.8",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThan": "7.2.5",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThan": "8.0.1",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails web databinding",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0-M4",
+              "lessThan": "7.0.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThan": "7.1.8",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThan": "7.2.5",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThan": "8.0.1",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails controllers",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0-M4",
+              "lessThan": "7.0.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThan": "7.1.8",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThan": "7.2.5",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThan": "8.0.1",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails datamapping validation",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0-M4",
+              "lessThan": "7.0.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThan": "7.1.8",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThan": "7.2.5",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThan": "8.0.1",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "grails databinding",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.0",
+              "lessThanOrEqual": "7.0.0-M3",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails controllers",
+        "product:apache grails databinding core",
+        "product:apache grails datamapping validation",
+        "product:apache grails web databinding",
+        "product:grails databinding",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01039,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138233",
+      "description": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted address header fields, where Bayes is in use.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138234",
+      "description": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted From header fields.\n  This issue affects Apache SpamAssassin: from 4.0.2 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1325"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138260",
+      "description": "A remote attacker can cause excessive CPU and memory consumption in SpamAssassin by sending a message with crafted MIME parts.\n  This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.3",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138316",
+      "description": "Inefficient Algorithmic Complexity vulnerability in the data binding of Apache Grails Databinding Core from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to hold a request thread for seconds per request, and with a few requests at once to make the application unresponsive, via a request with a long number text, such as a form field, a repeated form field or a quoted JSON value, alone or in a JSON array, of 400,000 digits, that data binding converted for a property of type BigDecimal, BigInteger or Number, or an array or a list of one of them, of a command object or domain class. Converting such a text took time that grows with the square of its length.\n\n\nThis issue also affects org.grails:grails-databinding from 2.3.0 through 7.0.0-M3, released before Grails joined the ASF, for which no fix will be released.\n\n\n\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue. A text of more than 1,000 characters is then not converted to a BigDecimal, BigInteger or Number, also not as an element of an array or a list, and gives a type mismatch error.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails databinding core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "7.0.0-M4",
+              "lessThan": "7.0.18",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThan": "7.1.8",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThan": "7.2.5",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThan": "8.0.1",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "grails databinding",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.0",
+              "lessThanOrEqual": "7.0.0-M3",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails databinding core",
+        "product:grails databinding",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01039,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138348",
+      "description": "Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy script functions in time-series leaf expressions. A caller who can submit plans to a worker configured to execute those expressions could run code with the privileges of the Pinot server process. Code execution was reported on version 1.6.0.\nRestrict inbound access to each server\u2019s query-worker port to trusted Pinot workloads. Where both multi-stage SQL and time-series execution can be disabled, set pinot.multistage.engine.enabled=false on every server and restart the servers. Disabling time-series queries on the broker alone leaves the worker decoder reachable.\nApache Pinot 1.6.1, released on December 16, 2026, is the first release containing the fix. Users running Apache Pinot 1.3.0 through 1.6.0 should upgrade to 1.6.1.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache pinot",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.3.0",
+              "lessThanOrEqual": "1.6.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "unaffected",
+              "version": "0",
+              "lessThan": "1.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache pinot",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0123,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-95",
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138352",
+      "description": "In Apache Pinot versions 1.2.0 through 1.6.0 inclusive, the Protobuf codegen decoder allowed a realtime table configuration to select a Java JAR from a location writable by an untrusted party. A caller able to configure such a table and supply the JAR could execute arbitrary code with the operating-system privileges of the Pinot Server when it initialized the decoder. In deployments where the Controller management API was reachable and permitted anonymous table and segment writes, a remote caller could exercise those privileges without credentials.\n\nThe reporter demonstrated the issue on 1.6.0. The affected range is based on release source. On December 1, 2026, the reporter verified that the fix merged into master (commit c3cf244) prevented code execution in the reported deployment. Apache Pinot 1.6.1, released December 16, 2026, is the first Apache Pinot release containing this fix.\n\nOn affected releases, restrict Controller access to trusted operator and service networks, enforce Controller authentication, and limit table configuration and segment writes to trusted identities. Review realtime tables using ProtoBufCodeGenMessageDecoder. Where compatible, use ProtoBufMessageDecoder with an operator-controlled descriptor.\n\nUpgrade to Apache Pinot 1.6.1. If you use the Protobuf codegen decoder, configure the Server JVM property pinot.protobuf.codegen.decoder.allowed.jar.locations on each consuming Server before rolling out the upgrade. Allow only directories or storage prefixes writable by trusted administrators. Exclude segment storage and tenant-writable locations. The property has no effect on 1.6.0.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache pinot",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.2.0",
+              "lessThanOrEqual": "1.6.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache pinot",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00791,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-829"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138548",
+      "description": "A remote attacker who can connect to spamd from a host that --allowed-ips does not allow can cause a denial of service in SpamAssassin's spamd daemon by opening connections to it.\n              This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n              Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00549,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-408"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138587",
+      "description": "A remote attacker can cause excessive CPU consumption\u00a0and bypass of spam scoring\u00a0in SpamAssassin by sending a message with a crafted HTML meta refresh tag.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138601",
+      "description": "A remote attacker can cause excessive CPU consumption\u00a0and bypass of spam scoring\u00a0in SpamAssassin by sending a message with crafted address headers.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-138680",
+      "description": "A remote attacker can cause excessive CPU consumption\u00a0and bypass of spam scoring\u00a0in SpamAssassin by sending a message with crafted headers.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -40151,6 +43747,188 @@
         ],
         "cpe_count": 0,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140028",
+      "description": "Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat allowed unencrypted cluster messages to be processed when TLS encryption and multicast membership was configured.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.28 through 11.0.29, 10.1.62, 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.28",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.124",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00312,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-924"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140278",
+      "description": "In Apache Airflow, logout revoked only one of several same-named `_token` cookies set at different paths (for example after a deployment moved from / to a subpath). An attacker who already held the other token kept API access after the user logged out, until that token expired. This is an incomplete fix of CVE-2026-86473: users who applied the fix for CVE-2026-86473 should also apply this one. Users are advised to upgrade to Apache Airflow 3.4.1 or later.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00528,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-613"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140279",
+      "description": "In Apache Airflow, when the periodic revoked-token cleanup ran within `[api_auth] jwt_leeway` (default 10 seconds) of a logged-out token's expiry, the API accepted that token again. Anyone holding a copy of a user's token after logout could use it to get a new token without signing in. Users are advised to upgrade to Apache Airflow 3.4.1 or later.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00749,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-613"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140280",
+      "description": "In the Apache Airflow FAB auth manager (apache-airflow-providers-fab), changing or resetting a user's password did not end the access that user already held: the API/UI JWTs already issued to them stayed valid, and once the session table grew past its size cap, their existing UI sessions were not invalidated either. An attacker who had already obtained a user's token or session cookie could keep using it, and renew the token through the token endpoint, with that user's permissions after the password was changed or reset. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow fab provider",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.12.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow fab provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00591,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-613"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -40237,6 +44015,104 @@
         ],
         "cpe_count": 0,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-141273",
+      "description": "When a SOAP endpoint\u2019s WS-SecurityPolicy contains a SamlToken assertion but no Transport, Symmetric or Asymmetric binding, Apache CXF validates the SAML assertion without applying the configured audience restriction checks, the SAML OneTimeUse replay cache, or certificate revocation checking. As a result, a validly signed SAML assertion issued by a trusted issuer for a different service is accepted, and its subject becomes the authenticated caller. This happens in the default configuration, and explicitly setting security.audience-restrictions does not prevent it.\nUsers are recommended to upgrade to versions 4.2.5 or 4.1.10 or 3.6.14, which fix this issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00363,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-345"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-141357",
+      "description": "With the Apache Airflow FAB auth manager and an Airflow 2 style plugin mounted at /pluginsv2, sessions opened at /pluginsv2 were signed-cookie sessions not stored in the session table. A password reset, logout or the session's maximum lifetime did not end them, so someone already holding such a cookie kept obtaining API tokens for the user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow fab provider",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.12.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow fab provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00721,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-613"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -40389,6 +44265,159 @@
       }
     },
     {
+      "cve_id": "CVE-2026-145151",
+      "description": "In Apache CXF, the OAuth2 DefaultEncryptingOAuthDataProvider and DefaultEncryptingCodeDataProvider, and JoseSessionTokenProvider, serialize token, authorization code and session state using separator characters without escaping the values. A user whose login name contains one of these characters, or a client that supplies a crafted value in an authorization request, can cause the stored state to be read back with a different user subject, and so obtain an access token or authorization code for another user. Deployments using the JPA or JCache data providers or JWT access tokens are not affected.\nUsers are recommended to upgrade to versions 4.2.5 or 4.1.10 or 3.6.14, which fix this issue. Users who cannot upgrade can switch to the JPA or JCache data providers or to JWT access tokens.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00981,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-140"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-145155",
+      "description": "When a SOAP endpoint is secured with a WS-SecurityPolicy SamlToken policy without a security binding, and the request is processed in the default (DOM, non-streaming) mode, the SamlTokenInterceptor validates the signature of the SAML assertion without applying the subject DN constraints configured via the security.subject.cert.constraints property. If the signature trust store contains a CA certificate, and security.subject.cert.constraints is used to restrict which certificates issued by that CA may sign SAML assertions (for example, to the certificate of a particular STS or IdP), then an attacker who holds the private key of any other certificate issued by that CA can sign an assertion with an arbitrary subject and attributes, and it will be accepted. The streaming (StAX) interceptor installed for the same policy enforces the constraints correctly.\nUsers are recommended to upgrade to versions 4.2.5 or 4.1.10 or 3.6.14 which fix this issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00544,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-145765",
+      "description": "A remote attacker can get DKIM author signature and welcomelist passes for forged mail in SpamAssassin by sending a message with a crafted DKIM signature.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00422,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-290"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-145855",
       "description": "Deserialization of untrusted data in Apache Wicket.\n\norg.apache.wicket.pageStore.DiskPageStore, the persistent store in the default page manager, records the sessions it holds in a file named DiskPageStoreIndex, in the folder it keeps under StoreSettings#getFileStoreFolder(). The index is written when the application is destroyed and read back when the store is created again, on the first request after the application starts. DiskPageStore reads it with a plain java.io.ObjectInputStream and no restriction on the classes it may contain, so any Serializable class on the application's classpath that the file names is instantiated, and its deserialization methods run, before the content is found not to be an index. Page store encryption, enabled with StoreSettings#setEncrypted(true), applies to the pages DiskPageStore holds but not to the index, which is neither encrypted nor authenticated.\n\nAn application is affected only where page store encryption is enabled, which is not the default, and a party it does not trust can write to the page store folder. Without encryption the page store is trusted storage that no such party may write to, and the index adds nothing to what writing the stored pages already allows. With encryption, a modified or substituted page fails to decrypt and is never deserialized, so the index is the one way left for such a party to choose data the application deserializes. The index is replaced whenever the application shuts down cleanly, and a planted file takes effect when the application is next started. What can be achieved then depends on the classes on the application's classpath; with a suitable deserialization gadget chain it can lead to execution of code as the user running the application. On 10.x the default page store crypter, DefaultCrypter, is not authenticated and does not make stored pages tamper-evident in the first place, so there the issue matters to applications that configured an authenticated crypter such as GCMSIVCrypter. Applications whose page manager uses a persistent store other than DiskPageStore are not affected.\n\nThis issue affects Apache Wicket: from 10.0.0 through 10.12.0, and 11.0.0. Older, unsupported releases from 9.13.0 onwards are also affected. Users are recommended to upgrade to version 10.13.0 or 11.1.0, which fix the issue.",
       "cvss_score": 7.3,
@@ -40423,7 +44452,148 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00206
+      "probability_score": 0.00206,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146495",
+      "description": "Apache CXF's wsdl2java tool (and the cxf-codegen-plugin Maven plugin) did not escape several values taken from the input WSDL before writing them into Java string literals and annotation values in the generated source. A WSDL author could include a double quote, a \\u0022 unicode escape or a line break in the soap:address location, the definitions targetNamespace, a service or port name, a soapAction, or a WS-Addressing Action, and so add arbitrary Java code to the generated classes. That code runs with the privileges of the build when the generated sources are compiled and the classes are loaded, for example when the generated server stub is started, and in any application that uses the generated classes.\n\nExploitation requires generating code from an attacker-supplied or attacker-modified WSDL. A running CXF service is not affected.\nUsers are recommended to upgrade to versions 4.2.5 or 4.1.10 or 3.6.14, which fix this issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache cxf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.2.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.1.10",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.6.14",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache cxf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00981,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146866",
+      "description": "In the Apache Airflow FAB auth manager, logout did not end the server-side session. Anyone holding a copy of a user's session cookie could keep using it after logout to obtain new API tokens for that user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow fab provider",
+          "versions": [
+            {
+              "lessThan": "3.12.0",
+              "status": "affected",
+              "version": "3.0.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow fab provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00906,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-613"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-148715",
+      "description": "Incorrect Authorization vulnerability in Apache Camel Karavan.\n\n\n\nIncorrect Authorization vulnerability in Apache Camel Karavan. Setting a Karavan user to inactive, or deleting the user, from the access management page only changed the status recorded on the user. None of the authentication paths read that status: password login, cookie sessions and API tokens. A user who had been deactivated or deleted could therefore still log in with the existing password, keep using sessions opened before the change, and keep using API tokens created before it. The login and session paths kept the roles the account held, and in Karavan an authenticated identity can use the whole platform.\n\n\n\nThis issue affects Apache Camel Karavan: from 4.14.2 before 4.22.3.\n\n\n\nUsers are recommended to upgrade to version 4.22.3, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache camel karavan",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.14.2",
+              "lessThan": "4.22.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache camel karavan",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-148997",
@@ -40469,6 +44639,92 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149052",
+      "description": "The Google provider's BigQueryToMySqlOperator rendered its dataset_id and table_id template fields twice. When a Dag passes a value a user controls (a Dag param, the Dag run conf, or an upstream task's output) into one of these fields, a user who can trigger that Dag can run code on the worker and read the credentials of any connection. Users are advised to upgrade apache-airflow-providers-google to 23.1.0 or later.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow google provider",
+          "versions": [
+            {
+              "lessThan": "23.1.0",
+              "status": "affected",
+              "version": "10.14.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow google provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01266,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1336"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-150048",
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin's spamd by sending a message with crafted Message-ID header fields.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.006,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-150522",
       "description": "Apache Traffic Server's lua plugin can read past a URL buffer in ts.fetch, resume a coroutine without the Lua VM lock in ts.host_lookup, and pass logged strings as a printf format in ts.log.object_write.\n\n\n\nThis issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
       "cvss_score": 7.7,
@@ -40510,7 +44766,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.0037
+      "probability_score": 0.0037,
+      "nvd": {
+        "cvss_v3_score": 7.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-134"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150523",
@@ -40548,7 +44815,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00282
+      "probability_score": 0.00282,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150524",
@@ -40592,7 +44870,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.0037
+      "probability_score": 0.0037,
+      "nvd": {
+        "cvss_v3_score": 8.9,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150526",
@@ -40630,7 +44919,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00299
+      "probability_score": 0.00299,
+      "nvd": {
+        "cvss_v3_score": 8.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150531",
@@ -40674,7 +44974,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00446
+      "probability_score": 0.00446,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-121"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150532",
@@ -40712,7 +45023,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00446
+      "probability_score": 0.00446,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150533",
@@ -40750,7 +45072,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.0046
+      "probability_score": 0.0046,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150534",
@@ -40794,7 +45127,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00479
+      "probability_score": 0.00479,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-120"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150535",
@@ -40838,7 +45182,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00188
+      "probability_score": 0.00188,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150536",
@@ -40882,7 +45237,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00339
+      "probability_score": 0.00339,
+      "nvd": {
+        "cvss_v3_score": 9.3,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-444"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150537",
@@ -40926,7 +45292,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00222
+      "probability_score": 0.00222,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-297"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150543",
@@ -40958,7 +45335,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00404
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150547",
@@ -41002,7 +45390,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00426
+      "probability_score": 0.00426,
+      "nvd": {
+        "cvss_v3_score": 8.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-119"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150549",
@@ -41040,7 +45439,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00446
+      "probability_score": 0.00446,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-121"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150577",
@@ -41084,7 +45494,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00427
+      "probability_score": 0.00427,
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-444"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150578",
@@ -41128,7 +45549,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150579",
@@ -41172,7 +45604,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150582",
@@ -41216,7 +45659,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00387
+      "probability_score": 0.00387,
+      "nvd": {
+        "cvss_v3_score": 8.6,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-150583",
@@ -41248,7 +45702,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-441"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-22022",
@@ -51295,6 +55760,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-46742",
+      "description": "Improper Neutralization of Special Elements in Data Query Logic vulnerability.\n\n\n\nAuthenticated users could exploit a query injection issue in the Apache StreamPipes data explorer, where untrusted REST query parameters were insufficiently neutralized before being incorporated into `GROUP BY` clauses and passed to the downstream query parser.\n\n\n\n\nThis issue affects undefined: from 0.69.0 through 0.98.0.\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache streampipes",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.69.0",
+              "lessThanOrEqual": "0.98.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache streampipes",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0077,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-943"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-46752",
       "description": "Redis Lua HEAP overflow in cjson library vulnerability in Apache Kvrocks.\n\nThis issue affects Apache Kvrocks: from 2.0.4 through 2.15.0.\n\nUsers are recommended to upgrade to version 2.16.0, which fixes the issue.",
       "cvss_score": 10.0,
@@ -54556,6 +59064,49 @@
           "CWE-390"
         ],
         "cpe_count": 3,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-53443",
+      "description": "Non-admin users can trigger system reset\u00a0via the API.\n\n\n\nThis issue affects Apache StreamPipes: from 0.69.0 through 0.98.0.\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache streampipes",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.69.0",
+              "lessThanOrEqual": "0.98.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache streampipes",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00805,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
         "reference_count": 2
       }
     },
@@ -60963,6 +65514,49 @@
         ],
         "cpe_count": 1,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-63049",
+      "description": "Missing object-level authorization vulnerability in Apache StreamPipes Data Lake measurement writes allows an authenticated user with dataset write privileges to write data into measurements they do not have access to.\n\n\n\n\nThis issue affects Apache StreamPipes: from 0.98.0 before 0.99.0.\u00a0\n\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache streampipes",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.98.0",
+              "lessThan": "0.99.0",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache streampipes",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00629,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -78552,7 +83146,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00406
+      "probability_score": 0.00406,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-184"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
     },
     {
       "cve_id": "CVE-2026-92887",
@@ -78693,6 +83298,98 @@
           "CWE-190"
         ],
         "cpe_count": 1,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93663",
+      "description": "Improper Neutralization of Special Elements in Data Query Logic (NoSQL operator injection) in GORM for MongoDB query handling (grails-data-mongodb-bson and grails-data-mongodb-core) in Apache Grails 7.0.0 through 7.0.16, 7.1.0-RC1 through 7.1.6, 7.2.0 through 7.2.3, and 8.0.0-M1 through 8.0.0-M6 on all platforms allows an unauthenticated remote attacker to change the meaning of GORM queries, including bypassing equality lookups that applications use for authentication or authorization decisions and inferring stored values through operators such as $regex via a nested request parameter that supplies a Map containing MongoDB operator keys (for example ?token.$ne=x) as a criterion value to findWhere, findAllWhere, a criteria query, the where DSL or a dynamic finder.\n\nUsers are recommended to upgrade to version 7.0.17, 7.1.7, 7.2.4 or 8.0.0, which fix this issue.\n\nEarlier GORM for MongoDB releases distributed separately from Apache Grails are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data mongodb bson",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.16",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.6",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.3",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0-M6",
+              "versionType": "maven"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache grails data mongodb core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "7.0.16",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0-RC1",
+              "lessThanOrEqual": "7.1.6",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.3",
+              "versionType": "maven"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0-M1",
+              "lessThanOrEqual": "8.0.0-M6",
+              "versionType": "maven"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache grails data mongodb bson",
+        "product:apache grails data mongodb core",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01011,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-943"
+        ],
+        "cpe_count": 0,
         "reference_count": 2
       }
     },
@@ -79036,6 +83733,61 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-94232",
+      "description": "Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.25 through 11.0.29, from 10.1.58 through 10.1.62, from 9.0.121 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache tomcat",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "11.0.25",
+              "lessThanOrEqual": "11.0.29",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "10.1.58",
+              "lessThanOrEqual": "10.1.62",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "9.0.121",
+              "lessThanOrEqual": "9.0.124",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache tomcat",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0081,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
