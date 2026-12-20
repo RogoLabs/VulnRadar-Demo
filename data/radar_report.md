@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-20T07:53:55+00:00`
+Generated: `2026-12-20T14:20:20+00:00`
 
 ## Executive Summary
 
@@ -158,7 +158,7 @@ Top critical items:
 | [CVE-2022-2294](https://www.cve.org/CVERecord?id=CVE-2022-2294) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-09-15 | 0.708 | 8.8 | ✅ | Heap buffer overflow in WebRTC in Google Chrome prior to 103.0.5060.114 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. |
 | [CVE-2023-24955](https://www.cve.org/CVERecord?id=CVE-2023-24955) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-04-16 | 0.850 | 7.2 | ✅ | Microsoft SharePoint Server Remote Code Execution Vulnerability |
 | [CVE-2026-145705](https://www.cve.org/CVERecord?id=CVE-2026-145705) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-19 | 0.808 | 7.5 | ✅ | Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network. |
-| [CVE-2022-34713](https://www.cve.org/CVERecord?id=CVE-2022-34713) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-08-30 | 0.776 | 7.8 | ✅ | Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability |
+| [CVE-2022-34713](https://www.cve.org/CVERecord?id=CVE-2022-34713) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-08-30 | 0.778 | 7.8 | ✅ | Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability |
 | [CVE-2025-4427](https://www.cve.org/CVERecord?id=CVE-2025-4427) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-06-09 | 0.999 | 5.3 | ✅ | An authentication bypass in the API component of Ivanti Endpoint Manager Mobile 12.5.0.0 and prior allows attackers to access protected resources without prope… |
 | [CVE-2025-20362](https://www.cve.org/CVERecord?id=CVE-2025-20362) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-09-26 | 0.869 | 6.5 | ✅ | Update: On November 5, 2025, Cisco became aware of a new attack variant against devices running Cisco Secure ASA Software or Cisco Secure FTD Software releases… |
 | [CVE-2026-21509](https://www.cve.org/CVERecord?id=CVE-2026-21509) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-02-16 | 0.729 | 7.8 | ✅ | Reliance on untrusted inputs in a security decision in Microsoft Office allows an unauthorized attacker to bypass a security feature locally. |
@@ -193,7 +193,7 @@ Top critical items:
 | [CVE-2022-21882](https://www.cve.org/CVERecord?id=CVE-2022-21882) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-02-18 | 0.592 | 7.0 | ✅ | Win32k Elevation of Privilege Vulnerability |
 | [CVE-2022-44698](https://www.cve.org/CVERecord?id=CVE-2022-44698) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-01-03 | 0.750 | 5.4 | ✅ | Windows SmartScreen Security Feature Bypass Vulnerability |
 | [CVE-2023-24880](https://www.cve.org/CVERecord?id=CVE-2023-24880) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-04-04 | 0.843 | 4.4 | ✅ | Windows SmartScreen Security Feature Bypass Vulnerability |
-| [CVE-2022-4135](https://www.cve.org/CVERecord?id=CVE-2022-4135) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-12-19 | 0.319 | 9.6 | ✅ | Heap buffer overflow in GPU in Google Chrome prior to 107.0.5304.121 allowed a remote attacker who had compromised the renderer process to potentially perform … |
+| [CVE-2022-4135](https://www.cve.org/CVERecord?id=CVE-2022-4135) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-12-19 | 0.323 | 9.6 | ✅ | Heap buffer overflow in GPU in Google Chrome prior to 107.0.5304.121 allowed a remote attacker who had compromised the renderer process to potentially perform … |
 | [CVE-2023-2033](https://www.cve.org/CVERecord?id=CVE-2023-2033) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-05-08 | 0.396 | 8.8 | ✅ | Type confusion in V8 in Google Chrome prior to 112.0.5615.121 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromi… |
 | [CVE-2025-32756](https://www.cve.org/CVERecord?id=CVE-2025-32756) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-06-04 | 0.309 | 9.6 | ✅ | A stack-based buffer overflow vulnerability [CWE-121] vulnerability in Fortinet FortiCamera 2.1.0 through 2.1.3, FortiCamera 2.0 all versions, FortiCamera 1.1 … |
 | [CVE-2023-28252](https://www.cve.org/CVERecord?id=CVE-2023-28252) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-05-02 | 0.489 | 7.8 | ✅ | Windows Common Log File System Driver Elevation of Privilege Vulnerability |
@@ -253,6 +253,36 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 20 | [CVE-2026-151077](https://www.cve.org/CVERecord?id=CVE-2026-151077) | 🆕 New |
+| Dec 20 | [CVE-2026-151078](https://www.cve.org/CVERecord?id=CVE-2026-151078) | 🆕 New |
+| Dec 20 | [CVE-2026-151079](https://www.cve.org/CVERecord?id=CVE-2026-151079) | 🆕 New |
+| Dec 20 | [CVE-2026-151080](https://www.cve.org/CVERecord?id=CVE-2026-151080) | 🆕 New |
+| Dec 20 | [CVE-2026-151081](https://www.cve.org/CVERecord?id=CVE-2026-151081) | 🆕 New |
+| Dec 20 | [CVE-2026-151082](https://www.cve.org/CVERecord?id=CVE-2026-151082) | 🆕 New |
+| Dec 20 | [CVE-2026-154239](https://www.cve.org/CVERecord?id=CVE-2026-154239) | 🆕 New |
+| Dec 20 | [CVE-2026-154241](https://www.cve.org/CVERecord?id=CVE-2026-154241) | 🆕 New |
+| Dec 20 | [CVE-2026-120193](https://www.cve.org/CVERecord?id=CVE-2026-120193) | 🆕 New |
+| Dec 20 | [CVE-2026-120396](https://www.cve.org/CVERecord?id=CVE-2026-120396) | 🆕 New |
+| Dec 20 | [CVE-2026-134726](https://www.cve.org/CVERecord?id=CVE-2026-134726) | 🆕 New |
+| Dec 20 | [CVE-2026-136456](https://www.cve.org/CVERecord?id=CVE-2026-136456) | 🆕 New |
+| Dec 20 | [CVE-2026-136824](https://www.cve.org/CVERecord?id=CVE-2026-136824) | 🆕 New |
+| Dec 20 | [CVE-2026-138349](https://www.cve.org/CVERecord?id=CVE-2026-138349) | 🆕 New |
+| Dec 20 | [CVE-2026-138350](https://www.cve.org/CVERecord?id=CVE-2026-138350) | 🆕 New |
+| Dec 20 | [CVE-2026-138351](https://www.cve.org/CVERecord?id=CVE-2026-138351) | 🆕 New |
+| Dec 20 | [CVE-2026-140173](https://www.cve.org/CVERecord?id=CVE-2026-140173) | 🆕 New |
+| Dec 20 | [CVE-2026-140174](https://www.cve.org/CVERecord?id=CVE-2026-140174) | 🆕 New |
+| Dec 20 | [CVE-2026-140183](https://www.cve.org/CVERecord?id=CVE-2026-140183) | 🆕 New |
+| Dec 20 | [CVE-2026-140191](https://www.cve.org/CVERecord?id=CVE-2026-140191) | 🆕 New |
+| Dec 20 | [CVE-2026-141153](https://www.cve.org/CVERecord?id=CVE-2026-141153) | 🆕 New |
+| Dec 20 | [CVE-2026-144415](https://www.cve.org/CVERecord?id=CVE-2026-144415) | 🆕 New |
+| Dec 20 | [CVE-2026-145774](https://www.cve.org/CVERecord?id=CVE-2026-145774) | 🆕 New |
+| Dec 20 | [CVE-2026-148700](https://www.cve.org/CVERecord?id=CVE-2026-148700) | 🆕 New |
+| Dec 20 | [CVE-2026-148701](https://www.cve.org/CVERecord?id=CVE-2026-148701) | 🆕 New |
+| Dec 20 | [CVE-2026-149217](https://www.cve.org/CVERecord?id=CVE-2026-149217) | 🆕 New |
+| Dec 20 | [CVE-2026-132421](https://www.cve.org/CVERecord?id=CVE-2026-132421) | 🆕 New |
+| Dec 20 | [CVE-2026-132444](https://www.cve.org/CVERecord?id=CVE-2026-132444) | 🆕 New |
+| Dec 20 | [CVE-2026-155245](https://www.cve.org/CVERecord?id=CVE-2026-155245) | 🆕 New |
+| Dec 20 | [CVE-2026-155252](https://www.cve.org/CVERecord?id=CVE-2026-155252) | 🆕 New |
 | Dec 19 | [CVE-2026-119252](https://www.cve.org/CVERecord?id=CVE-2026-119252) | 🆕 New |
 | Dec 19 | [CVE-2026-123098](https://www.cve.org/CVERecord?id=CVE-2026-123098) | 🆕 New |
 | Dec 19 | [CVE-2026-124547](https://www.cve.org/CVERecord?id=CVE-2026-124547) | 🆕 New |
@@ -273,34 +303,4 @@ Top critical items:
 | Dec 19 | [CVE-2026-149854](https://www.cve.org/CVERecord?id=CVE-2026-149854) | 🆕 New |
 | Dec 19 | [CVE-2026-149856](https://www.cve.org/CVERecord?id=CVE-2026-149856) | 🆕 New |
 | Dec 19 | [CVE-2026-149857](https://www.cve.org/CVERecord?id=CVE-2026-149857) | 🆕 New |
-| Dec 19 | [CVE-2026-149858](https://www.cve.org/CVERecord?id=CVE-2026-149858) | 🆕 New |
-| Dec 19 | [CVE-2026-149861](https://www.cve.org/CVERecord?id=CVE-2026-149861) | 🆕 New |
-| Dec 19 | [CVE-2026-149862](https://www.cve.org/CVERecord?id=CVE-2026-149862) | 🆕 New |
-| Dec 19 | [CVE-2026-149864](https://www.cve.org/CVERecord?id=CVE-2026-149864) | 🆕 New |
-| Dec 19 | [CVE-2026-149865](https://www.cve.org/CVERecord?id=CVE-2026-149865) | 🆕 New |
-| Dec 19 | [CVE-2026-149919](https://www.cve.org/CVERecord?id=CVE-2026-149919) | 🆕 New |
-| Dec 19 | [CVE-2026-149992](https://www.cve.org/CVERecord?id=CVE-2026-149992) | 🆕 New |
-| Dec 19 | [CVE-2026-151076](https://www.cve.org/CVERecord?id=CVE-2026-151076) | 🆕 New |
-| Dec 19 | [CVE-2026-151084](https://www.cve.org/CVERecord?id=CVE-2026-151084) | 🆕 New |
-| Dec 19 | [CVE-2026-151127](https://www.cve.org/CVERecord?id=CVE-2026-151127) | 🆕 New |
-| Dec 19 | [CVE-2026-151128](https://www.cve.org/CVERecord?id=CVE-2026-151128) | 🆕 New |
-| Dec 19 | [CVE-2026-151129](https://www.cve.org/CVERecord?id=CVE-2026-151129) | 🆕 New |
-| Dec 19 | [CVE-2026-151776](https://www.cve.org/CVERecord?id=CVE-2026-151776) | 🆕 New |
-| Dec 19 | [CVE-2026-8246](https://www.cve.org/CVERecord?id=CVE-2026-8246) | 🆕 New |
-| Dec 19 | [CVE-2026-146857](https://www.cve.org/CVERecord?id=CVE-2026-146857) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-146859](https://www.cve.org/CVERecord?id=CVE-2026-146859) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-146868](https://www.cve.org/CVERecord?id=CVE-2026-146868) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-146879](https://www.cve.org/CVERecord?id=CVE-2026-146879) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-146888](https://www.cve.org/CVERecord?id=CVE-2026-146888) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-155111](https://www.cve.org/CVERecord?id=CVE-2026-155111) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-155112](https://www.cve.org/CVERecord?id=CVE-2026-155112) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-155117](https://www.cve.org/CVERecord?id=CVE-2026-155117) | 🔴 In CISA KEV |
-| Dec 19 | [CVE-2026-102482](https://www.cve.org/CVERecord?id=CVE-2026-102482) | 🆕 New |
-| Dec 19 | [CVE-2026-103240](https://www.cve.org/CVERecord?id=CVE-2026-103240) | 🆕 New |
-| Dec 19 | [CVE-2026-104987](https://www.cve.org/CVERecord?id=CVE-2026-104987) | 🆕 New |
-| Dec 19 | [CVE-2026-105940](https://www.cve.org/CVERecord?id=CVE-2026-105940) | 🆕 New |
-| Dec 19 | [CVE-2026-111983](https://www.cve.org/CVERecord?id=CVE-2026-111983) | 🆕 New |
-| Dec 19 | [CVE-2026-113467](https://www.cve.org/CVERecord?id=CVE-2026-113467) | 🆕 New |
-| Dec 19 | [CVE-2026-113634](https://www.cve.org/CVERecord?id=CVE-2026-113634) | 🆕 New |
-| Dec 19 | [CVE-2026-113635](https://www.cve.org/CVERecord?id=CVE-2026-113635) | 🆕 New |
-| ... | | _and 612 more_ |
+| ... | | _and 642 more_ |
