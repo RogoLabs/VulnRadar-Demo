@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T21:42:29+00:00",
+  "generated_at": "2026-12-22T03:19:37+00:00",
   "vendor": "apache_software_foundation",
-  "count": 1768,
+  "count": 1775,
   "items": [
     {
       "cve_id": "CVE-2022-22719",
@@ -5919,7 +5919,7 @@
     },
     {
       "cve_id": "CVE-2022-45048",
-      "description": "Authenticated users with appropriate privileges can create policies having expressions that can exploit code execution vulnerability.\u00a0This issue affects Apache Ranger: 2.3.0. Users are recommended to update to version 2.4.0.\n\n\n",
+      "description": "Authenticated users with appropriate privileges can create policies having expressions that can exploit code execution vulnerability.\u00a0This issue affects Apache Ranger: 2.3.0. Users are recommended to update to version 2.4.0.",
       "cvss_score": 8.4,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H",
@@ -41081,6 +41081,134 @@
       }
     },
     {
+      "cve_id": "CVE-2026-134176",
+      "description": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in Apache Roller 6.1.6 through 6.1.7. The installer took its page title from the request and looked it up as a message key, and the Struts framework evaluated part of an unknown key as an OGNL expression, so an unauthenticated attacker could run commands on the server with a single request to a site whose setup is complete. Logged-in weblog owners could do the same through other authoring pages. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache roller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.1.6",
+              "lessThanOrEqual": "6.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache roller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-134184",
+      "description": "Improper Restriction of XML External Entity Reference vulnerability in Apache Roller 5.1.2 through 6.1.7. The OpenID login handler was active even when OpenID login was not enabled, and the OpenID library it used parsed discovery documents with external entities enabled, so an unauthenticated attacker could make the server read local files or send requests to other hosts. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache roller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.1.2",
+              "lessThanOrEqual": "6.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache roller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-134186",
+      "description": "Inefficient Regular Expression Complexity vulnerability in Apache Roller 5.1.2 through 6.1.7. Comments were checked against the banned-words list before their length was limited, and some bundled rules took time that grew quadratically with the length of the text, so an unauthenticated attacker could keep the server's CPU busy by posting a few very long comments. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache roller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.1.2",
+              "lessThanOrEqual": "6.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache roller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-134187",
+      "description": "Improper Authentication vulnerability in Apache Roller 5.1.2 through 6.1.7. For users who log in through LDAP, Roller stores a placeholder value in place of a password, and its password checks accepted that placeholder as a password. When XML-RPC or AtomPub is enabled, or after a site that used LDAP switches to database login, anyone who knows such a user's name could log in as that user. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache roller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.1.2",
+              "lessThanOrEqual": "6.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache roller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-134621",
       "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
       "cvss_score": 7.5,
@@ -41122,6 +41250,38 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-134626",
+      "description": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in Apache Roller 5.1.2 through 6.1.7. When a weblog administrator used Ping Now and the ping server answered with an error, Roller looked up the server's error message as a message key, and the Struts framework evaluated part of an unknown key as an OGNL expression. An attacker who controls the reply of a ping target configured on the site, or who can modify traffic to a ping target reached over plain HTTP, could run commands on the server when a weblog administrator sends a ping to that target. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache roller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.1.2",
+              "lessThanOrEqual": "6.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache roller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-134653",
@@ -41380,6 +41540,38 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-134743",
+      "description": "Inefficient Regular Expression Complexity vulnerability in Apache Roller 6.1.6 through 6.1.7. When HTML comments were enabled, formatting a comment's HTML took time that grew quadratically with the length of the text, so an unauthenticated attacker could keep the server's CPU busy by previewing or posting a few very long comments. HTML comments are disabled by default. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache roller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.1.6",
+              "lessThanOrEqual": "6.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache roller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-134747",
@@ -43605,6 +43797,38 @@
         "cpe_count": 0,
         "reference_count": 1
       }
+    },
+    {
+      "cve_id": "CVE-2026-138302",
+      "description": "Improperly controlled modification of object attributes in Apache Roller allows any registered user to change another user's account, including a global administrator's, through request parameters added to the form that saves their own profile, and so take over that account.\n\n\n\nThis issue affects Apache Roller from 5.0.0 through 6.1.7.\n\n\n\nUsers are recommended to upgrade to version 6.1.8, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache roller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0",
+              "lessThanOrEqual": "6.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache roller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-138316",
