@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T03:19:37+00:00",
+  "generated_at": "2026-12-22T11:22:06+00:00",
   "vendor": "_other",
-  "count": 1127,
+  "count": 1137,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -34212,6 +34212,367 @@
       }
     },
     {
+      "cve_id": "CVE-2026-155034",
+      "description": "Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nA lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them.\n\nReading freed or out-of-bounds memory can crash the rendering process.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00417,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155035",
+      "description": "Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name.\n\nTemplate::Provider loads and compiles templates.\n\nThe compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, \"..\" elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR.\n\nOn Windows, the RELATIVE check and the redirect filter's parent-directory check look only for \"/\", so names using \"..\\\" or a drive-relative \"C:x\" are not refused.\n\nAn attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00387,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155036",
+      "description": "Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code.\n\nTemplate::Plugin::String provides an object interface for string manipulation in templates.\n\nWhen the value passed to String() is a hash reference, the plugin reads it as its configuration, including the filter option that sets output filters. Request data shaped as a hash, such as a decoded JSON field, can select the evaltt, perl or redirect filter, which is applied when the string is rendered.\n\nAn attacker can run template code with access to the application's template variables, write files through redirect where OUTPUT_PATH is set, or run Perl where EVAL_PERL is enabled.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00392,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1336"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155037",
+      "description": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link.\n\nTemplate::App::ttree is the backend of the ttree command, which processes a directory tree of templates.\n\nWith --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree.\n\nWith --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination.\n\nA user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0031,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-59",
+          "CWE-281"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155040",
+      "description": "Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe interpolated form ${name} looks up the value of name and uses it as a variable name. When that value is an array reference, the stash walks it as a variable path of names and arguments instead, so the value chooses which methods are called and with what arguments. A path through the template variable reaches the Template::Document constructor, which compiles Perl from its argument.\n\nAn attacker who can make that value a list, for example through a decoded JSON body, can call methods on template variables with chosen arguments and run Perl with EVAL_PERL disabled.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00457,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-470"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155041",
+      "description": "Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names.\n\nTemplate::Stash stores template variables and resolves dotted variable names, calling object methods by name.\n\nBoth the Perl and the XS stash call a variable's item as a method of the object without refusing names that contain \"::\". Perl resolves such a name in the named package, so a method name such as File::Path::remove_tree calls that function with the template's arguments. Calling can() from a template also returns a code reference to a method whose name starts with an underscore, which the template can then call although the stash refuses such methods.\n\nA template author can call any function loaded in the process, such as deleting directories with File::Path.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00521,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-470"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155042",
+      "description": "Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash.\n\nTemplate::Parser compiles templates into Perl code.\n\nA single-quoted string in a template is copied into the generated Perl without escaping a trailing backslash. In a string such as 'a\\' the backslash escapes the closing quote in Perl, so the string runs on and the following template text is compiled as Perl code. BLOCK names, file names and CONSTANTS values were emitted with similarly incomplete escaping.\n\nAnyone who can write a template can run arbitrary Perl in the rendering process.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00374,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155043",
+      "description": "Template::Document versions before 3.107 for Perl allow templates to run Perl and write files with EVAL_PERL disabled via the template variable.\n\nTemplate::Document is the compiled template object, which templates see as the template variable.\n\nA template can call new() and write_perl_file() on that object. new() compiles the Perl source passed as its BLOCK argument, and write_perl_file() writes a Perl file to any path.\n\nA template author can run arbitrary Perl and write files with the permissions of the rendering process.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00343,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-749"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155046",
+      "description": "Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nWhen a method call made during a lookup dies and the stash treats the error as a missing method, it pops a value the failed call never left on the stack. Each such failure lowers the stack pointer by one slot. A long dotted variable over objects whose methods fail this way moves it below the start of the stack, and later pushes write there.\n\nFor long method names the error text the stash compares against is truncated before the package name, so Perl's own missing-method error from an AUTOLOAD that delegates to another object also matches.\n\nA template that looks up such a variable corrupts memory in the rendering process, which can crash it.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00343,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-124"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-15228",
       "description": "Kong Kubernetes Ingress Controller (KIC) allows a user with namespace-scoped Secret creation privileges to cause a cluster-wide ingress configuration denial of service. KIC collects CA-certificate Secrets across all watched namespaces using a label selector alone, without ingress-class or namespace restrictions. The CA-certificate primary key is derived from a user-supplied field in the Secret. Duplicate CA-certificate IDs cause Kong Gateway to reject the entire configuration document and halting all ingress changes cluster-wide.",
       "cvss_score": 7.1,
@@ -37141,6 +37502,46 @@
         ],
         "cpe_count": 0,
         "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-92292",
+      "description": "Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket.\n\nWhen a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters.\n\nAn attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00417,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-93"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
       }
     },
     {
@@ -41516,7 +41917,7 @@
         "cwe_ids": [
           "CWE-863"
         ],
-        "cpe_count": 0,
+        "cpe_count": 7,
         "reference_count": 2
       }
     },
@@ -41567,7 +41968,7 @@
         "cwe_ids": [
           "CWE-78"
         ],
-        "cpe_count": 0,
+        "cpe_count": 7,
         "reference_count": 2
       }
     },
@@ -61984,7 +62385,7 @@
         "cwe_ids": [
           "CWE-89"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 2
       }
     },
@@ -62035,7 +62436,7 @@
         "cwe_ids": [
           "CWE-78"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 2
       }
     },
@@ -62098,7 +62499,7 @@
         "cwe_ids": [
           "CWE-434"
         ],
-        "cpe_count": 0,
+        "cpe_count": 2,
         "reference_count": 2
       }
     },
@@ -62149,7 +62550,7 @@
         "cwe_ids": [
           "CWE-798"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 2
       }
     },
@@ -62200,7 +62601,7 @@
         "cwe_ids": [
           "CWE-78"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 2
       }
     },
@@ -62244,14 +62645,14 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": 8.1,
-        "cvss_v3_severity": "HIGH",
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-1188"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 2
       }
     },
@@ -62302,7 +62703,7 @@
         "cwe_ids": [
           "CWE-78"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 2
       }
     },
@@ -62353,7 +62754,7 @@
         "cwe_ids": [
           "CWE-426"
         ],
-        "cpe_count": 0,
+        "cpe_count": 1,
         "reference_count": 2
       }
     },

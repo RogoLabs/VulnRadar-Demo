@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T03:19:37+00:00",
+  "generated_at": "2026-12-22T11:22:06+00:00",
   "vendor": "apache_software_foundation",
-  "count": 1775,
+  "count": 1796,
   "items": [
     {
       "cve_id": "CVE-2022-22719",
@@ -33215,6 +33215,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-111799",
+      "description": "External Control of System or Configuration Setting in the multi-stage query (MSQ) task engine in Apache Druid 37.0.0 through 38.0.0 allows an authenticated user with read access to a datasource to execute arbitrary code as the Druid process user via query context parameters that the task runner applies as JVM options and system properties when launching MSQ worker tasks.\n\nUpgrade to Druid 39.0.0 or later if you are running an impacted version and allow clients to set query context parameters freely.\n\nShort term mitigation if you are not able to upgrade immediately:\n\nWe recommend you upgrade to Druid 39+, but if you can't upgrade right away, you can temporarily mitigate by turning on query context authorization and allowlist only the context parameters your users need. Add the following to the common runtime properties (at least on Brokers):\n\ndruid.auth.authorizeQueryContextParams=true\ndruid.auth.unsecuredContextKeys=...\n\nChange the unsecuredContextKeys list to fit your workload. Do not add druid.indexer.runner.javaOpts, druid.indexer.runner.javaOptsArray, or any key starting with druid.indexer.fork.property. With this setting on, a user who supplies a context key that isn't on the list must have WRITE permission on a QUERY_CONTEXT resource matching that key, or the query is rejected.\n\nAfter you enable it, check that no untrusted user or role has QUERY_CONTEXT permission with a wildcard resource name (for example .*). Such a grant lets that user set any context key, so they would still be exposed.\n\nUse the allowlist (unsecuredContextKeys), not druid.auth.securedContextKeys. The secured list only matches exact key names, so it can't block the druid.indexer.fork.property.* prefix.\n\n\nAction Item Summary\n  *  Upgrade to Druid 39.0.0 or later",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache druid",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "37.0.0",
+              "lessThanOrEqual": "38.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache druid",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00216,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-15"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-111804",
       "description": "Apache Traffic Server's experimental wasm plugin has a use-after-free in its transaction-close handler and forwards unvalidated guest-supplied metric IDs to the internal stats API.\n\n\n\nThis issue affects Apache Traffic Server: from 10.0.0 through 10.1.4, 10.2.0.\n\n\n\nUsers are recommended to upgrade to version 10.1.5 or 10.2.1, which fix the issue.",
       "cvss_score": 8.2,
@@ -37539,6 +37582,135 @@
       }
     },
     {
+      "cve_id": "CVE-2026-120392",
+      "description": "A user who can set their own preferences for spamd can add senders to other users' welcomelists in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00322,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-488"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120393",
+      "description": "A user who can set their own preferences for spamd can control or disable the DNS-based tests applied to other users' mail in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.3.1 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.3.1",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00322,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-488"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120395",
+      "description": "A user who can set their own preferences for spamd can change how other users' mail is scored in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.3.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00322,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-488"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-120396",
       "description": "A user who can set their own preferences for spamd can make other users' scans lock shared databases in a way that does not exclude other processes in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
       "cvss_score": 7.5,
@@ -40185,6 +40357,178 @@
       }
     },
     {
+      "cve_id": "CVE-2026-133485",
+      "description": "A user who can set their own preferences for spamd can change the settings used to scan other users' mail in SpamAssassin from 3.4.2, and from 4.0.0 can run arbitrary code in spamd, as root when spamd is started as root.\nThis issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00328,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-95"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-133506",
+      "description": "An attacker who can tamper with the DNS answers that sa-update receives can make it install unsigned rule files in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.003,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-133529",
+      "description": "A rules update channel can make SpamAssassin load and run code from its update even when sa-update is run without the option that allows plugins.\n  This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.2.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.003,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-184"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-133550",
+      "description": "Malicious rule configuration files can make sa-compile run arbitrary code in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00328,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-96"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-133637",
       "description": "Improper neutralization of special elements used in an expression language statement ('Expression Language Injection') vulnerability in Apache Struts. If the application uses the Bean Validation plugin, a validation message that places the submitted value into its text could be evaluated as an expression rather than shown as text, which may lead to remote code execution. This can happen with validation constraints whose standard message already includes the value being validated. Struts 7 is affected only when the OGNL allowlist is disabled; it is enabled by default. Applications that do not use the Bean Validation plugin are not affected.\n\nThis issue affects Apache Struts: from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
       "cvss_score": 8.8,
@@ -40933,6 +41277,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-133962",
+      "description": "A user who can set their own preferences for spamd can call internal functions of spamd, and so end scans of other users' mail, in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00489,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-470"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-134067",
       "description": "Unprotected alternate channel, Incorrect Authorization vulnerability in Apache TinkerPop: gremlin-server.\n\n\n\nThis issue affects Apache TinkerPop: gremlin-server: from 3.5.0 before 3.7.8, from 3.8.0 before 3.8.3, and allows an unauthenticated HTTP request to bypass configured authorization in the server. This vulnerability only applies to gremlin-server configurations which utilize\u00a0AllowAllAuthenticator, or a custom Authorizer implementation which evaluates based on the contents of the gremlin traversal. All other configurations are unaffected.\u00a0The websocket path is unaffected.\n\n\n\nUsers are recommended to upgrade to version 3.7.8 or 3.8.3, which fixes the issue.",
       "cvss_score": 7.5,
@@ -41110,7 +41497,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-134184",
@@ -41142,7 +41540,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-611"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-134186",
@@ -41174,7 +41583,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-134187",
@@ -41206,7 +41626,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-134621",
@@ -41281,7 +41712,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-134653",
@@ -41542,6 +41984,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-134738",
+      "description": "A user who can set their own preferences for spamd can stop rules from running on other users' mail in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.3",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00322,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-488"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-134743",
       "description": "Inefficient Regular Expression Complexity vulnerability in Apache Roller 6.1.6 through 6.1.7. When HTML comments were enabled, formatting a comment's HTML took time that grew quadratically with the length of the text, so an unauthenticated attacker could keep the server's CPU busy by previewing or posting a few very long comments. HTML comments are disabled by default. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
       "cvss_score": 7.5,
@@ -41571,7 +42056,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-134747",
@@ -41630,6 +42126,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-134926",
+      "description": "A local user whose mail is scanned by spamd started as root can write to and read files of other users' groups, and of root's group if spamd was started with it, in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.4.2",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00291,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-272"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-134928",
       "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in the catalog URL filters in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an unauthenticated remote attacker to read files under a web application's WEB-INF directory, such as its deployment descriptor and controller configuration, via path traversal sequences in the view index, view size, view sort or search string values of catalog product and category URLs. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
       "cvss_score": 7.5,
@@ -41669,6 +42208,56 @@
           "CWE-22"
         ],
         "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135064",
+      "description": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nFlowable-based workflow module did not restrict the Unified Expression Language (UEL) expressions embedded in BPMN 2.0 process definitions. An administrator with adequate entitlements could place arbitrary method invocations in expression-bearing BPMN constructs. Because these expressions are evaluated by the Flowable/JUEL engine with access to the Java runtime, an attacker could instantiate arbitrary classes and invoke arbitrary methods, resulting in remote code execution with the privileges of the Syncope server.\n\nThis issue affects Apache Syncope: from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5, which fix this issue by installing a runtime sandbox which rejects invalid UEL expressions.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-653",
+          "CWE-917"
+        ],
+        "cpe_count": 0,
         "reference_count": 1
       }
     },
@@ -43209,6 +43798,55 @@
       }
     },
     {
+      "cve_id": "CVE-2026-137900",
+      "description": "Improper isolation or compartmentalization vulnerability in Apache Syncope.\n\n\n\nThe Groovy sandbox used for user-provided Implementations in Apache Syncope did not sufficiently restrict execution primitives. An authenticated user or delegated administrator with adequate privileges could bypass sandbox restrictions \u2014 including via reflection helpers, thread creation, Groovy process execution helpers and methods invoked on objects returned from sandboxed code \u2014 and execute arbitrary operating-system commands with the privileges of the Syncope server.\n\n\n\nThis issue affects Apache Syncope: from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-653"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-137918",
       "description": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0-M14 through 9.0.124, from 8.5.9 through 8.5.100.\n\n\n\nUsers are recommended to upgrade to version 11.0.30. 10.1.63, 9.0.125, which fix the issue.",
       "cvss_score": 7.5,
@@ -43828,7 +44466,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-915"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-138316",
@@ -44481,6 +45130,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-140182",
+      "description": "Apache Pinot 1.3.0 through 1.6.0 does not consistently confine broker filesystem response-store deletions to the configured response-store directory. The confirmed storage-layer defect can damage data accessible to the broker process or disrupt availability. Remote reachability through the broker HTTP API has not been established. Restrict response-store deletion to trusted identities and limit broker filesystem permissions. Apache Pinot 1.6.1, released December 16, 2026, is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache pinot",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.3.0",
+              "lessThanOrEqual": "1.6.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache pinot",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00367,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-140183",
       "description": "Apache Pinot 0.5.0 through 1.6.0 can spend excessive controller worker time processing deeply nested archive paths during segment uploads. This can delay other controller work. Limit segment uploads to trusted ingestion principals and bound concurrent uploads. Apache Pinot 1.6.1, released December 16, 2026, is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1.",
       "cvss_score": 9.1,
@@ -44693,6 +45385,49 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140344",
+      "description": "A remote attacker can choose the user preferences applied to a message, or have it passed unscanned, by sending it to a crafted recipient address. This affects spamd reading user preferences from an SQL database through a driver that does not escape backslashes, such as DBD::ODBC with MySQL or MariaDB, at sites that pass recipient addresses to spamc as user names.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache spamassassin",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThan": "4.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache spamassassin",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00442,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -45712,6 +46447,61 @@
         ],
         "cpe_count": 0,
         "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149407",
+      "description": "Improper isolation or compartmentalization vulnerability in Apache Syncope.\n\nApache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process.\n\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which no longer include the bundle.\nOn all versions, including after an upgrade, check that the CMD connector bundle JAR file is not present in the configured bundles directory, remove it if it is, and restart all Core instances.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-653"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -46746,6 +47536,245 @@
         ],
         "cpe_count": 0,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-150738",
+      "description": "Server-Side request forgery (SSRF) vulnerability in Apache Jena Fuseki.\n\n\n\nThis issue affects Apache Jena Fuseki, versions through 6.3.0.\n\n\n\nUsers are recommended to upgrade to version 6.4.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache jena fuseki",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "6.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache jena fuseki",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00347,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-150752",
+      "description": "A vulnerability in Apache Jena Fuseki allows\u00a0SERVICE operations to bypass restrictions on administration operations.\n\n\n\nThis issue affects Apache Jena Fuseki: through 6.3.0.\n\n\n\nUsers are recommended to upgrade to version 6.4.0, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache jena fuseki",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "6.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache jena fuseki",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00371,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-647"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152231",
+      "description": "Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nSome annotations placed on Groovy Implementations are processed directly by the application framework, outside the sandbox.\nA delegated administrator with adequate entitlements could therefore craft a Groovy implementation that causes the server to execute arbitrary commands with the privileges of the Syncope process, or to read server configuration values. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 9.6,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 9.6,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152665",
+      "description": "Cross-Site request forgery (CSRF) vulnerability in Apache Syncope.\n\n\n\nThe OIDCC4UI extension does not verify the OAuth/OIDC \"state\" parameter when processing an authentication callback. An attacker who obtains an authorization code for their own account can trick a victim with an active Syncope UI session into submitting that code, causing the victim's session to be associated with the attacker's identity or pre-populating self-registration with the attacker's attributes.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 7.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.3,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-352"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154815",
+      "description": "Incorrect Authorization vulnerability in Apache IoTDB MCP Server.\n\n\n\nThis issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0.\n\n\n\nUsers are recommended to upgrade to version 0.4.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache iotdb mcp server",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.3.0",
+              "lessThan": "0.4.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache iotdb mcp server",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00349,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
