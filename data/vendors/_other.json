@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T06:02:26+00:00",
+  "generated_at": "2026-12-24T13:42:27+00:00",
   "vendor": "_other",
-  "count": 1145,
+  "count": 1153,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -7147,7 +7147,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01722,
+      "probability_score": 0.0159,
       "kev": {
         "cveID": "CVE-2025-48700",
         "vendorProject": "Synacor",
@@ -17942,7 +17942,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98958,
+      "probability_score": 0.98866,
       "kev": {
         "cveID": "CVE-2022-36804",
         "vendorProject": "Atlassian",
@@ -23870,7 +23870,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00486,
+      "probability_score": 0.00522,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -24406,7 +24406,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00394,
+      "probability_score": 0.00422,
       "nvd": {
         "cvss_v3_score": 8.0,
         "cvss_v3_severity": "HIGH",
@@ -24813,7 +24813,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00579,
+      "probability_score": 0.00621,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -25267,7 +25267,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00466,
+      "probability_score": 0.00474,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -25306,7 +25306,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00483,
+      "probability_score": 0.00491,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -25555,7 +25555,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00238,
+      "probability_score": 0.00255,
       "nvd": {
         "cvss_v3_score": 8.4,
         "cvss_v3_severity": "HIGH",
@@ -31355,16 +31355,16 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00481,
+      "probability_score": 0.00543,
       "nvd": {
-        "cvss_v3_score": 7.5,
+        "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-89"
         ],
-        "cpe_count": 0,
+        "cpe_count": 5,
         "reference_count": 5
       }
     },
@@ -32266,6 +32266,126 @@
       }
     },
     {
+      "cve_id": "CVE-2026-140323",
+      "description": "CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nEntries are stored under a transformed key: references are serialized, strings with characters above 0xFF are encoded as UTF-8, and keys longer than max_key_length (248 for the File driver) are digested. expire() finds the entry by its transformed key but writes the new expiration time back under the original key, so the stored entry is unchanged. By default a failed write is only logged. The busy_lock option of get() has the same fault. The RawMemory driver is not affected, because it updates the stored object directly.\n\nAn application that revokes a cached session or permission with expire() continues to accept it until its original expiration time.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00527,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-672"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140324",
+      "description": "CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache.\n\nCHI::Driver::Memory is the in-process memory cache driver for the CHI caching interface.\n\nWhen max_size or is_size_aware is set, fetch() records a last-used time for every key looked up, whether or not the key is in the cache. The record holds the full key, does not count towards max_size, and is not deleted by clear(). The RawMemory driver inherits the same code.\n\nAn attacker who can choose the keys that an application looks up, such as session identifiers or URLs, can grow the memory of the process without limit.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00488,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140326",
+      "description": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nA key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key.\n\nWhere keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.63",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00444,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-176"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-144506",
       "description": "CPAN::InGit::Server versions from 0.007 before 0.011 for Perl allow unauthenticated clients to exhaust memory by browsing a highly compressed distribution archive.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nBrowsing a distribution on a mirror branch downloads its archive from the upstream and unpacks every member into memory, with no limit on expanded size, member size or member count. An archive that fails to unpack is not remembered, so each repeated request unpacks it again.",
       "cvss_score": 7.5,
@@ -33123,6 +33243,126 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149785",
+      "description": "Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend.\n\nMail::Make is a strict, fluent MIME email builder.\n\nsmtpsend takes the envelope recipients from every <...> in the To, Cc and Bcc headers, and the envelope sender from the first <...> in From, without parsing the addresses. A header such as \"Alice <attacker@example.com>\" <alice@example.org> names one mailbox, but smtpsend sends the message to both addresses.\n\nAn attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00416,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-436"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149786",
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt.\n\nMail::Make is a strict, fluent MIME email builder.\n\nThe S/MIME methods serialise the whole message, Bcc header included, before signing or encrypting it. smtpsend removes Bcc before sending, but for S/MIME output this changes only a parsed copy of the headers, and the original bytes are sent.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00416,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-212"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149788",
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added.\n\nMail::Make is a strict, fluent MIME email builder.\n\nFor a message with one part, as_entity uses the stored part as the top entity and adds every message header to it, Bcc included. A part added later, such as with attach, wraps the stored part in a new multipart entity, and smtpsend removes Bcc only from the new top entity.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00416,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-212"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -34132,6 +34372,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-151777",
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nThe bundled libtommath picks a reduction method for modular exponentiation from the form of the modulus. The method meant for a modulus just below a power of two is picked whenever at least half of the modulus digits are all ones, wherever they sit. When they are the low digits, each pass of that reduction removes about one bit, so a reduction takes about as many multiplications as the modulus has bits. Nothing checks the form of an imported modulus.\n\nAn attacker who can supply an RSA public key, even one with a 4096-bit modulus, can make each signature verification with it take seconds of CPU time.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.092_001",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0063,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
       "cve_id": "CVE-2026-151779",
       "description": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory.\n\nCache::FileCache implements the Cache::Cache interface with entries stored as files.\n\nget_keys() lists every file in the namespace directory tree and reads each one with a two-argument open(), so a file name ending in | runs as a shell command. purge() and size() call get_keys(), as does every set() on a Cache::SizeAwareFileCache with a max_size. By default the cache is kept in the system temporary directory, and every directory in it is created world-writable.\n\nAny local user who can create a file in the cache tree can run commands as the account that uses the cache.",
       "cvss_score": 7.8,
@@ -34610,6 +34890,46 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156512",
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificate key in Crypt::PK::RSA import_key.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nA key given as a hash of hex strings or a JWK has its modulus limited to 1024 bytes. A key imported from DER, PEM or an X.509 certificate has no limit on its modulus. It is accepted, and each later public key operation takes time that grows with the modulus size.\n\nAn attacker who can supply an RSA public key in one of these formats can make each signature verification with it take seconds of CPU time.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.092_001",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00386,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
@@ -44299,7 +44619,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0309,
+      "probability_score": 0.03069,
       "kev": {
         "cveID": "CVE-2024-10441",
         "vendorProject": "Synology",
@@ -51446,7 +51766,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.93594,
+      "probability_score": 0.94063,
       "kev": {
         "cveID": "CVE-2025-25181",
         "vendorProject": "Advantive",
@@ -52998,7 +53318,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.95473,
+      "probability_score": 0.95672,
       "kev": {
         "cveID": "CVE-2025-24016",
         "vendorProject": "Wazuh",
@@ -53572,7 +53892,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02485,
+      "probability_score": 0.02433,
       "kev": {
         "cveID": "CVE-2025-30154",
         "vendorProject": "reviewdog",
@@ -54101,7 +54421,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.62562,
+      "probability_score": 0.56775,
       "kev": {
         "cveID": "CVE-2026-0770",
         "vendorProject": "Langflow",
@@ -55206,7 +55526,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.90122,
+      "probability_score": 0.90023,
       "kev": {
         "cveID": "CVE-2026-24423",
         "vendorProject": "SmarterTools",
@@ -55318,7 +55638,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.96335,
+      "probability_score": 0.96405,
       "kev": {
         "cveID": "CVE-2025-54068",
         "vendorProject": "Laravel",
@@ -55480,7 +55800,18 @@
         "vendor:linuxserver"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00614,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2025-55177",
@@ -56207,7 +56538,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99922,
+      "probability_score": 0.99939,
       "kev": {
         "cveID": "CVE-2025-5777",
         "vendorProject": "Citrix",
@@ -61474,7 +61805,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.26413,
+      "probability_score": 0.74634,
       "kev": {
         "cveID": "CVE-2026-125615",
         "vendorProject": "Six Apart",
@@ -61494,8 +61825,8 @@
         "cwe_ids": [
           "CWE-78"
         ],
-        "cpe_count": 0,
-        "reference_count": 6
+        "cpe_count": 15,
+        "reference_count": 7
       }
     },
     {
@@ -61585,7 +61916,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00759,
+      "probability_score": 0.01172,
       "kev": {
         "cveID": "CVE-2026-144980",
         "vendorProject": "Six Apart",
@@ -61605,8 +61936,8 @@
         "cwe_ids": [
           "CWE-203"
         ],
-        "cpe_count": 0,
-        "reference_count": 3
+        "cpe_count": 12,
+        "reference_count": 4
       }
     },
     {
@@ -62342,7 +62673,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01687,
+      "probability_score": 0.11303,
       "kev": {
         "cveID": "CVE-2026-154269",
         "vendorProject": "Drupal",
@@ -63600,7 +63931,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00817,
+      "probability_score": 0.01404,
       "kev": {
         "cveID": "CVE-2026-156441",
         "vendorProject": "Quantum",
@@ -63620,8 +63951,8 @@
         "cwe_ids": [
           "CWE-306"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 1,
+        "reference_count": 3
       }
     },
     {
@@ -63651,7 +63982,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00457,
+      "probability_score": 0.00868,
       "kev": {
         "cveID": "CVE-2026-156442",
         "vendorProject": "Quantum",
@@ -63664,15 +63995,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": 7.7,
+        "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-89"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 1,
+        "reference_count": 3
       }
     },
     {
@@ -66380,7 +66711,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.06213,
+      "probability_score": 0.06123,
       "kev": {
         "cveID": "CVE-2026-3502",
         "vendorProject": "TrueConf",
@@ -68452,7 +68783,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02102,
+      "probability_score": 0.02183,
       "kev": {
         "cveID": "CVE-2026-48027",
         "vendorProject": "Nx",
