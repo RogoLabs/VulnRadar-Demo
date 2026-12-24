@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T00:15:08+00:00",
+  "generated_at": "2026-12-24T06:02:26+00:00",
   "vendor": "apache_software_foundation",
-  "count": 1797,
+  "count": 1823,
   "items": [
     {
       "cve_id": "CVE-2022-22719",
@@ -30233,6 +30233,145 @@
       }
     },
     {
+      "cve_id": "CVE-2026-107233",
+      "description": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem.\n\nThe CBOR attribute decoder (cborattr) used by mcumgr did not limit the nesting depth of skipped values, did not check that string arrays fit in the destination buffer, could leave decoded strings unterminated or uninitialized, and accepted negative values for unsigned attributes. In addition, the shell command execution handler used uninitialized arguments for requests without arguments, and the serial (UART) transport asserted on back-to-back request lines and could overflow a stack buffer when sending some responses. Specially crafted management requests could lead to memory corruption, stack exhaustion, disclosure of device memory through the echo, statistics, file system and image upload commands, or a device reset (denial of service). Some of these issues require shell command execution over the management protocol (SHELL_BRIDGE) or the serial transport (SMP_UART) to be enabled.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache mynewt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache mynewt",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.01301,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-121",
+          "CWE-125",
+          "CWE-457",
+          "CWE-617",
+          "CWE-674",
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 9
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107234",
+      "description": "Improper Input Validation vulnerability in Apache Mynewt OIC (CoAP) implementation.\n\nThe CoAP option parser did not validate extended option lengths against the remaining message length, the CoAP engine kept a pointer to a freed transaction after sending a non-confirmable message, and the OIC representation parser truncated array element counts, did not check array element types and sizes, ignored CBOR decoding errors and allocation failures, and did not validate the type of discovery response values. A specially crafted CoAP message sent by an unauthenticated network peer, or a response sent by a malicious OIC server, could make the device loop forever, free memory twice, or corrupt heap memory, leading to denial of service or memory corruption. This issue requires OIC support (net/oic) to be enabled; some of these issues require OIC server (OC_SERVER) or client (OC_CLIENT) support.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache mynewt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache mynewt",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00699,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-415",
+          "CWE-476",
+          "CWE-787",
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107235",
+      "description": "Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem.\n\nThe configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted configuration name in a mcumgr configuration read or write request, a shell command or stored configuration could overflow a stack buffer, leading to memory corruption or denial of service.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache mynewt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache mynewt",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00706,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-121"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
       "cve_id": "CVE-2026-107460",
       "description": "Server-Side Request Forgery (SSRF) protection in the UrlImageConverter component of Apache Fesod (Incubating) fesod-sheet 2.0.2-incubating can be bypassed through DNS rebinding. When an application accepts an attacker-controlled image URL for spreadsheet writing, the converter checks the hostname's resolved IP addresses and then opens a separate connection that can resolve the hostname again. An attacker who controls DNS responses for the URL hostname may cause the connection to reach a restricted address after validation. CVE-2026-49328 covers SSRF in releases before 2.0.2-incubating; this issue is a DNS rebinding bypass of the protection in 2.0.2-incubating. Apache Fesod (Incubating) 2.1.0-incubating addresses the reported default-fetch scenario by disabling remote URL image fetching by default and requiring an explicit exact-host allowlist when the feature is enabled. Users should upgrade to 2.1.0-incubating. Applications enabling remote URL image fetching should allowlist only hostnames whose DNS and HTTP services are trusted.",
       "cvss_score": 9.1,
@@ -30327,6 +30466,92 @@
         ],
         "cpe_count": 0,
         "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107749",
+      "description": "Reachable Assertion vulnerability in Apache NimBLE controller when synchronizing to periodic advertising.\n\nThe controller did not validate the channel map received in SyncInfo, either in an extended advertising PDU or in a Periodic Advertising Sync Transfer from a connected device, and stored the channel map received in a Channel Map Update Indication in periodic advertising data before validating it. It also left a chained PDU scheduled when the additional controller data of a periodic advertising PDU was invalid. A specially crafted PDU could trigger an assertion, resulting in a device reset (denial of service). If assertions are disabled, the controller may instead listen on an incorrect channel or corrupt its scheduler state. This issue requires periodic advertising support to be enabled and the device to be synchronizing or synchronized to a periodic advertising train, or accepting periodic advertising sync transfer.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00629,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-617"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-107760",
+      "description": "Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs.\n\nThe controller did not check that the extended header length of a received extended advertising PDU covers all header fields indicated as present. A specially crafted PDU sent by a nearby unauthenticated device could cause the controller to read beyond the received data. When active scanning is used, some of those bytes could be transmitted over the air in a scan request. This issue requires extended advertising support to be enabled and the device to be scanning.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00653,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
@@ -38737,6 +38962,405 @@
       }
     },
     {
+      "cve_id": "CVE-2026-125413",
+      "description": "Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn).\n\nThe TCP and UDP receive handlers copied chained packet buffers using the length of the first buffer for every element of the chain, reading beyond shorter buffers and exposing heap memory in data delivered to the application. The TCP receive handler also asserted when no buffers were available for received data. A remote network peer could cause disclosure of device memory or a device reset (denial of service). This issue requires the lwIP network stack to be used.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache mynewt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache mynewt",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00608,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125",
+          "CWE-617"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125416",
+      "description": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels.\n\nThe host did not validate channel identifiers received in an L2CAP Credit Based Reconfigure Request, did not check the channel when handling a Reconfigure Response, did not enforce credits on credit based channels, did not check that a buffer for the received SDU was available, and checked the length of SDU continuation frames incorrectly. A connected, unauthenticated peer could make the host overwrite the ATT MTU of a fixed channel and call a NULL callback, dereference a NULL pointer or receive data beyond the channel MTU, resulting in a device crash or buffer exhaustion (denial of service). This issue requires L2CAP connection oriented channels (BLE_L2CAP_COC_MAX_NUM) or enhanced credit based flow control (BLE_L2CAP_ENHANCED_COC, also enabled with EATT) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00699,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-130",
+          "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125417",
+      "description": "Improper Authentication vulnerability in Apache NimBLE host security manager.\n\nWhen initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not validate the identity address distributed by the peer. In addition, the host reported a received Pairing Failed PDU with the reserved reason 0 to the application as a successful encryption change. A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data, resulting in a bond flagged as authenticated (MITM protected) with keys known to the attacker, or, even using Just Works pairing, overwrite the stored bond of another, trusted device or replace the keys of a Secure Connections bond while the bond kept its security properties. A peer could also make the application treat a link as encrypted while it was not. Legacy pairing is enabled by default; overwriting bonds requires bonding to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00491,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287",
+          "CWE-303"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125420",
+      "description": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser.\n\nAn advertising data field with zero length caused an integer underflow of the field value length. A nearby unauthenticated advertiser could make host advertising data consumers read up to 255 bytes beyond the received data, exposing memory contents to the application. This issue requires the device to be scanning.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00492,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-125",
+          "CWE-191"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125421",
+      "description": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server.\n\nThe host leaked a buffer for every malformed ATT Multiple Handle Value Notification. A connected, unauthenticated peer could exhaust the shared buffer pool, stopping communication on all connections (denial of service). This issue requires support for Multiple Handle Value Notifications (BLE_ATT_SVR_NOTIFY_MULTI, enabled by default with BLE_VERSION 52 or newer).\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00609,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-401"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125422",
+      "description": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT).\n\nThe host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being established had no channel assigned. A connected peer disconnecting an EATT channel while such an event was pending, or not responding to the L2CAP Credit Based Connection Request, could cause a use after free and a double free of buffers, or a NULL pointer dereference when a GATT procedure or notification is sent, leading to memory corruption or a device crash (denial of service). This issue requires EATT (BLE_EATT_CHAN_NUM) to be enabled, which is disabled by default.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00652,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-415",
+          "CWE-416",
+          "CWE-476"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125425",
+      "description": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning.\n\nThe Total Length field of a received PB-ADV Transaction Start PDU was not validated against the receive buffer size, the received segment and the number of segments, a PB-ADV Transaction Continuation PDU with segment index 0 was accepted before Transaction Start was received, and buffers allocated for sending provisioning PDUs were never freed. A nearby unauthenticated device could make an unprovisioned device read beyond the PB-ADV receive buffer or write before it, use the provisioning acknowledgement as an oracle to disclose adjacent memory contents, or exhaust the shared buffer pool by repeatedly opening a provisioning link and sending malformed PDUs, resulting in memory corruption or denial of service. This issue requires Bluetooth Mesh provisioning to be enabled and the device to be unprovisioned.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00405,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-125",
+          "CWE-401",
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125427",
+      "description": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json).\n\nThe decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled data past a buffer on the stack, leading to memory corruption, code execution or denial of service. This issue affects applications that use the JSON decoder to process untrusted input.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache mynewt",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache mynewt",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0085,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-121"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-125428",
+      "description": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00665,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-125",
+          "CWE-787"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
       "cve_id": "CVE-2026-125651",
       "description": "Cleartext storage in encrypted parquet file vulnerability in Apache Arrow Rust (`parquet` crate), from version 55.0.0 through to 57.3.2, 58.4.1, 59.3.2 and 60.1.0.\n\n\n\nWhen writing an encrypted parquet file with a column with bloom filters, the header and bitsets of the bloom filter are written in plaintext in the final parquet.\n\n\n\nUsers are recommended to upgrade to versions 57.3.3, 58.4.2, 59.3.3 or 60.2.0 which fix the issue by raising an error when trying to write encrypted parquet files with bloom filters enabled, preventing such files from being written out.\n\n\n\nExisting encrypted parquet files written with bloom filters are still vulnerable, and it is recommended to rewrite those files with bloom filters disabled if possible.",
       "cvss_score": 9.1,
@@ -38991,6 +39615,56 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-127107",
+      "description": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nAn administrator with adequate entitlements can import arbitrary BPMN process definitions via the REST API and then start the process. When a BPMN process containing a malicious delegate expression is imported and started, the expression is executed directly on the server, with no sandbox.\n\nThis issue affects Apache Syncope: from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5, which fix this issue by rejecting BPMN definitions including invalid UEL expressions.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00564,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-653",
+          "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -42495,6 +43169,55 @@
       }
     },
     {
+      "cve_id": "CVE-2026-135104",
+      "description": "Improper neutralization of special elements used in a Cypher query vulnerability in Apache Syncope with Neo4j persistence.\n\n\n\nWhen a search value ends with a backslash, the character escapes the closing double quote in the generated Cypher query, resulting in an unterminated string literal. This vulnerability can lead to query corruption or potential Cypher injection in Neo4j-backed persistence layers.\n\nThis issue affects Apache Syncope: from 4.0.8 through 4.0.9, from 4.1.3 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.8",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.3",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00564,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-135119",
       "description": "Improper Restriction of Communication Channel to Intended Endpoints vulnerability in Apache OpenMeetings, Apache OpenMeetings Docker.\n\n\n\nThis issue affects Apache OpenMeetings: from 6.0.0 before 9.2.0; Apache OpenMeetings Docker: from 6.0.0 before 9.2.0.\n\n\n\nKnowledge of a valid stream UID is sufficient to access the media stream. Because UIDs are unguessable, this affects anyone with prior room access \u2014 a current participant, a user who left the room, or one who was kicked.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
       "cvss_score": 7.5,
@@ -42797,6 +43520,55 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135903",
+      "description": "Improper Privilege Management vulnerability in Apache Syncope.\n\n\n\nSelf-update endpoint allows any authenticated user to move their identity to an arbitrary Realm without administrative approval.\n\nThis issue affects Apache Syncope: from 4.0.7 through 4.0.9, from 4.1.2 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.7",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.2",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00417,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-269"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -43347,6 +44119,55 @@
           "CWE-647"
         ],
         "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-136896",
+      "description": "Improper preservation of permissions vulnerability in Apache Syncope.\n\n\n\nThe Apache Syncope JWT authentication system maintains inconsistent authorization states where role revocations do not propagate to existing tokens, allowing users to retain elevated privileges indefinitely through new login or token refresh operations.\nThis issue affects Apache Syncope: from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00524,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-281"
+        ],
+        "cpe_count": 0,
         "reference_count": 1
       }
     },
@@ -45615,6 +46436,61 @@
       }
     },
     {
+      "cve_id": "CVE-2026-141352",
+      "description": "Use of hard-coded cryptographic key vulnerability in Apache Syncope.\n\n\n\nAn administrator with adequate entitlements could retrieve propagation data containing encrypted passwords. Because the encryption used a publicly known, fixed key from one of third party dependencies, those passwords could be decrypted.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.\n\nAfter upgrading, administrators are strongly suggested to purge all existing propagation tasks.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00253,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-321"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-141357",
       "description": "With the Apache Airflow FAB auth manager and an Airflow 2 style plugin mounted at /pluginsv2, sessions opened at /pluginsv2 were signed-cookie sessions not stored in the session table. A password reset, logout or the session's maximum lifetime did not end them, so someone already holding such a cookie kept obtaining API tokens for the user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
       "cvss_score": 7.5,
@@ -45695,6 +46571,116 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-617"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-143863",
+      "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nIt was found that, when updating a client application, Syncope did not verify that the item being changed already belonged to a realm the user was allowed to manage.\nA delegated administrator could therefore move such an item from a realm they do not control into their own realm and then reconfigure it. This could allow unauthorized access to sensitive setting.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00404,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-143950",
+      "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nA delegated administrator whose authority is limited to one realm could assign users to groups, or set managers, belonging to another realm.\nThis could allow the administrator to gain or grant administrative control over users outside the realm they are allowed to manage.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00462,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -46221,7 +47207,18 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00432
+      "probability_score": 0.00432,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-148700",
@@ -47657,6 +48654,61 @@
       }
     },
     {
+      "cve_id": "CVE-2026-152139",
+      "description": "Improper verification of cryptographic signature vulnerability in Apache Syncope.\n\n\n\nApache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID or when its iat, nbf, or exp claims are missing or outside the permitted validity period. An attacker possessing a valid Microsoft Entra token issued for another application in the same tenant can authenticate to Syncope as the configured user, access or modify their own account resources, and exercise any delegated entitlements.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00366,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-152231",
       "description": "Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nSome annotations placed on Groovy Implementations are processed directly by the application framework, outside the sandbox.\nA delegated administrator with adequate entitlements could therefore craft a Groovy implementation that causes the server to execute arbitrary commands with the privileges of the Syncope process, or to read server configuration values. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
       "cvss_score": 9.6,
@@ -47706,6 +48758,61 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-152296",
+      "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nA delegated administrator with adequate entitlements for a given Realm could create, modify, read or delete a delegation involving a User outside that Realm. By delegating a higher-privileged user's authorities to an account under their control, a lower-privileged administrator could gain permissions they were never meant to have.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00614,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -47808,6 +48915,125 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-154895",
+      "description": "Authorization bypass through User-Controlled key vulnerability in Apache Syncope.\n\n\n\nA delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an ExternalResource to a foreign-realm connector, bypassing Realm-based delegated administration restrictions.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0mod through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache syncope",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "3.0.0-M0",
+              "lessThanOrEqual": "3.0.16",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0-M0",
+              "lessThanOrEqual": "4.0.9",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0-M0mod",
+              "lessThanOrEqual": "4.1.4",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache syncope",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0057,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156462",
+      "description": "Missing Authentication for Critical Function vulnerability in Apache APISIX Ingress Controller.\n\n\n\nAny workload that can reach the webhook over the cluster network can use this to run arbitrary code in the APISIX gateway and obtain Secrets from any namespace, without Kubernetes permissions or the Admin API key.\n\n\n\nOnly deployments with the admission webhook enabled, which is the Helm chart default, are affected. The gateway must be APISIX 3.15.0 or later in standalone mode, or 3.17.0 or later with etcd.\n\nThis issue affects Apache APISIX Ingress Controller: from 2.1.0 through 2.2.0.\n\n\n\nUsers are recommended to upgrade to version 2.3.0, which fixes the issue.\u00a0Users who cannot upgrade immediately should disable the webhook or restrict network access to it with a NetworkPolicy.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache apisix ingress controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.1.0",
+              "lessThanOrEqual": "2.2.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache apisix ingress controller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00314
+    },
+    {
+      "cve_id": "CVE-2026-156463",
+      "description": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability in Apache APISIX Ingress Controller.\n\n\n\nA user who can create Ingress or route resources in a watched namespace can obtain the gateway's secrets, including the Admin API key, leading to full control of the gateway.\n\n\n\nThis issue affects Apache APISIX Ingress Controller: from 2.0.0 through 2.2.0, when used with Apache APISIX 3.17.0 through 3.21.0.\n\n\n\nUsers are recommended to upgrade to version 2.3.0, which fixes the issue.",
+      "cvss_score": 8.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache apisix ingress controller",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.0.0",
+              "lessThanOrEqual": "2.2.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache apisix ingress controller",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00412
     },
     {
       "cve_id": "CVE-2026-22022",
