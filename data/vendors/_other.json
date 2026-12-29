@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T18:54:54+00:00",
+  "generated_at": "2026-12-29T02:24:11+00:00",
   "vendor": "_other",
-  "count": 1153,
+  "count": 1156,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -41852,6 +41852,55 @@
       }
     },
     {
+      "cve_id": "CVE-2026-152654",
+      "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "sonicwall",
+          "product": "sma1000",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.4.3-03670 (platform-hotfix) and older versions"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.01991,
+      "kev": {
+        "cveID": "CVE-2026-152654",
+        "vendorProject": "SonicWall",
+        "product": "SMA1000 Appliances",
+        "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-288"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-15409",
       "description": "A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place interface. A remote unauthenticated attacker could potentially cause the appliance to make requests to unintended location.",
       "cvss_score": 10.0,
@@ -61830,6 +61879,117 @@
       }
     },
     {
+      "cve_id": "CVE-2026-139968",
+      "description": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type advanced",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium advanced edition",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.02231,
+      "kev": {
+        "cveID": "CVE-2026-139968",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-144980",
       "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
       "cvss_score": 7.5,
@@ -63902,6 +64062,58 @@
         ],
         "cpe_count": 0,
         "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155261",
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "rocket software",
+          "product": "rocket terminal emulator web edition (rte web)",
+          "versions": [
+            {
+              "version": "10.0.0",
+              "status": "affected",
+              "lessThan": "*",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00584,
+      "kev": {
+        "cveID": "CVE-2026-155261",
+        "vendorProject": "Rocket Software",
+        "product": "Rocket Terminal Emulator",
+        "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306",
+          "CWE-441"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
