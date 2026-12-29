@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-29T10:45:57+00:00`
+Generated: `2026-12-29T18:47:00+00:00`
 
 ## Executive Summary
 
@@ -27,6 +27,7 @@ Top critical items:
 | [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | 0.998 | 9.8 | 2026-12-12 | Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute … |
 | [CVE-2025-20281](https://www.cve.org/CVERecord?id=CVE-2025-20281) | 0.978 | 10.0 | 2025-08-18 | A vulnerability in a specific API of Cisco ISE and Cisco ISE-PIC could allow an unauthenticated, remote attacker to exe… |
 | [CVE-2025-24813](https://www.cve.org/CVERecord?id=CVE-2025-24813) | 0.998 | 9.8 | 2025-04-22 | Path Equivalence: 'file.Name' (Internal Dot) leading to Remote Code Execution and/or Information disclosure and/or mali… |
+| [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | 0.995 | 9.8 | 2026-11-21 | ** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remo… |
 | [CVE-2024-38856](https://www.cve.org/CVERecord?id=CVE-2024-38856) | 0.995 | 9.8 | 2024-09-17 | Incorrect Authorization vulnerability in Apache OFBiz.  This issue affects Apache OFBiz: through 18.12.14.  Users are r… |
 | [CVE-2026-50522](https://www.cve.org/CVERecord?id=CVE-2026-50522) | 0.994 | 9.8 | 2026-07-25 | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a… |
 | [CVE-2024-27348](https://www.cve.org/CVERecord?id=CVE-2024-27348) | 0.992 | 9.8 | 2024-10-09 | RCE-Remote Command Execution vulnerability in Apache HugeGraph-Server.This issue affects Apache HugeGraph-Server: from … |
@@ -34,13 +35,12 @@ Top critical items:
 | [CVE-2026-1340](https://www.cve.org/CVERecord?id=CVE-2026-1340) | 0.991 | 9.8 | 2026-04-11 | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2026-1281](https://www.cve.org/CVERecord?id=CVE-2026-1281) | 0.987 | 9.8 | 2026-02-01 | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2023-23397](https://www.cve.org/CVERecord?id=CVE-2023-23397) | 0.985 | 9.8 | 2023-04-04 | Microsoft Outlook Elevation of Privilege Vulnerability |
-| [CVE-2024-29824](https://www.cve.org/CVERecord?id=CVE-2024-29824) | 0.999 | 9.6 | 2024-10-23 | An unspecified SQL Injection vulnerability in Core server of Ivanti EPM 2022 SU5 and prior allows an unauthenticated at… |
 
 ## Summary
 
-- Total items: **27986**
+- Total items: **27988**
 - Watchlist hits: **27436**
-- CISA KEVs: **950**
+- CISA KEVs: **952**
 - Exploit Intel (PoC): **1056**
 - Exploit Intel + Watchlist (CRITICAL): **506**
 
@@ -65,6 +65,7 @@ Top critical items:
 | [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-12 | 0.998 | 9.8 | ✅ | Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. |
 | [CVE-2025-20281](https://www.cve.org/CVERecord?id=CVE-2025-20281) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-08-18 | 0.978 | 10.0 | ✅ | A vulnerability in a specific API of Cisco ISE and Cisco ISE-PIC could allow an unauthenticated, remote attacker to execute arbitrary code on the underlying op… |
 | [CVE-2025-24813](https://www.cve.org/CVERecord?id=CVE-2025-24813) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-04-22 | 0.998 | 9.8 | ✅ | Path Equivalence: 'file.Name' (Internal Dot) leading to Remote Code Execution and/or Information disclosure and/or malicious content added to uploaded files vi… |
+| [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-11-21 | 0.995 | 9.8 | ✅ | ** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fau… |
 | [CVE-2024-38856](https://www.cve.org/CVERecord?id=CVE-2024-38856) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-09-17 | 0.995 | 9.8 | ✅ | Incorrect Authorization vulnerability in Apache OFBiz.  This issue affects Apache OFBiz: through 18.12.14.  Users are recommended to upgrade to version 18.12.1… |
 | [CVE-2026-50522](https://www.cve.org/CVERecord?id=CVE-2026-50522) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-25 | 0.994 | 9.8 | ✅ | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. |
 | [CVE-2024-27348](https://www.cve.org/CVERecord?id=CVE-2024-27348) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-10-09 | 0.992 | 9.8 | ✅ | RCE-Remote Command Execution vulnerability in Apache HugeGraph-Server.This issue affects Apache HugeGraph-Server: from 1.0.0 before 1.3.0 in Java8 & Java11  Us… |
@@ -113,10 +114,10 @@ Top critical items:
 | [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-18 | 0.831 | 9.8 | ✅ | VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the … |
 | [CVE-2026-24858](https://www.cve.org/CVERecord?id=CVE-2026-24858) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-01-30 | 0.871 | 9.4 | ✅ | An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] vulnerability in Fortinet FortiAnalyzer 7.6.0 through 7.6.5, FortiAnalyzer … |
 | [CVE-2022-33891](https://www.cve.org/CVERecord?id=CVE-2022-33891) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-03-28 | 0.929 | 8.8 | ✅ | The Apache Spark UI offers the possibility to enable ACLs via the configuration option spark.acls.enable. With an authentication filter, this checks whether a … |
-| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-13 | 0.999 | 8.1 | ✅ | Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. |
 | [CVE-2024-21412](https://www.cve.org/CVERecord?id=CVE-2024-21412) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-03-05 | 0.994 | 8.1 | ✅ | Internet Shortcut Files Security Feature Bypass Vulnerability |
 | [CVE-2024-20353](https://www.cve.org/CVERecord?id=CVE-2024-20353) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-05-01 | 0.942 | 8.6 | ✅ | A vulnerability in the management and VPN web servers for Cisco Adaptive Security Appliance (ASA) Software and Cisco Firepower Threat Defense (FTD) Software co… |
 | [CVE-2022-41082](https://www.cve.org/CVERecord?id=CVE-2022-41082) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-10-21 | 1.000 | 8.0 | ✅ | Microsoft Exchange Server Remote Code Execution Vulnerability |
+| [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-13 | 0.986 | 8.1 | ✅ | Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. |
 | [CVE-2026-104935](https://www.cve.org/CVERecord?id=CVE-2026-104935) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-10-16 | 0.931 | 8.6 | ✅ | Authentication bypass by spoofing in ICS before version 25.1.3.0 allows a remote unauthenticated attacker to execute arbitrary commands. This does not impact I… |
 | [CVE-2026-20963](https://www.cve.org/CVERecord?id=CVE-2026-20963) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-03-21 | 0.810 | 9.8 | ✅ | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. |
 | [CVE-2023-27997](https://www.cve.org/CVERecord?id=CVE-2023-27997) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2023-07-04 | 0.868 | 9.2 | ✅ | A heap-based buffer overflow vulnerability [CWE-122] in FortiOS version 7.2.4 and below, version 7.0.11 and below, version 6.4.12 and below, version 6.0.16 and… |
@@ -139,7 +140,6 @@ Top critical items:
 | [CVE-2025-33053](https://www.cve.org/CVERecord?id=CVE-2025-33053) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-07-01 | 0.845 | 8.8 | ✅ | External control of file name or path in Internet Shortcut Files allows an unauthorized attacker to execute code over a network. |
 | [CVE-2025-33073](https://www.cve.org/CVERecord?id=CVE-2025-33073) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-11-10 | 0.839 | 8.8 | ✅ | Improper access control in Windows SMB allows an authorized attacker to elevate privileges over a network. |
 | [CVE-2022-26923](https://www.cve.org/CVERecord?id=CVE-2022-26923) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2022-09-08 | 0.835 | 8.8 | ✅ | Active Directory Domain Services Elevation of Privilege Vulnerability |
-| [CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-11-21 | 0.719 | 9.8 | ✅ | ** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fau… |
 | [CVE-2026-25089](https://www.cve.org/CVERecord?id=CVE-2026-25089) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-19 | 0.767 | 9.1 | ✅ | A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiSandbox 5.0.0 through 5.0.5, FortiS… |
 | [CVE-2026-45659](https://www.cve.org/CVERecord?id=CVE-2026-45659) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-07-04 | 0.789 | 8.8 | ✅ | Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network. |
 | [CVE-2024-21410](https://www.cve.org/CVERecord?id=CVE-2024-21410) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-03-07 | 0.682 | 9.8 | ✅ | Microsoft Exchange Server Elevation of Privilege Vulnerability |
@@ -303,4 +303,4 @@ Top critical items:
 | Dec 24 | [CVE-2026-132335](https://www.cve.org/CVERecord?id=CVE-2026-132335) | 🆕 New |
 | Dec 24 | [CVE-2026-132337](https://www.cve.org/CVERecord?id=CVE-2026-132337) | 🆕 New |
 | Dec 24 | [CVE-2026-132342](https://www.cve.org/CVERecord?id=CVE-2026-132342) | 🆕 New |
-| ... | | _and 101 more_ |
+| ... | | _and 66 more_ |
