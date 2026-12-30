@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-29T18:47:00+00:00`
+Generated: `2026-12-30T00:23:10+00:00`
 
 ## Executive Summary
 
@@ -41,7 +41,7 @@ Top critical items:
 - Total items: **27988**
 - Watchlist hits: **27436**
 - CISA KEVs: **952**
-- Exploit Intel (PoC): **1056**
+- Exploit Intel (PoC): **1058**
 - Exploit Intel + Watchlist (CRITICAL): **506**
 
 ## Top Findings (max 200)
@@ -256,6 +256,8 @@ Top critical items:
 | Dec 29 | [CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654) | 🔴 In CISA KEV |
 | Dec 29 | [CVE-2026-139968](https://www.cve.org/CVERecord?id=CVE-2026-139968) | 🔴 In CISA KEV |
 | Dec 29 | [CVE-2026-155261](https://www.cve.org/CVERecord?id=CVE-2026-155261) | 🔴 In CISA KEV |
+| Dec 29 | [CVE-2026-161211](https://www.cve.org/CVERecord?id=CVE-2026-161211) | 🔴 In CISA KEV |
+| Dec 29 | [CVE-2026-52728](https://www.cve.org/CVERecord?id=CVE-2026-52728) | 🔴 In CISA KEV |
 | Dec 28 | [CVE-2026-113878](https://www.cve.org/CVERecord?id=CVE-2026-113878) | 🆕 New |
 | Dec 28 | [CVE-2026-133125](https://www.cve.org/CVERecord?id=CVE-2026-133125) | 🆕 New |
 | Dec 28 | [CVE-2026-145781](https://www.cve.org/CVERecord?id=CVE-2026-145781) | 🆕 New |
@@ -301,6 +303,4 @@ Top critical items:
 | Dec 24 | [CVE-2026-132325](https://www.cve.org/CVERecord?id=CVE-2026-132325) | 🆕 New |
 | Dec 24 | [CVE-2026-132331](https://www.cve.org/CVERecord?id=CVE-2026-132331) | 🆕 New |
 | Dec 24 | [CVE-2026-132335](https://www.cve.org/CVERecord?id=CVE-2026-132335) | 🆕 New |
-| Dec 24 | [CVE-2026-132337](https://www.cve.org/CVERecord?id=CVE-2026-132337) | 🆕 New |
-| Dec 24 | [CVE-2026-132342](https://www.cve.org/CVERecord?id=CVE-2026-132342) | 🆕 New |
-| ... | | _and 66 more_ |
+| ... | | _and 67 more_ |
