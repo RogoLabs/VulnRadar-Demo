@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:23:07+00:00",
+  "generated_at": "2026-12-30T07:55:31+00:00",
   "vendor": "_other",
   "count": 1158,
   "items": [
@@ -31025,7 +31025,7 @@
     },
     {
       "cve_id": "CVE-2026-129891",
-      "description": "IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl let an on-path attacker choose the installed public suffix list because update_self_from_url fetches it over cleartext HTTP with no integrity check.\n\nCalled with no argument, as the module's documentation shows, the updater fetches the list from the `http://` address in the URL constant and checks only that the request succeeded, with no signature or digest over the response. The lines that come back are written into the module's own source file as the built-in list.\n\nAn attacker on the network path when the updater runs chooses the suffix boundary the module reports to every caller on the host, and that answer persists in the installed module until it is reinstalled. Dropping one rule makes the hostname check in IO::Socket::SSL accept a wildcard certificate that spans the whole public suffix that rule named.",
+      "description": "IO::Socket::SSL::PublicSuffix versions before 2.100 for Perl let an on-path attacker choose the installed public suffix list because update_self_from_url fetches it over cleartext HTTP with no integrity check.\n\nCalled with no argument, as the module's documentation shows, the updater fetches the list from the `http://` address in the URL constant and checks only that the request succeeded, with no signature or digest over the response. The lines that come back are written into the module's own source file as the built-in list.\n\nAn attacker on the network path when the updater runs chooses the suffix boundary the module reports to every caller on the host, and that answer persists in the installed module until it is reinstalled. Dropping one rule makes the hostname check in IO::Socket::SSL accept a wildcard certificate that spans the whole public suffix that rule named.",
       "cvss_score": 7.5,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -31035,7 +31035,7 @@
           "product": "",
           "versions": [
             {
-              "lessThanOrEqual": "2.099",
+              "lessThan": "2.100",
               "status": "affected",
               "version": "0",
               "versionType": "custom"
@@ -31065,7 +31065,7 @@
     },
     {
       "cve_id": "CVE-2026-129892",
-      "description": "IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl allow code injection via a fetched list line that closes the built-in data heredoc when update_self_from_url rewrites the module's source.\n\nThe rewrite copies the module's source down to the built-in list's heredoc and appends each fetched line below it. Nothing checks that a line looks like a domain. A line that is not a comment loses only what follows a `//` and its trailing whitespace, so a line reading END_BUILTIN_DATA is appended as it stands and ends the data block in the rewritten file. Every fetched line after it is Perl.\n\nArbitrary Perl runs in every process that loads IO::Socket::SSL, which loads this module unconditionally, until the file is reinstalled. The attacker must control the fetched list, through the cleartext default URL or a caller-supplied one, and the updater must run with write access to the installed module.",
+      "description": "IO::Socket::SSL::PublicSuffix versions before 2.100 for Perl allow code injection via a fetched list line that closes the built-in data heredoc when update_self_from_url rewrites the module's source.\n\nThe rewrite copies the module's source down to the built-in list's heredoc and appends each fetched line below it. Nothing checks that a line looks like a domain. A line that is not a comment loses only what follows a `//` and its trailing whitespace, so a line reading END_BUILTIN_DATA is appended as it stands and ends the data block in the rewritten file. Every fetched line after it is Perl.\n\nArbitrary Perl runs in every process that loads IO::Socket::SSL, which loads this module unconditionally, until the file is reinstalled. The attacker must control the fetched list, through the cleartext default URL or a caller-supplied one, and the updater must run with write access to the installed module.",
       "cvss_score": 9.8,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -31075,7 +31075,7 @@
           "product": "",
           "versions": [
             {
-              "lessThanOrEqual": "2.099",
+              "lessThan": "2.100",
               "status": "affected",
               "version": "0",
               "versionType": "custom"
@@ -34568,7 +34568,7 @@
           "CWE-416"
         ],
         "cpe_count": 0,
-        "reference_count": 4
+        "reference_count": 5
       }
     },
     {
@@ -34608,7 +34608,7 @@
           "CWE-22"
         ],
         "cpe_count": 0,
-        "reference_count": 4
+        "reference_count": 5
       }
     },
     {
@@ -34648,7 +34648,7 @@
           "CWE-1336"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -34689,7 +34689,7 @@
           "CWE-281"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -34729,7 +34729,7 @@
           "CWE-470"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -34769,7 +34769,7 @@
           "CWE-470"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -34809,7 +34809,7 @@
           "CWE-94"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -34849,7 +34849,7 @@
           "CWE-749"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -34889,7 +34889,7 @@
           "CWE-124"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -41896,8 +41896,8 @@
         "cwe_ids": [
           "CWE-288"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 5,
+        "reference_count": 2
       }
     },
     {
@@ -51630,7 +51630,7 @@
     {
       "cve_id": "CVE-2025-23209",
       "description": "Craft is a flexible, user-friendly CMS for creating custom digital experiences on the web and beyond. This is an remote code execution (RCE) vulnerability that affects Craft 4 and 5 installs where your security key has already been compromised. Anyone running an unpatched version of Craft with a compromised security key is affected. This vulnerability has been patched in Craft 5.5.8 and 4.13.8. Users who cannot update to a patched version, should rotate their security keys and ensure their privacy to help migitgate the issue.",
-      "cvss_score": 8.1,
+      "cvss_score": 8.0,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
       "affected": [
@@ -51639,7 +51639,7 @@
           "product": "cms",
           "versions": [
             {
-              "version": ">= 5.0.0-RC1, < 5.5.5",
+              "version": ">= 5.0.0-RC1, < 5.5.8",
               "status": "affected"
             },
             {
@@ -61985,8 +61985,8 @@
         "cwe_ids": [
           "CWE-94"
         ],
-        "cpe_count": 0,
-        "reference_count": 3
+        "cpe_count": 12,
+        "reference_count": 4
       }
     },
     {
@@ -64066,7 +64066,7 @@
     },
     {
       "cve_id": "CVE-2026-155261",
-      "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
       "cvss_score": 7.2,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
@@ -64076,10 +64076,30 @@
           "product": "rocket terminal emulator web edition (rte web)",
           "versions": [
             {
-              "version": "10.0.0",
+              "version": "10",
               "status": "affected",
-              "lessThan": "*",
+              "lessThan": "10.3.1.5",
               "versionType": "custom"
+            },
+            {
+              "version": "10.3.1.5",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "rocket software",
+          "product": "rocket web deployment manager (wdm)",
+          "versions": [
+            {
+              "version": "10",
+              "status": "affected",
+              "lessThan": "10.3.1.5",
+              "versionType": "custom"
+            },
+            {
+              "version": "10.3.1.5",
+              "status": "unaffected"
             }
           ]
         }
@@ -64112,8 +64132,8 @@
           "CWE-306",
           "CWE-441"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 1,
+        "reference_count": 3
       }
     },
     {
@@ -64274,6 +64294,18 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2027-01-01",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73",
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
       }
     },
     {
