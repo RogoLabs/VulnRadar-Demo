@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T07:55:31+00:00",
+  "generated_at": "2026-12-30T16:08:16+00:00",
   "vendor": "apache_software_foundation",
-  "count": 1827,
+  "count": 1882,
   "items": [
     {
       "cve_id": "CVE-2022-22719",
@@ -760,7 +760,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.08869,
+      "probability_score": 0.09222,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1010,7 +1010,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.84777,
+      "probability_score": 0.85579,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1503,7 +1503,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.02139,
+      "probability_score": 0.02172,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1989,7 +1989,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.02542,
+      "probability_score": 0.02582,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -2641,7 +2641,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.02194,
+      "probability_score": 0.02229,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -2682,7 +2682,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.02543,
+      "probability_score": 0.02583,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -2723,7 +2723,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.02542,
+      "probability_score": 0.02582,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -3886,7 +3886,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.02791,
+      "probability_score": 0.02858,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -3929,7 +3929,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.01553,
+      "probability_score": 0.01591,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -5458,7 +5458,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.99931,
+      "probability_score": 0.99935,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -6661,7 +6661,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.01485,
+      "probability_score": 0.01496,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -12765,7 +12765,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.03231,
+      "probability_score": 0.02926,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -13193,7 +13193,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.01418,
+      "probability_score": 0.02032,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -18552,7 +18552,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.08322,
+      "probability_score": 0.08255,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -20659,7 +20659,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00536,
+      "probability_score": 0.00583,
       "nvd": {
         "cvss_v3_score": 5.4,
         "cvss_v3_severity": "MEDIUM",
@@ -21947,7 +21947,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00832,
+      "probability_score": 0.00849,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -31609,6 +31609,62 @@
       }
     },
     {
+      "cve_id": "CVE-2026-110722",
+      "description": "When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authentication, the broker inadvertently removes the subscriber's persistent subscription state, forcing the subscriber to re-subscribe when it reconnects.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.24.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.24.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00827,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-110985",
       "description": "A Kafka broker using SASL/OAUTHBEARER with the default validator\u00a0(sasl.oauthbearer.jwt.validator.class=DefaultJwtValidator) selects its implementation from\u00a0configuration. When sasl.oauthbearer.jwks.endpoint.url is set, the validator verifies the\u00a0JWT signature. When that URL is unset (the default) and no verification key resolver is\u00a0supplied, DefaultJwtValidator silently falls back to ClientJwtValidator, which does not\u00a0verify the JWT signature, algorithm, or issuer - and the broker starts with no warning or\u00a0error. This is the residual of CVE-2026-33557, whose fix restored signature verification\u00a0only on the path where the JWKS endpoint URL is set.\n\n\nImpact:\n\nA broker in this state accepts any structurally valid JWT, including \"alg\":\"none\" tokens. An\u00a0unauthenticated remote attacker who can reach the listener can forge a token asserting any\u00a0principal - including configured superusers - and gain full access to the cluster. Only\u00a0brokers that enable SASL/OAUTHBEARER validation without a JWKS endpoint URL (and without a\u00a0custom verification key resolver) are affected; brokers that set the URL verify signatures\u00a0and are not affected. Unlike CVE-2026-110952 (issuer/audience not enforced by default), here\u00a0no signature is verified at all.\n\n\nMitigation (all affected versions, no upgrade required):\n\nSet sasl.oauthbearer.jwks.endpoint.url for every listener/mechanism that uses\u00a0OAuthBearerValidatorCallbackHandler, or configure a signature-verifying\u00a0sasl.oauthbearer.jwt.validator.class.\n\nResolution:\n\nFrom Apache Kafka 4.2.2, 4.3.1, and 4.4.0: a broker that would fall back to the\u00a0non-verifying ClientJwtValidator fails to start with a ConfigException instead of running\u00a0without signature verification (secure by default).",
       "cvss_score": 9.1,
@@ -33397,6 +33453,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-111599",
+      "description": "A low-privilege, authenticated client can escalate their privileges by using the Core protocol to\u00a0capture cluster administrative credentials during the initial cluster connection handshake.\n\nThis issue affects Apache Artemis: from 2.54.0 through 2.57.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.54.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00559,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-111792",
       "description": "Uncontrolled Recursion vulnerability in Apache XML Graphics Batik.\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
       "cvss_score": 8.2,
@@ -34566,6 +34665,92 @@
       }
     },
     {
+      "cve_id": "CVE-2026-113376",
+      "description": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: from 2.0.1 through 2.0.3.\n\n\n\nWhen AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache answer",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.0.1",
+              "lessThanOrEqual": "2.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache answer",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00621,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1230"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-113462",
+      "description": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nInsufficient visibility checks during notification delivery could allow users who previously followed a question to receive notifications disclosing its metadata after they are no longer authorized to access it.\n\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache answer",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "2.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache answer",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00621,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1230"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-113467",
       "description": "Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a remote attacker to read the data of every tenant through GORM for Hibernate and, where the application binds request data to a multi-tenant domain object, to create records in other tenants or move records there via a request that the application's TenantResolver resolves to the name of the default connection source, \"DEFAULT\" in Grails 7 and \"default\" in Grails 8, which GORM treated as running without a tenant, for example a request for the host DEFAULT.example.com (default.example.com in Grails 8) or for a host name without a dot with SubDomainTenantResolver. In 8.0.0-M6 through 8.0.0, with a numeric tenant id, GORM for MongoDB, GORM for Neo4j and the in-memory datastore read and wrote the tenant 0 instead.\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.\n\nEarlier GORM releases distributed separately from Apache Grails, from GORM 6.0.0 (Grails 3.2.0) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.",
       "cvss_score": 7.5,
@@ -35425,6 +35610,62 @@
       }
     },
     {
+      "cve_id": "CVE-2026-115500",
+      "description": "Improper restriction of XML external entity reference in XPATH selectors allows SSRF and local file disclosure.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.28.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.28.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00556,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-611"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-115644",
       "description": "Apache Kafka Connect contains an authentication bypass vulnerability affecting the admin REST API when admin.listeners is configured with a separate listener from the main listeners property.\n\nWhen operators isolate the admin REST API by explicitly configuring the \"admin.listeners\" property, REST extensions specified via rest.extension.classes (such as BasicAuthSecurityRestExtension) are not registered or applied to the admin resource configuration.\n\nWhile the primary REST API listener (configured via listeners) enforces configured authentication and authorization filters, endpoints mounted under the separate admin listener (/admin/loggers) fail to inherit or instantiate these extension filters. As a result, the admin logger endpoint accepts unauthenticated read and write requests even when security extensions are active on the main listener.\n\nImpact:\n\nAn unauthenticated attacker with network access to the admin listener can:\n\n  1. Read the complete set of logger names and levels, disclosing loaded class names and which security extensions are in use.\n  2. Write logger levels, including with scope=cluster which propagates the change to all workers in the Connect cluster. This can be used to suppress\n     logging (setting root to OFF) or generate excessive log output (setting root to TRACE), potentially impacting availability and observability.\n\nMitigation:\n\n  Users who cannot upgrade immediately can remove the admin.listeners configuration (or leave it unset). When unset, admin resources share the regular listener and inherit its security extensions.\n\nResolution:\n\n\nFrom Apache Kafka 4.2.2, 4.3.2, and 4.4.0, we make sure the\u00a0REST extensions specified via \"rest.extension.classes\" will also apply to\u00a0\"admin.listeners\".",
       "cvss_score": 8.8,
@@ -36001,7 +36242,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00978,
+      "probability_score": 0.01005,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -36568,6 +36809,62 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-118033",
+      "description": "An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.1.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.21.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00887,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -37344,6 +37641,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-119463",
+      "description": "Use of GET request method with sensitive query strings vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAuthentication callbacks exposed long-lived session tokens in redirect URL query strings, allowing disclosure through URL logging, browser history, or client-side URL collection.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache answer",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "2.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache answer",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00694,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-598"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-119464",
       "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML attribute.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
       "cvss_score": 7.5,
@@ -37470,6 +37810,62 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-119815",
+      "description": "An authenticated user with no management permissions can create and invoke a javax.management.loading.MLet MBean via a direct JMX connection (not enabled by default) to load attacker-controlled classes into the broker JVM, bypassing management RBAC.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.0.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.4.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00635,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-846"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -38068,6 +38464,62 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120751",
+      "description": "A race between an authorization check and a concurrent security-settings change can leave a revoked permission cached as granted until the cache entry expires.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.16.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.16.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00366,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-367"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -39471,6 +39923,62 @@
       }
     },
     {
+      "cve_id": "CVE-2026-126038",
+      "description": "An unauthenticated client that sends only the beginning of an HTTP request can hold the connection open indefinitely, because no timeout governs the HTTP decoding and aggregation that follow.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.4.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00775,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-126628",
       "description": "Missing Authentication for Critical Function vulnerability in Apache Unomi.\n\n\n\nThis issue affects Apache Unomi: from 2.0.0 before 3.1.0, from 4.0.0-rc1 before 4.0.0. Only deployments with GraphQL enabled are affected; GraphQL is disabled by default.\n\n\n\nUsers are recommended to upgrade to version 3.1.0 or 4.0.0, which fix this issue.",
       "cvss_score": 9.3,
@@ -39711,6 +40219,92 @@
         "cwe_ids": [
           "CWE-653",
           "CWE-917"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-128823",
+      "description": "Missing synchronization vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user can trigger a service termination by racing notification configuration updates with notification delivery that concurrently accesses an unsynchronized shared map.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache answer",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "2.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache answer",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00379,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-820"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-128840",
+      "description": "Server-Side request forgery (SSRF) vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user could configure an official notification integration to send a server-side request to an unintended destination.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache answer",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "2.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache answer",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00491,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -41287,7 +41881,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00857,
+      "probability_score": 0.00881,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -43420,6 +44014,54 @@
       }
     },
     {
+      "cve_id": "CVE-2026-135274",
+      "description": "An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the\u00a0viewer\u00a0(and\u00a0ssh) role to execute arbitrary operating system commands as the Karaf process user, write arbitrary files, and escalate privileges to \"admin\" (for example by modifying\u00a0etc/users.properties).\n\n\nThis is an incomplete fix for CVE-2018-11786.\u00a0SecuredSessionFactoryImpl\u00a0checks the shell:.invoke\u00a0(reflection) and\u00a0shell:.redirect\u00a0(IO redirection) ACL rules, but those entries were omitted from the shipped\u00a0etc/org.apache.karaf.command.acl.shell.cfg\u00a0configuration and child instance templates. Because Karaf command ACLs fail open on\u00a0Specificity.NO_MATCH\u00a0by default, any authenticated console user could use Gogo reflection and redirection. Additionally,\u00a0shell:addCommand,\u00a0shell:removeCommand, and\u00a0shell:alias -p/--persist\u00a0lacked ACL restrictions in the shipped shell ACL.\n\nMitigationUpgrade to Apache Karaf 4.4.14 or 4.5.1.\n\n\n\n\nAs a workaround on existing deployments, add the following entries to etc/org.apache.karaf.command.acl.shell.cfg (and any child instances):\n\n\n\n\n    \n\n\u00a0 addCommand = admin\n\u00a0\u00a0\n\n\u00a0 removeCommand = admin\n\u00a0\u00a0\n\n\u00a0 alias[/.*(-p|--persist).*/] = admin\n\u00a0\u00a0\n\n\u00a0 alias = viewer\n\u00a0\u00a0\n\n\u00a0 .invoke = admin\n\u00a0\n\n\u00a0 .redirect = admin\n\n\n  \n    \n\n\n\n\nand comment out the unused max_colors / right-prompt reflection block in\u00a0etc/shell.init.script.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache karaf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "4.4.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.5.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache karaf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00634,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-135281",
       "description": "Buffer under-read vulnerability in Apache Tomcat meant that a large non-blocking write could result in the response body being split between the current request and the next request received on that connection leading most likely to failure of the second request and possibly leakage of data from the first response to the second.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected:\u00a0from 8.5.0 through 8.5.100.\u00a0Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 and 9.0.125, which fixes the issue.",
       "cvss_score": 9.1,
@@ -43551,6 +44193,98 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135460",
+      "description": "Improper Certificate Validation in SpkiPinningClientTlsStrategy in Apache HttpClient 5.6 through 5.6.5, and 5.7.0-alpha1 through 5.7.0-beta1, allows a server already trusted for the target host to defeat certificate pinning via an appended certificate.\n\nSpkiPinningClientTlsStrategy matched a configured SPKI pin against every certificate in the chain presented by the peer (SSLSession#getPeerCertificates()), not the certificate path actually validated by PKIX. A server already trusted for the host could append the public bytes of the pinned certificate to the chain it sends, without holding its private key, and the pin check would wrongly accept it.\n\n\n\n\nPinning is now restricted to the peer's end-entity (leaf) certificate, the only certificate the TLS handshake signature actually authenticates. This is a behavioral change: a pin configured against an intermediate or CA certificate will no longer match.\n\n\n\n\nUsers are recommended to upgrade to version 5.6.6, which fixes this issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache httpclient",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.6.0",
+              "lessThanOrEqual": "5.6.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "5.7.0-alpha1",
+              "lessThanOrEqual": "5.7.0-beta1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache httpclient",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00454,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-135461",
+      "description": "Improper Certificate Validation in SpkiPinningClientTlsStrategy in Apache HttpClient 5.6 through 5.7-beta1 allows a man-in-the-middle to defeat certificate pinning for a hostname with a trailing dot.\n\n\nSpkiPinningClientTlsStrategy matched configured pin rules against the request hostname as given, without stripping a trailing dot (e.g. \"api.example.com.\"). A pin rule configured for \"api.example.com\" silently did not match a request made to \"api.example.com.\", so pinning was not enforced for that request even though the application believed it was configured and active.\n\n\n\n\nPin rule matching now normalizes the hostname by stripping a trailing dot before comparison. Users are recommended to upgrade to a release that includes this fix on the 5.6.x maintenance branch or on master.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache httpclient",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.6.0",
+              "lessThanOrEqual": "5.7.0-beta1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache httpclient",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00393,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -44478,6 +45212,92 @@
       }
     },
     {
+      "cve_id": "CVE-2026-137361",
+      "description": "Exposure of sensitive information through data queries vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nInsufficient visibility checks in personal vote history could allow authenticated users to access restricted question or answer content associated with their previous votes.\n\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache answer",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "2.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache answer",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00526,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-202"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-137445",
+      "description": "In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's CLI, and use the AFFIRMATIVE decision strategy. This is the single-team counterpart of CVE-2026-92228, whose fix covered only team provisioning. Users are recommended to upgrade apache-airflow-providers-keycloak to 0.15.0 or later, which also includes the fix for CVE-2026-92228, and to re-run `airflow keycloak-auth-manager create-permissions` so existing realms get the narrowed permissions.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow keycloak provider",
+          "versions": [
+            {
+              "lessThan": "0.15.0",
+              "status": "affected",
+              "version": "0.7.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow keycloak provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0069,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-137599",
       "description": "Inefficient Algorithmic Complexity vulnerability in Apache Tomact when normalizing the context path after a call to AsyncContext.dispatch() could trigger a DoS.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124,.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected:\u00a0from 8.5.0 through 8.5.100, from 7.0.58 through 7.0.109.\u00a0Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
       "cvss_score": 7.5,
@@ -44766,6 +45586,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-137904",
+      "description": "Insufficient rate-limiting of server-initiated HTTP/2 stream resets in the HTTP/2 server transport (httpcore5-h2 module) in Apache HttpComponents Core 5.5.0 allows a remote, unauthenticated attacker to bypass the rapid-reset (CVE-2023-44487 class) protection introduced in 5.5 and drive excessive application-layer request processing on a single connection via frames that make the server itself locally reset a stream it just opened, without ever sending RST_STREAM. Affected frames include a WINDOW_UPDATE with a zero flow-control window increment and DATA sent after the stream's end, among other frame-level faults. Each such frame is processed by the application before the stream is freed, so the existing stream concurrency limit does not apply either. Users are recommended to upgrade to version 5.5.1, which fixes this issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache httpcomponents core",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.5.0",
+              "lessThan": "5.5.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache httpcomponents core",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0106,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-137918",
       "description": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0-M14 through 9.0.124, from 8.5.9 through 8.5.100.\n\n\n\nUsers are recommended to upgrade to version 11.0.30. 10.1.63, 9.0.125, which fix the issue.",
       "cvss_score": 7.5,
@@ -44966,7 +45829,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.01137,
+      "probability_score": 0.01168,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -45910,6 +46773,54 @@
       }
     },
     {
+      "cve_id": "CVE-2026-139910",
+      "description": "Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands (cat,\u00a0grep,\u00a0sort,\u00a0head,\u00a0tail,\u00a0wc,\u00a0less,\u00a0ls,\u00a0tac,\u00a0source\u00a0and\u00a0history) in the\u00a0shell\u00a0command scope. These commands have no entry in the shipped command ACL (etc/org.apache.karaf.command.acl.shell.cfg), and Karaf's command RBAC guard grants access to any command for which no ACL rule matches. As a result, any authenticated user who can open the console, including a user holding only the\u00a0viewer\u00a0and\u00a0ssh\u00a0roles, can perform operations that are meant to be reserved to the\u00a0admin\u00a0role:  *  Read any file the Karaf process can read (cat,\u00a0grep,\u00a0sort,\u00a0head,\u00a0tail,\u00a0wc,\u00a0less,\u00a0ls,\u00a0history), including\u00a0etc/users.properties\u00a0(passwords are stored in clear text by default),\u00a0etc/host.key\u00a0(the SSH server private key), and files outside the Karaf installation directory.\n  *  Fetch arbitrary\u00a0file:,\u00a0http:\u00a0and\u00a0https:\u00a0URLs through\u00a0cat,\u00a0sort\u00a0and\u00a0source, returning the full response to the caller (server-side request forgery).\n  *  Write to arbitrary files through\u00a0tac\u00a0and\u00a0history.\n\n\nBy reading the clear-text administrator password from\u00a0etc/users.properties, a\u00a0viewer\u00a0can then authenticate as\u00a0admin\u00a0and execute arbitrary code (for example via\u00a0shell:exec), taking full control of the Karaf instance, writing an arbitrary file (for example dropping a bundle into\u00a0deploy/\u00a0or editing\u00a0etc/users.properties) achieves the same result directly. This also defeats the restriction introduced in CVE-2026-129959, which prevented non-administrator users from reading these files over SFTP/SCP: the same files remain readable through the console commands above.\n\n\n\nMitigationUpgrade to Apache Karaf 4.4.14 or 4.5.1, which restrict these commands to the\u00a0admin\u00a0role.\n\n\n\n\nUsers who cannot upgrade immediately can mitigate by either:\n\n  *  adding admin rules for these commands to\u00a0etc/org.apache.karaf.command.acl.shell.cfg, e.g.\u00a0cat = admin,\u00a0grep = admin,\u00a0sort = admin,\u00a0head = admin,\u00a0tail = admin,\u00a0wc = admin,\u00a0less = admin,\u00a0ls = admin,\u00a0tac = admin,\u00a0source = admin,\u00a0history = admin, or\n  *  setting\u00a0karaf.secured.command.compulsory.roles\u00a0in\u00a0etc/system.properties\u00a0to fail closed for commands that have no ACL.\n\n\nIn all cases, do not grant console (SSH/JMX) access to users who must not read the server's files, do not expose the SSH or JMX ports to untrusted networks, and consider enabling password encryption (encryption.enabled=true\u00a0in\u00a0etc/org.apache.karaf.jaas.cfg). Note that password encryption protects only the stored passwords, not the SSRF, arbitrary-file-read or arbitrary-file-write vectors.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache karaf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.5.0",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "4.4.13",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache karaf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00155,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-140028",
       "description": "Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat allowed unencrypted cluster messages to be processed when TLS encryption and multicast membership was configured.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.28 through 11.0.29, 10.1.62, 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fixes the issue.",
       "cvss_score": 9.1,
@@ -46393,6 +47304,50 @@
       }
     },
     {
+      "cve_id": "CVE-2026-141098",
+      "description": "In Apache Calcite Avatica, the server-side JdbcMeta resolved statements by their statement id alone and did not verify that the statement belonged to the connection named in the request, nor that the connection belonged to the authenticated user making the request. Statement ids are small sequential integers shared across all connections.\n\nAn authenticated user of an Avatica server that serves multiple users could therefore, by sending crafted requests naming another user's statement id, read the remaining rows of another user's open result set, execute SQL statements on another user's open statement (and thus on that user's backend JDBC connection, under that user's backend identity), or close another user's statements and connections. When a client uses predictable connection ids, the same applies to the connection itself.\n\nThis issue affects deployments that serve more than one identity, for example with HTTP authentication (BASIC, DIGEST, SPNEGO, Bearer or custom), with impersonation (doAs), or with per-connection backend credentials.\n\nUsers are recommended to upgrade to version 1.30.0, which fixes the issue.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache calcite avatica",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.2.0",
+              "lessThanOrEqual": "1.29.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache calcite avatica",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00739,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639",
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-141153",
       "description": "A remote attacker can bypass DNS blocklist checks and get SPF, DMARC, and welcomelist passes for forged mail in SpamAssassin by sending a message with crafted envelope addresses or with a crafted TLS client certificate.\nThis issue affects Apache SpamAssassin: from 3.0.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue",
       "cvss_score": 7.5,
@@ -46672,6 +47627,93 @@
         ],
         "cpe_count": 0,
         "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142467",
+      "description": "Improper validation of durable subscription identifiers in the KahaDB persistence store in Apache ActiveMQ Classic allows a remote client with permission to create durable topic subscriptions to cause a broker-wide denial of service. The broker checks the combined client ID and subscription name by Java string length rather than modified UTF-8 encoded byte length. Multibyte identifiers can therefore pass validation while exceeding the persistence format\u2019s 65,535-byte limit. Attempting to persist such a subscription triggers an I/O exception that, under the default I/O error-handling configuration, shuts down the broker.\n\n\n\nThis issue affects Apache ActiveMQ KahaDB: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq kahadb",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq kahadb",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00693,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -47283,6 +48325,49 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146782",
+      "description": "Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache Beam Java SDK ElasticsearchIO (org.apache.beam:beam-sdks-java-io-elasticsearch).\n\n\nThis issue affects Apache Beam Java SDK ElasticsearchIO: from 0.5.0 before 2.79.0.\n\n\nIn affected versions, `ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()` interpolate input elements directly into Elasticsearch newline-delimited `_bulk` API requests and JSON action wrappers without validating that each element is a single JSON object or neutralizing raw line breaks. In pipelines that forward untrusted, unvalidated strings (for example, from messaging queues or external inputs) and without compact JSON re-serialization or line splitting to `ElasticsearchIO`, an attacker who controls input elements can inject arbitrary `_bulk` actions (such as cross-index `delete`, `index`, or `update` requests, including inline Painless scripts if enabled on the cluster) or break out of JSON wrappers on partial-update and scripted-upsert paths, within the permissions of the Elasticsearch credentials configured for the pipeline.\n\n\nThis vulnerability affects only the write transforms (`ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()`) in the Java SDK ElasticsearchIO connector artifact (`org.apache.beam:beam-sdks-java-io-elasticsearch`). Pipelines that only use `ElasticsearchIO.read()` are not affected. Apache Beam pipelines and deployments that do not use `org.apache.beam:beam-sdks-java-io-elasticsearch` \u2014 including other Beam Java SDK modules and I/O connectors, as well as the other SDKs \u2014 are not affected.\n\n\nUsers are recommended to upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to Apache Beam version 2.79.0, which validates every input element as a single JSON object with no trailing tokens, compacts valid multi-line JSON objects onto a single line, and adds `ErrorHandler` support via `withErrorHandler(...)`.\n\n\nMitigation:\n\n\nUpgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to version 2.79.0 or later.\n\n\nIf an immediate upgrade is not possible, validate and serialize each input element as a compact (single-line) RFC 8259 JSON object with no trailing tokens before passing it to `ElasticsearchIO.write()` or `ElasticsearchIO.docToBulk()`, and restrict the Elasticsearch credentials used by the pipeline to least-privilege index permissions.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache beam elasticsearchio",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0.5.0",
+              "lessThan": "2.79.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache beam elasticsearchio",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00983,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-93"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-146866",
       "description": "In the Apache Airflow FAB auth manager, logout did not end the server-side session. Anyone holding a copy of a user's session cookie could keep using it after logout to obtain new API tokens for that user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
       "cvss_score": 7.5,
@@ -47326,6 +48411,270 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146869",
+      "description": "With CeleryExecutor, the scheduler decoded whole Celery result-backend entries written by workers instead of reading only the task state. A task running on a Celery worker, such as a Dag author's code, could overwrite its own result entry so that the scheduler ran attacker-controlled code. With a database result backend the scheduler unpickled the data. With a Redis or file result backend, Celery's exception rebuilding made the scheduler import installed modules, and in some deployments run the Dag file's code. This exposed the scheduler's JWT signing key and metadata database credentials in deployments that keep these away from workers. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow celery provider",
+          "versions": [
+            {
+              "lessThan": "4.1.0",
+              "status": "affected",
+              "version": "3.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow celery provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00573,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146871",
+      "description": "With [celery] ssl_active enabled and a RabbitMQ (AMQP) broker, the Celery provider checked that the broker's TLS certificate chained to a trusted CA but not that it was issued for the broker's host name. A network attacker able to answer connections meant for the broker could impersonate it and receive the broker user name and password from the scheduler and Celery workers. The attacker only needed any certificate from a trusted CA, or any publicly trusted certificate when ssl_cacert was empty. The fixed version checks the host name by default, can be turned off with the new [celery] ssl_check_hostname option, and does not apply the check to semicolon-separated broker failover lists. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow celery provider",
+          "versions": [
+            {
+              "lessThan": "4.1.0",
+              "status": "affected",
+              "version": "3.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow celery provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-297"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146883",
+      "description": "The ClickHouse provider hook treated a connection's \"verify\" extra stored as null as false, which disabled TLS certificate verification. This affected connections saved through the Airflow UI connection form with TLS enabled and the \"Verify SSL Certificate\" switch left untouched; the documented default for this setting is true. An attacker with an active network position between the worker and the ClickHouse server, and no Airflow account, could impersonate the server and receive the connection's login and password. Users are advised to upgrade apache-airflow-providers-clickhousedb to 2.0.0 or later.",
+      "cvss_score": 7.4,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow clickhousedb provider",
+          "versions": [
+            {
+              "lessThan": "2.0.0",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow clickhousedb provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00318,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146884",
+      "description": "The YDB provider hook did not pass TLS settings to the driver configuration used for the login call. For a connection whose host is written as grpcs://, as the provider documentation shows, the login request carrying the connection's password was therefore sent in plaintext. An attacker with an active position on the network path between a worker and the YDB cluster, and no Airflow account, could read the password. Users are advised to upgrade apache-airflow-providers-ydb to 2.6.2 or later.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow ydb provider",
+          "versions": [
+            {
+              "lessThan": "2.6.2",
+              "status": "affected",
+              "version": "1.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow ydb provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-319"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146890",
+      "description": "The Apache Kafka provider decided that a broker was Google Managed Kafka whenever the bootstrap.servers setting merely contained the strings \"managedkafka\" and \"cloud.goog\", without checking that the host belongs to Google. A user allowed to edit a Kafka connection but not to read the google_cloud_default connection could set the broker to a host they own with a name containing those strings (with SASL_SSL and OAUTHBEARER enabled). The hook then sent the current Google OAuth access token from google_cloud_default to that broker. The token could be used against Google Cloud APIs with the service account's permissions until it expired. Users are advised to upgrade apache-airflow-providers-apache-kafka to 3.2.0 or later.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow apache kafka provider",
+          "versions": [
+            {
+              "lessThan": "3.2.0",
+              "status": "affected",
+              "version": "1.8.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow apache kafka provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00606,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-522"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146959",
+      "description": "The shell:alias command has no entry in the default shell command ACL. Its --persist option appends the given text, unchecked, to etc/shell.init.script. Every new console session (SSH, client or local console) runs that script with the roles of the user who opens the session. An authenticated user with only the viewer and ssh roles can therefore add commands to the script, or redefine a default alias, so that they run with the roles of the next administrator who opens a console session. This gives the viewer the effect of commands reserved to the admin role, such as shell:exec, which runs operating system commands.\n\n\nUsers are recommended to upgrade to version 4.5.1 or 4.4.14, which fixes the issue. An upgrade keeps the existing etc files, so administrators of existing installations should also add the following rules to etc/org.apache.karaf.command.acl.shell.cfg:\n\n\n\n\nalias[/.*(-p|--persist).*/] = admin\nalias = viewer\n\n\nAlternatively, they can set karaf.secured.command.compulsory.roles=admin in etc/system.properties.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache karaf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "4.4.14",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.5.0",
+              "lessThan": "4.5.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache karaf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00636,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-147195",
       "description": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows\u00a0an unauthenticated attacker to cause a denial of service for authenticated users via memory exhaustion.\nUsers are recommended to upgrade to version 3.5.4, which fixes this issue.",
       "cvss_score": 8.2,
@@ -47366,6 +48715,112 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-147401",
+      "description": "Apache ActiveMQ's OpenWire decoder does not limit recursion when decoding nested exception causes (CWE-674). A remote peer that can connect to an OpenWire endpoint can trigger a StackOverflowError before broker authentication, causing the broker to close the offending connection.\u00a0\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ OpenWire Legacy: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq openwire legacy",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq client",
+        "product:apache activemq openwire legacy",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00717,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-674"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -47498,6 +48953,199 @@
       }
     },
     {
+      "cve_id": "CVE-2026-148953",
+      "description": "A deserialization allowlist bypass in the activemq-client component of Apache ActiveMQ Classic allows an attacker able to supply a crafted serialized messageto bypass trusted-package restrictions on dynamic proxy interfaces.\u00a0ClassLoadingAwareObjectInputStream.resolveProxyClass() validates only the generated proxy\u00a0class, without validating each declared interface. By combining a non-public interface from a trusted package with an otherwise disallowed public interface, an\u00a0attacker can cause the generated proxy to pass the trusted-package check. When an application deserializes the payload through ObjectMessage or\u00a0ObjectStreamWireFormat, this can introduce proxies implementing disallowed interfaces and trigger interface initialization. Impact depends on the interfaces\u00a0and initialization code present on the receiving application's classpath.\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6..0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6..0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq client",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0073,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-148989",
+      "description": "Apache ActiveMQ contains a startup-ordering and error-handling flaw in its blocking SSL transport. The transport can start processing protocol commands before the initial TLS handshake completes. If the handshake subsequently fails with a Java Error, such as an OutOfMemoryError, cleanup may not stop command processing. A remote attacker able to trigger this condition could bypass TLS client-certificate authentication on connectors configured with needClientAuth=true, potentially accessing or consuming messages subject to the broker\u2019s additional authentication and authorization controls.\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.3, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.3, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq client",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq broker",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq broker",
+        "product:apache activemq client",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00536,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-455"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-148997",
       "description": "Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 \n  on all platforms allows a client with network access to call the gRPC service without a client certificate via a server started \n  with --client-auth-required but without a readable --trust-cert-collection file, or with --client-auth-required but without \n  --secure.\n\n  Users are recommended to upgrade to version 3.3.3 or 4.0.0, which fixes this issue. Users who cannot upgrade should confirm that \n  both --secure and a valid --trust-cert-collection are set.",
       "cvss_score": 8.3,
@@ -47584,6 +49232,199 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149112",
+      "description": "Apache ActiveMQ\u00a0 may accept unauthenticated clients when a broker uses LDAPLoginModule or EncryptableLDAPLoginModule with a missing or empty userSearchMatching setting. The login module ignores a failed authentication result and accepts the client-supplied username without verifying the client\u2019s LDAP credentials. This can grant access to operations that require only an authenticated connection. The bypass does not grant LDAP groups or, by itself, bypass destination ACLs that require group membership.\n\n\n\nThis issue affects Apache ActiveMQ JAAS: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq jaas",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq jaas",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00708,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-252"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149118",
+      "description": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS connector must be enabled and reachable to be exploitable; WebSocket transport is disabled by default in the standard broker configuration.\n\n\n\nThis issue affects Apache ActiveMQ HTTP: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq http",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.14.0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq osgi",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.14.0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.14.0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.14.0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.0.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq http",
+        "product:apache activemq osgi",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.29311,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-470"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-149217",
       "description": "Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or ZooKeeper. The broker SQL routing debug endpoints can return routing metadata to callers without valid credentials or permission to access the target table. The metadata can include server instance identifiers and segment names. It is unknown whether earlier releases are affected.\n\n\n\nUsers should upgrade to Apache Pinot 1.6.1, the first release that contains the fix. The fix was merged in Apache Pinot PR #20506 (commit 4b98b1e5bd) and backported in commit e798d0e1db.",
       "cvss_score": 9.1,
@@ -47624,6 +49465,178 @@
         ],
         "cpe_count": 0,
         "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149383",
+      "description": "The Teradata provider's TdLoadOperator ran tdload on a remote host over SSH by joining `tdload_options` and the job name into one shell command without quoting them. A user who can trigger a Dag and pass run configuration that is templated into these fields could run arbitrary commands on the remote host as the SSH connection user. This affects Dags that use TdLoadOperator with an SSH connection to a remote host. Users are advised to upgrade to apache-airflow-providers-teradata 3.7.3 or later.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow teradata provider",
+          "versions": [
+            {
+              "lessThan": "3.7.3",
+              "status": "affected",
+              "version": "3.4.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow teradata provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00809,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149384",
+      "description": "The fix for CVE-2026-49818 in the Samba provider's GCSToSambaOperator rejected `..` path segments in GCS object names, but not segments written with backslashes, which the SMB client also treats as path separators. Someone able to create objects in the source GCS bucket could name an object with `..\\` segments and make the operator write files outside the configured `destination_path` on the Samba share when the operator ran. Users who already upgraded to apache-airflow-providers-samba 4.12.6 for CVE-2026-49818 should also upgrade to apache-airflow-providers-samba 4.15.0 or later.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow samba provider",
+          "versions": [
+            {
+              "lessThan": "4.15.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow samba provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00838,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149385",
+      "description": "The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without rejecting `..` segments. Someone able to create objects in the source GCS or S3 bucket could make the operator write blobs outside the configured blob prefix, including into other containers the Azure connection can write to, when the operator ran. Users are advised to upgrade to apache-airflow-providers-microsoft-azure 15.6.0 or later.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow microsoft azure provider",
+          "versions": [
+            {
+              "lessThan": "15.6.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow microsoft azure provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00685,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149386",
+      "description": "The fix for CVE-2025-50213 in the Snowflake provider's CopyFromExternalStageToSnowflakeOperator quoted each entry of `files` but did not escape backslashes, so a file name containing a backslash could end the quoted string early in the generated COPY INTO statement. Someone who controls the file names passed to the operator, for example through run configuration templated into `files`, could inject SQL that runs with the Snowflake connection's privileges. Users who already upgraded for CVE-2025-50213 should also upgrade to apache-airflow-providers-snowflake 6.22.1 or later.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache airflow snowflake provider",
+          "versions": [
+            {
+              "lessThan": "6.22.1",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache airflow snowflake provider",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00809,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -47668,7 +49681,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.01011,
+      "probability_score": 0.14625,
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
@@ -47676,6 +49689,55 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-653"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149701",
+      "description": "The default ACL for the feature console commands lets users with the viewer role run feature:repo-add, and doesn't restrict feature:refresh. A features repository can redefine a feature that is already installed, using the same name and version. An authenticated user with only the viewer and ssh roles can add such a repository and run feature:refresh. Karaf then reprovisions the installed features against the redefined feature, and installs and starts bundles chosen by that user. The same happens the next time an administrator installs or uninstalls a feature. The user gets code execution in the Karaf JVM, which the default ACLs reserve to the admin role (feature:install). This is a different issue from CVE-2026-130808 and CVE-2026-124615, which covered feature:requirement-add and feature:requirement-remove.\n\n\nUsers are recommended to upgrade to Karaf version 4.4.14 or 4.5.1, which fixes the issue. The fix changes the default etc/org.apache.karaf.command.acl.feature.cfg, so installations that keep their existing etc folder must also apply the workaround.\n\n\n\n\nThe workaround is to update etc/org.apache.karaf.command.acl.feature.cfg adding:\n\n\n\n\nrefresh = admin\n\nrepo-add = admin\n\n\n\n\nand remove the repo-add[/.*[-][i].*/] = admin and repo-add = viewer lines. Only deployments that give console access to users without the admin role are exposed.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache karaf",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "4.2.0",
+              "lessThan": "4.4.14",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.5.0",
+              "lessThan": "4.5.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache karaf",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00736,
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
         ],
         "cpe_count": 0,
         "reference_count": 1
@@ -48802,6 +50864,181 @@
       }
     },
     {
+      "cve_id": "CVE-2026-151086",
+      "description": "Heap-based buffer overflow vulnerability in Apache Perl.\n\n\n\nThis issue affects Apache Perl: from 1.99_11 through 2.0.14.\n\n\n\nUsers are recommended to upgrade to version 2.0.15, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache perl",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.99_11",
+              "lessThanOrEqual": "2.0.14",
+              "versionType": "cpan"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache perl",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00848,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-151692",
+      "description": "Improper Input Validation vulnerability in Apache NimBLE controller in the central role.\n\nThe controller answered an LL_PAUSE_ENC_RSP PDU that it did not request and, during key refresh, accepted other PDUs after LL_PAUSE_ENC_RSP was received, which could schedule an encryption restart while no encryption procedure was in progress. It also stored the parameters of a received LL_CONNECTION_PARAM_REQ before validating them, so a request rejected later could change a connection update that was already queued, including setting the connection interval to 0. A connected peer could trigger an assertion or make the link layer stop progressing, resulting in a device reset or hang (denial of service). No pairing is required. This issue requires the controller to be used in the central role.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache nimble",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.10.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache nimble",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00627,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-617",
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-151796",
+      "description": "Memory exhaustion in activemq-broker in Apache ActiveMQ in versions before 6.4.1 and 5.19.13 on all platforms allows authenticated application to exhaust memory resources by opening transactions.\n\n\n\n\nThis issue affects Apache ActiveMQ Broker: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.4.0 before 6.4.1.\n\n\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 or 5.19.13, which fixes this issue by allowing for the configuration of broker-wide limits and per-connection limits.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq broker",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq broker",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00757,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-152139",
       "description": "Improper verification of cryptographic signature vulnerability in Apache Syncope.\n\n\n\nApache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID or when its iat, nbf, or exp claims are missing or outside the permitted validity period. An attacker possessing a valid Microsoft Entra token issued for another application in the same tenant can authenticate to Syncope as the configured user, access or modify their own account resources, and exercise any delegated entitlements.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
       "cvss_score": 9.1,
@@ -49022,6 +51259,162 @@
       }
     },
     {
+      "cve_id": "CVE-2026-154290",
+      "description": "A stronger security context may be inadvertently lost in Apache ActiveMQ server in Apache ActiveMQ 6.4.0 on all platforms may lead to unintentional dropping of stricter TLS client requirements when a connector is stopped and started using an administrative operation via JMX or Jolokia, such as mandatory two-way mtls required and allow lower security connections to establish.\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 which fixes this issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq broker",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq broker",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00754,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-358"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154292",
+      "description": "Incorrect configuration of blocking transports (ie configured via ssl://, mqtt+ssl://, etc) in ActiveMQ server transports in Apache ActiveMQ 6.4.0 and 5.19.12 on all platforms allows connections without client certificate to establish connection.\n\nNon-blocking transports (aka \"nio\" are not impacted)\n\n\n\n\nThis issue affects Apache ActiveMQ Broker: from 6.4.0 before 6.4.1, before 5.19.13; Apache ActiveMQ All: from 6.4.0 before 6.4.1, before 5.19.13; Apache ActiveMQ: from 6.4.0 before 6.4.1, before 5.19.13.\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1, or 5.19.13, which fixes this issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq broker",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq broker",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00428,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-358"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-154396",
       "description": "Arbitrary Perl code execution vulnerability in Apache Perl.\n\n\n\nThis issue affects Apache Perl: from 1.99_09 through 2.0.14.\n\n\n\nUsers are recommended to upgrade to version 2.0.15, which fixes the issue.",
       "cvss_score": 8.4,
@@ -49059,6 +51452,92 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154397",
+      "description": "Arbitrary shell command execution vulnerability in Apache Perl.\n\n\n\nThis issue affects Apache Perl: from 1.99_09 through 2.0.14.\n\n\n\nUsers are recommended to upgrade to version 2.0.15, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache perl",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.99_09",
+              "lessThanOrEqual": "2.0.14",
+              "versionType": "cpan"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache perl",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.02322,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-154398",
+      "description": "Arbitrary file overwrite vulnerability in Apache Perl.\n\n\n\nThis issue affects Apache Perl: from 1.99_09 through 2.0.14.\n\n\n\nUsers are recommended to upgrade to version 2.0.15, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache perl",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.99_09",
+              "lessThanOrEqual": "2.0.14",
+              "versionType": "cpan"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache perl",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00597,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-552"
         ],
         "cpe_count": 0,
         "reference_count": 2
@@ -49243,6 +51722,344 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-74"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156475",
+      "description": "Missing critical step in authentication vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nIn private mode, insufficient account status validation allows users with existing sessions to continue accessing private content after their accounts have been suspended or deleted in the integrated User Center.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache answer",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "2.0.3",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache answer",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00679,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-304"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-157016",
+      "description": "Improper Removal of Sensitive Information Before Storage or Transfer vulnerability in Apache SkyWalking Python Agent.\n\n\n\nThe agent reports credentials that are part of a URL (user:password@host) to the SkyWalking OAP server, where anyone who can read the trace data can see them. This affects the broker URL of Celery, URLs requested with urllib.request, URLs requested with httpx when the credentials contain percent-encoded characters, and malformed URLs requested with requests or urllib3. When the log reporter safe mode is enabled, part of a password that contains an unescaped \"@\" may also remain in logs.\n\n\n\nThis issue affects Apache SkyWalking Python Agent: through 1.3.0.\n\n\n\nUsers are recommended to upgrade to version 1.4.0, which fixes the issue. Credentials that were already reported remain in storage until the trace data expires, so consider rotating them.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache skywalking python agent",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "1.3.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache skywalking python agent",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00636,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-212"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-158212",
+      "description": "Connection take over by connectionId in ActiveMQ Broker in Apache ActiveMQ versions before 6.4.1 and 5.19.13 on all allows an to close other client connections values via spoofing connectionIds in connection attempts. Active connectionIds must be known to the attacker.\n\n\n\n\nThis issue affects Apache ActiveMQ: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.4.0 before 6.4.1.\n\n\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 or 5.19.13, which fixes this issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq broker",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq all",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "5.19.13",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.4.0",
+              "lessThan": "6.4.1",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq all",
+        "product:apache activemq broker",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00625,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-159123",
+      "description": "Uncontrolled Recursion vulnerability in Apache Commons Lang.\u00a0Passing many different invalid values to LocaleUtils could lead to unreasonable memory and lookup times.\n\n\n\nThis issue affects Apache Commons Lang: before 3.21.0.\n\n\n\nUsers are recommended to upgrade to version 3.21.0 or later, which fix the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache commons lang",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.21.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache commons lang",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "*",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache commons lang",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00854,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-159125",
+      "description": "Uncontroller Resource Consumption vulnerability in Apache Commons Lang. Passing dates far in the future to\u00a0DurationFormatUtils.formatPeriod would cause unreasonable resource use.\n\n\n\nThis issue affects Apache Commons Lang: before 3.21.0.\n\n\n\nUsers are recommended to upgrade to version 3.21.0 or later, which fix the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache commons lang",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.21.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache commons lang",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "*",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache commons lang",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00854,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-159126",
+      "description": "Improper neutralization of internal special elements vulnerability in Apache Commons Lang. An attacker that could influence the exception message of an exception formatted with\u00a0ExceptionUtils.getRootCauseStackTrace could trick it into showing invalid frames and dropping valid frames.\n\n\n\nThis issue affects Apache Commons Lang: before 3.22.0.\n\n\n\nUsers are recommended to upgrade to version 3.22.0 or later, which fix the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache commons lang",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "3.22.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache commons lang",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThanOrEqual": "*",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache commons lang",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00742,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-164"
         ],
         "cpe_count": 0,
         "reference_count": 2
@@ -49584,7 +52401,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.5138,
+      "probability_score": 0.52775,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -49942,7 +52759,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00765,
+      "probability_score": 0.00841,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -51568,7 +54385,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00617,
+      "probability_score": 0.00699,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -52771,7 +55588,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00401,
+      "probability_score": 0.00454,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -54654,7 +57471,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00472,
+      "probability_score": 0.00514,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -54709,7 +57526,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00514,
+      "probability_score": 0.00583,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -56097,7 +58914,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00718,
+      "probability_score": 0.00834,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -56325,7 +59142,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00614,
+      "probability_score": 0.00696,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -56863,7 +59680,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00362,
+      "probability_score": 0.0041,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -56907,7 +59724,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00432,
+      "probability_score": 0.00486,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -56951,7 +59768,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00439,
+      "probability_score": 0.00494,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -56995,7 +59812,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": false,
-      "probability_score": 0.00371,
+      "probability_score": 0.00421,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -84920,7 +87737,7 @@
         "vendor:apache software foundation"
       ],
       "active_threat": true,
-      "probability_score": 0.99476,
+      "probability_score": 0.99685,
       "kev": {
         "cveID": "CVE-2026-90436",
         "vendorProject": "Apache",
@@ -86733,6 +89550,86 @@
           "CWE-1188"
         ],
         "cpe_count": 1,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-93392",
+      "description": "An unauthenticated attacker can cause excessive memory allocation via excessive Openwire frame size encodings prior to the connection authentication stage.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.40.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.40.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.40.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00643,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-789"
+        ],
+        "cpe_count": 0,
         "reference_count": 1
       }
     },
@@ -88987,6 +91884,62 @@
       }
     },
     {
+      "cve_id": "CVE-2026-96811",
+      "description": "An authenticated MQTT client lacking CONSUME permission can delete another client's existing subscription queue, and all of its messages, simply by attempting to subscribe to it (including by resuming that client's session, subscribing to a shared subscription, or subscribing to a pre-existing topic queue). The broker correctly denies the consumer creation for lack of CONSUME permission, but its cleanup path then unconditionally deletes the queue regardless of whether this call created it, causing unauthorized data loss rather than merely a failed subscribe.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.29.0 through 2.44.0.\n\nUsers are recommended to upgrade to Apache Artemis 2.58.0, which fixes the issue.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.29.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00575,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-96990",
       "description": "Allocation of Resources Without Limits or Throttling vulnerability in Apache Thrift Erlang bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
       "cvss_score": 8.2,
@@ -89027,6 +91980,62 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-97153",
+      "description": "The STOMP frame decoder is subject to denial-of-service attacks from an unauthenticated remote attacker. Attacks can take several forms after opening a TCP connection to the broker:\n\n\u00a0- Send a single STOMP or CONNECT frame that never terminates. When delivered in small segments this forces the broker to re-copy the entire accumulated buffer on each segment which yields O(n\u00b2) CPU consumption. Also, regardless of the segment size, this will consume memory, eventually leading to an OutOfMemoryError.\n\u00a0-\u00a0Send a single STOMP or CONNECT frame with a very large content-length header value to trigger an integer overflow and consume large amounts of memory, potentially leading to an OutOfMemoryError.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.0.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq artemis",
+        "product:apache artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.0102,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -89168,6 +92177,62 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-97684",
+      "description": "When a broker has automatic address creation enabled (the default) it is supposed to require the createAddress permission any time a client action would cause a new address to be created, or an existing address to be updated to support an additional routing type. However, this check is not applied when a client creates a shared queue. This is the mechanism used for JMS 2.0 shared and shared-durable subscriptions, and for the equivalent shared-queue features in the Core and AMQP protocols. A user who has the createDurableQueue or createNonDurableQueue permission but not createAddress permission can use this path to implicitly create a brand-new address or add a routing type to an existing address.\n\nThis issue affects Apache ActiveMQ: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.0.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.50.0",
+              "lessThanOrEqual": "2.57.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "apache software foundation",
+          "product": "apache activemq artemis",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "1.0.0",
+              "lessThanOrEqual": "2.44.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:apache activemq",
+        "product:apache activemq artemis",
+        "vendor:apache software foundation"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00648,
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-862"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {

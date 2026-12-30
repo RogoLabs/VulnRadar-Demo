@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:55:31+00:00",
+  "generated_at": "2026-12-30T16:08:16+00:00",
   "vendor": "vmware",
   "count": 114,
   "items": [
@@ -4562,8 +4562,8 @@
       "watchlist_hit": true,
       "in_watchlist": true,
       "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
+      "is_critical": true,
+      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
       "matched_terms": [
         "product:vmware cloud foundation (vcenter)",
         "product:vmware telco cloud infrastructure (vcenter)",
@@ -4571,8 +4571,19 @@
         "product:vmware vcenter",
         "vendor:vmware"
       ],
-      "active_threat": false,
+      "active_threat": true,
       "probability_score": 0.01263,
+      "kev": {
+        "cveID": "CVE-2026-149566",
+        "vendorProject": "Broadcom",
+        "product": "VMware vCenter",
+        "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-30",
+        "shortDescription": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-02",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
       "nvd": {
         "cvss_v3_score": 7.2,
         "cvss_v3_severity": "HIGH",
