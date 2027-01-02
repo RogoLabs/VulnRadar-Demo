@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2027-01-02T03:23:10+00:00`
+Generated: `2027-01-02T11:23:13+00:00`
 
 ## Executive Summary
 
@@ -253,6 +253,7 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Jan 02 | [CVE-2026-149358](https://www.cve.org/CVERecord?id=CVE-2026-149358) | 🔴 In CISA KEV |
 | Jan 01 | [CVE-2026-110272](https://www.cve.org/CVERecord?id=CVE-2026-110272) | 🆕 New |
 | Jan 01 | [CVE-2026-114632](https://www.cve.org/CVERecord?id=CVE-2026-114632) | 🆕 New |
 | Jan 01 | [CVE-2026-146561](https://www.cve.org/CVERecord?id=CVE-2026-146561) | 🆕 New |
@@ -302,5 +303,4 @@ Top critical items:
 | Jan 01 | [CVE-2026-160430](https://www.cve.org/CVERecord?id=CVE-2026-160430) | 🆕 New |
 | Jan 01 | [CVE-2026-160431](https://www.cve.org/CVERecord?id=CVE-2026-160431) | 🆕 New |
 | Jan 01 | [CVE-2026-160432](https://www.cve.org/CVERecord?id=CVE-2026-160432) | 🆕 New |
-| Jan 01 | [CVE-2026-160433](https://www.cve.org/CVERecord?id=CVE-2026-160433) | 🆕 New |
-| ... | | _and 228 more_ |
+| ... | | _and 229 more_ |
