@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T22:45:01+00:00",
+  "generated_at": "2027-01-02T03:23:07+00:00",
   "vendor": "_other",
-  "count": 1229,
+  "count": 1230,
   "items": [
     {
       "cve_id": "CVE-2023-0386",
@@ -65248,6 +65248,82 @@
         ],
         "cpe_count": 2,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149358",
+      "description": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+      "cvss_score": 9.3,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y",
+      "affected": [
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss one",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss micro",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "carel industries s.p.a.",
+          "product": "boss mini",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "0",
+              "lessThan": "1.15.0 hotfix 20260501",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-149358",
+        "vendorProject": "CAREL",
+        "product": "boss Supervisors",
+        "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
       }
     },
     {
